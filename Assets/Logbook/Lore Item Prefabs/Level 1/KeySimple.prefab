@@ -27,9 +27,9 @@ Transform:
   m_PrefabAsset: {fileID: 0}
   m_GameObject: {fileID: 621942405260359290}
   serializedVersion: 2
-  m_LocalRotation: {x: -0.6830119, y: -0.35355243, z: 0.18301284, w: 0.6123739}
+  m_LocalRotation: {x: 0, y: 0, z: 0, w: 1}
   m_LocalPosition: {x: 0, y: 0, z: 0}
-  m_LocalScale: {x: 1, y: 1, z: 1}
+  m_LocalScale: {x: 1.2403997, y: 1.2404, z: 1.2403997}
   m_ConstrainProportionsScale: 0
   m_Children:
   - {fileID: 8315682937899672987}
@@ -54,8 +54,8 @@ BoxCollider:
   m_ProvidesContacts: 0
   m_Enabled: 1
   serializedVersion: 3
-  m_Size: {x: 0.39, y: 0.09, z: 0.22}
-  m_Center: {x: -0.1, y: 0, z: 0}
+  m_Size: {x: 0.25, y: 0.55154806, z: 0.1}
+  m_Center: {x: 0.0000000047414006, y: -0.10077417, z: -5.2270962e-15}
 --- !u!114 &5298020592195419977
 MonoBehaviour:
   m_ObjectHideFlags: 0
@@ -69,15 +69,40 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::LoreItemCollectible
   loreItemData: {fileID: 11400000, guid: 8edfa763ab93fd14fa49e1d2b0f7ae25, type: 2}
+  dialogueOnPickup: {fileID: 0}
   OnInteractEnter:
     m_PersistentCalls:
       m_Calls: []
   OnHoverEnter:
     m_PersistentCalls:
-      m_Calls: []
+      m_Calls:
+      - m_Target: {fileID: 760616668790681697}
+        m_TargetAssemblyTypeName: HighlightObject, Assembly-CSharp
+        m_MethodName: Highlight
+        m_Mode: 1
+        m_Arguments:
+          m_ObjectArgument: {fileID: 0}
+          m_ObjectArgumentAssemblyTypeName: UnityEngine.Object, UnityEngine
+          m_IntArgument: 0
+          m_FloatArgument: 0
+          m_StringArgument: 
+          m_BoolArgument: 0
+        m_CallState: 2
   OnHoverExit:
     m_PersistentCalls:
-      m_Calls: []
+      m_Calls:
+      - m_Target: {fileID: 760616668790681697}
+        m_TargetAssemblyTypeName: HighlightObject, Assembly-CSharp
+        m_MethodName: DeHighlight
+        m_Mode: 1
+        m_Arguments:
+          m_ObjectArgument: {fileID: 0}
+          m_ObjectArgumentAssemblyTypeName: UnityEngine.Object, UnityEngine
+          m_IntArgument: 0
+          m_FloatArgument: 0
+          m_StringArgument: 
+          m_BoolArgument: 0
+        m_CallState: 2
 --- !u!114 &760616668790681697
 MonoBehaviour:
   m_ObjectHideFlags: 0
@@ -91,7 +116,7 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::HighlightObject
   highlightedColor: {r: 1, g: 1, b: 1, a: 1}
-  rendererParent: {fileID: 0}
+  rendererParent: {fileID: 621942405260359290}
   renderers: []
 --- !u!1001 &8425536642679571056
 PrefabInstance:
@@ -107,7 +132,7 @@ PrefabInstance:
       objectReference: {fileID: 0}
     - target: {fileID: -8679921383154817045, guid: d4b82995b530f5e4b8d74b147b048444, type: 3}
       propertyPath: m_LocalPosition.y
-      value: 0.0111
+      value: 0
       objectReference: {fileID: 0}
     - target: {fileID: -8679921383154817045, guid: d4b82995b530f5e4b8d74b147b048444, type: 3}
       propertyPath: m_LocalPosition.z
@@ -115,36 +140,36 @@ PrefabInstance:
       objectReference: {fileID: 0}
     - target: {fileID: -8679921383154817045, guid: d4b82995b530f5e4b8d74b147b048444, type: 3}
       propertyPath: m_LocalRotation.w
-      value: 0.50911254
+      value: 1
       objectReference: {fileID: 0}
     - target: {fileID: -8679921383154817045, guid: d4b82995b530f5e4b8d74b147b048444, type: 3}
       propertyPath: m_LocalRotation.x
-      value: -0.4907186
+      value: 0
       objectReference: {fileID: 0}
     - target: {fileID: -8679921383154817045, guid: d4b82995b530f5e4b8d74b147b048444, type: 3}
       propertyPath: m_LocalRotation.y
-      value: -0.50911236
+      value: 0
       objectReference: {fileID: 0}
     - target: {fileID: -8679921383154817045, guid: d4b82995b530f5e4b8d74b147b048444, type: 3}
       propertyPath: m_LocalRotation.z
-      value: -0.4907182
+      value: 0
       objectReference: {fileID: 0}
     - target: {fileID: -8679921383154817045, guid: d4b82995b530f5e4b8d74b147b048444, type: 3}
       propertyPath: m_LocalEulerAnglesHint.x
-      value: -92.108
+      value: 0
       objectReference: {fileID: 0}
     - target: {fileID: -8679921383154817045, guid: d4b82995b530f5e4b8d74b147b048444, type: 3}
       propertyPath: m_LocalEulerAnglesHint.y
-      value: 90
+      value: 0
       objectReference: {fileID: 0}
     - target: {fileID: -8679921383154817045, guid: d4b82995b530f5e4b8d74b147b048444, type: 3}
       propertyPath: m_LocalEulerAnglesHint.z
-      value: -180
+      value: 0
       objectReference: {fileID: 0}
     - target: {fileID: -7511558181221131132, guid: d4b82995b530f5e4b8d74b147b048444, type: 3}
       propertyPath: 'm_Materials.Array.data[0]'
       value: 
-      objectReference: {fileID: 2100000, guid: d187e7d4ba9dc3442bb0b5509048c9b3, type: 2}
+      objectReference: {fileID: 2100000, guid: ae391057f0c14554c8957d44cde183c0, type: 2}
     - target: {fileID: 919132149155446097, guid: d4b82995b530f5e4b8d74b147b048444, type: 3}
       propertyPath: m_Name
       value: KEY

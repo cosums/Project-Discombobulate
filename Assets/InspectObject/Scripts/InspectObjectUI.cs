@@ -31,6 +31,19 @@ public class InspectObjectUI : MonoBehaviour
         Instance = this;
     }
 
+    private void Start()
+    {
+        if (previewCamera == null)
+        {
+            previewCamera = GameObject.Find("Inspect Object Camera").GetComponent<Camera>();
+        }
+
+        if (spawnPoint == null)
+        {
+            spawnPoint = GameObject.Find("Inspect Object Spawn Point").GetComponent<Transform>();
+        }
+    }
+
 
     public void Show(LoreItemData data)
     {
@@ -45,7 +58,7 @@ public class InspectObjectUI : MonoBehaviour
         previewCamera.enabled = true;
         panelRoot.SetActive(true);
 
-        UIManager.EnableCursor();
+        GameManager.Instance.ChangeState(GameState.Paused);
     }
 
     public void Hide()
@@ -53,7 +66,7 @@ public class InspectObjectUI : MonoBehaviour
         ClearModel();
         previewCamera.enabled = false;
         panelRoot.SetActive(false);
-        UIManager.DisableCursor();
+        GameManager.Instance.ChangeState(GameState.Playing);
     }
 
     private void SpawnModel(GameObject prefab)

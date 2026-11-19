@@ -17,13 +17,13 @@ public class LogbookUI : MonoBehaviour
     private void Update()
     {
         // TODO: move input logic to a centralized script
-        if (Keyboard.current.gKey.wasPressedThisFrame)
+        if (Keyboard.current.tabKey.wasPressedThisFrame)
         {
             showUI = !showUI;
             SetActive(showUI);
             PlayerController.CanMove = !showUI;
-            if (showUI) UIManager.EnableCursor();
-            else UIManager.DisableCursor();
+            if (showUI) GameManager.Instance.ChangeState(GameState.Paused);
+            else GameManager.Instance.ChangeState(GameState.Playing);
         }
     }
 
@@ -42,6 +42,11 @@ public class LogbookUI : MonoBehaviour
     {
         loreItemButtons.Clear();
         loreItemButtons.AddRange(GetComponentsInChildren<LoreItemButtonUI>(true));
+
+        foreach (LoreItemButtonUI button in loreItemButtons)
+        {
+            button.UpdateButton(button.ItemData, false);
+        }
     }
 
     private void UpdateLogbookUI()
