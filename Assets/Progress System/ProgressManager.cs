@@ -37,6 +37,10 @@ public class ProgressManager : MonoBehaviour
 
         Instance = this;
 
+        if(stages.Count <= 0)
+        {
+            Debug.LogWarning("No progress stages found in ProgressManager");
+        }
         foreach(ProgressStage stage in stages)
         {
             stage.OnComplete += () => { Advance(stage.name); };
@@ -51,10 +55,16 @@ public class ProgressManager : MonoBehaviour
         {
             Debug.LogWarning($"Completed stage {previous} did not match current stage {prev.name}! Wtf happened!");
             //return; idek what you chould do here
-            throw new Exception($"Completed stage {previous} did not match current stage {prev.name}!");
+            // well if thats the case then actually i do know what to do
+            throw new Exception($"Completed stage {previous} did not match current stage {prev.name}! Something has gone horribly wrong");
         }
 
         currentStageIndex++;
+        if(currentStageIndex >= stages.Count )
+        {
+            Debug.LogWarning($"ProgressManager tried to advance past {previous} but it was the last stage");
+            return;
+        }
         ProgressStage next = stages[currentStageIndex];
         next.SetActive();
         OnStageChanged(prev.name, next.name);
@@ -140,10 +150,6 @@ public class ProgressStage
  * my favorite is with SerializeField, however, because there will be multiple subclasses of ProgressCondition,
  * I don't know how this will work.
  * It's possible I may have to learn the dreaded data objects or whatever they are
- * 
- * in order to not be monobehavior, ProgressStage needs to check completion every time a condition completes
- * so need another action
- * make sure to unsubscribe it on completion !
  * */
 
 public abstract class ProgressCondition
