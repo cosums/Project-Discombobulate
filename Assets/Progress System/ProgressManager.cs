@@ -7,16 +7,6 @@ using UnityEngine;
  * but instead of actions it has completion conditions
  * and instead of jobs it has game progress stages
  * 
- * each stage has 
- * - list of completion conditions
- * - Action callback on enter
- * - Action callback on complete
- * 
- * each ProgressCondition has
- * - public complete()
- * - Action callback on complete
- * - idk what else we'll find out as we go
- * 
  * planned ProgressConditions
  * - Lore Items Collected
  * - Therapy Succeeded
@@ -24,9 +14,63 @@ using UnityEngine;
  * TODO plan to hook up to the save manager
  */
 
-public class ProgressManager
+public class ProgressManager : MonoBehaviour
 {
-    
+    /// <summary>
+    /// List of all stages of the game. 
+    /// The last stage should semantically be a "completed game" stage.
+    /// </summary>
+    [SerializeField] private List<ProgressStage> stages = new List<ProgressStage>();
+    private int currentStageIndex = 0;
+
+    public static ProgressManager Instance;
+    public Action<string, string> OnStageChanged = (string previous, string next) => { };
+
+    private void Awake()
+    {
+        if (Instance != null && Instance != this)
+        {
+            Destroy(this);
+            Debug.LogWarning("ProgressManager had 2 instances but should be a singleton");
+            return;
+        }
+
+        Instance = this;
+
+        foreach(ProgressStage stage in stages)
+        {
+            stage.OnComplete += () => { Advance(stage.name); };
+        }
+    }
+
+    private void Advance(string previous)
+    {
+        ProgressStage prev = stages[currentStageIndex];
+        prev.OnComplete -= () => { Advance(prev.name); };
+        if (prev.name != previous)
+        {
+            Debug.LogWarning($"Completed stage {previous} did not match current stage {prev.name}! Wtf happened!");
+            //return; idek what you chould do here
+            throw new Exception($"Completed stage {previous} did not match current stage {prev.name}!");
+        }
+
+        currentStageIndex++;
+        ProgressStage next = stages[currentStageIndex];
+        next.SetActive();
+        OnStageChanged(prev.name, next.name);
+        // TODO is that all?
+    }
+
+    // since I added OnStageChanged idk if I really need these anymore
+    // oh well they stay :D
+    public int GetCurrentStageIndex() { return currentStageIndex; }
+    public int GetFinalStageIndex() { return stages.Count - 1; }
+    public ProgressStage GetCurrentStage() { return stages[currentStageIndex];}
+    public ProgressStage GetStageByName(string name) { return stages.Find(x => x.name == name); }
+    public ProgressStage GetStage(int index) {
+        if (index < 0 || index >= stages.Count) return null;
+        return stages[index];
+    }
 }
 
 /// <summary>
@@ -35,16 +79,21 @@ public class ProgressManager
 /// as well as some actions n stuff.
 /// <br/><br/>
 /// When a progress stage is SetActive, it is considered to be the current stage of progress in the game.
-/// <br/><br/>
-/// The base ProgressStage is abstract. Use subclasses with constructors to create actual progress stages.
-/// TODO how to create actual progress stage???
 /// </summary>
-public abstract class ProgressStage
+public class ProgressStage
 {
+    /// <summary>
+    /// Unique and human-readable name for this stage. Use this for referencing stuff, 
+    /// as it will survive if we add/remove stages, whereas an index.
+    /// </summary>
+    [SerializeField] public String name;
     public Action OnActive = () => { };
     public Action OnComplete = () => { };
     [SerializeField] private List<ProgressCondition> conditions = new List<ProgressCondition>(); // TODO
 
+    /// <summary>
+    /// Initializes the stage so it is ready to start checking things.
+    /// </summary>
     public void SetActive()
     {
         for(int i = 0; i < conditions.Count; i++) {
@@ -53,11 +102,28 @@ public abstract class ProgressStage
         OnActive();
     }
 
+    /// <summary>
+    /// Checks if all ProgressConditions have been fulfilled. Starts completion if they have.
+    /// This is checked whenever a ProgressCondition gets completed.
+    /// </summary>
     private void CheckStageCompletion()
     {
-        // TODO
+        bool isComplete = true;
+        foreach(ProgressCondition condition in conditions)
+        {
+            isComplete &= condition.IsComplete();
+        }
+
+        if(isComplete)
+        {
+            OnStageCompletion();
+            // TODO anything else here?
+        }
     }
 
+    /// <summary>
+    /// Does anything needed to complete the stage. Calls its own action, unsubscribes subscribed actions
+    /// </summary>
     private void OnStageCompletion()
     {
         for (int i = 0; i < conditions.Count; i++)
@@ -65,11 +131,16 @@ public abstract class ProgressStage
             conditions[i].OnComplete -= CheckStageCompletion;
         }
         OnComplete();
-        // TODO
+        // TODO anything else here?
     }
 }
 
 /* more planning
+ * the desired use is to set each ProgressStage in the editor, along with setting their ProgressConditions in the editor
+ * my favorite is with SerializeField, however, because there will be multiple subclasses of ProgressCondition,
+ * I don't know how this will work.
+ * It's possible I may have to learn the dreaded data objects or whatever they are
+ * 
  * in order to not be monobehavior, ProgressStage needs to check completion every time a condition completes
  * so need another action
  * make sure to unsubscribe it on completion !
