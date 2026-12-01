@@ -125,6 +125,10 @@ public class LoreItemManager : MonoBehaviour
 
     private bool TryIncrementGroupIndex()
     {
+        // TODO complete this manager
+        // idk what all needs to be here yet but by this function i can tell it's unfinished
+        // on trello, "once player completes current collection, increment level"
+        // might also want an OnCollectionComplete action just for me :3
         return itemGroups[currentGroupIndex].IsComplete;
     }
 }
