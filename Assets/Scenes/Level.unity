@@ -5123,6 +5123,14 @@ PrefabInstance:
       propertyPath: m_Name
       value: KeySimple
       objectReference: {fileID: 0}
+    - target: {fileID: 5298020592195419977, guid: d40aa1d300e6594418ab79879a8ab7a8, type: 3}
+      propertyPath: OnHoverExit.m_PersistentCalls.m_Calls.Array.data[0].m_Target
+      value: 
+      objectReference: {fileID: 0}
+    - target: {fileID: 5298020592195419977, guid: d40aa1d300e6594418ab79879a8ab7a8, type: 3}
+      propertyPath: OnHoverEnter.m_PersistentCalls.m_Calls.Array.data[0].m_Target
+      value: 
+      objectReference: {fileID: 0}
     - target: {fileID: 8172312164175415116, guid: d40aa1d300e6594418ab79879a8ab7a8, type: 3}
       propertyPath: m_LocalPosition.x
       value: 25.28342
@@ -18977,6 +18985,18 @@ PrefabInstance:
       propertyPath: m_LocalEulerAnglesHint.z
       value: 0
       objectReference: {fileID: 0}
+    - target: {fileID: 7309704384140703378, guid: bb347b977a58aeb419a8ff392a8a828e, type: 3}
+      propertyPath: outlineWidth
+      value: 5
+      objectReference: {fileID: 0}
+    - target: {fileID: 7309704384140703378, guid: bb347b977a58aeb419a8ff392a8a828e, type: 3}
+      propertyPath: OnHoverExit.m_PersistentCalls.m_Calls.Array.data[0].m_Target
+      value: 
+      objectReference: {fileID: 0}
+    - target: {fileID: 7309704384140703378, guid: bb347b977a58aeb419a8ff392a8a828e, type: 3}
+      propertyPath: OnHoverEnter.m_PersistentCalls.m_Calls.Array.data[0].m_Target
+      value: 
+      objectReference: {fileID: 0}
     m_RemovedComponents: []
     m_RemovedGameObjects: []
     m_AddedGameObjects:
@@ -25412,6 +25432,18 @@ PrefabInstance:
     serializedVersion: 3
     m_TransformParent: {fileID: 936969889}
     m_Modifications:
+    - target: {fileID: -6665581006629503506, guid: 299a832bdd2d18c469057d93663b954c, type: 3}
+      propertyPath: outlineWidth
+      value: 5
+      objectReference: {fileID: 0}
+    - target: {fileID: -6665581006629503506, guid: 299a832bdd2d18c469057d93663b954c, type: 3}
+      propertyPath: OnHoverExit.m_PersistentCalls.m_Calls.Array.data[0].m_Target
+      value: 
+      objectReference: {fileID: 0}
+    - target: {fileID: -6665581006629503506, guid: 299a832bdd2d18c469057d93663b954c, type: 3}
+      propertyPath: OnHoverEnter.m_PersistentCalls.m_Calls.Array.data[0].m_Target
+      value: 
+      objectReference: {fileID: 0}
     - target: {fileID: 2264812168987846058, guid: 299a832bdd2d18c469057d93663b954c, type: 3}
       propertyPath: m_Name
       value: PaintingFamily
@@ -28210,9 +28242,21 @@ PrefabInstance:
       value: 
       objectReference: {fileID: 11400000, guid: ee000abcac1f81e48b35aaa2323fbd02, type: 2}
     - target: {fileID: 929724925214642814, guid: 273e4e49b78d73741bd64f66d49ea53c, type: 3}
+      propertyPath: outlineWidth
+      value: 5
+      objectReference: {fileID: 0}
+    - target: {fileID: 929724925214642814, guid: 273e4e49b78d73741bd64f66d49ea53c, type: 3}
       propertyPath: dialogueOnPickup
       value: 
       objectReference: {fileID: 11400000, guid: d989eaeb4df68f74ea1e66fae3e0bfa4, type: 2}
+    - target: {fileID: 929724925214642814, guid: 273e4e49b78d73741bd64f66d49ea53c, type: 3}
+      propertyPath: OnHoverExit.m_PersistentCalls.m_Calls.Array.data[0].m_Target
+      value: 
+      objectReference: {fileID: 0}
+    - target: {fileID: 929724925214642814, guid: 273e4e49b78d73741bd64f66d49ea53c, type: 3}
+      propertyPath: OnHoverEnter.m_PersistentCalls.m_Calls.Array.data[0].m_Target
+      value: 
+      objectReference: {fileID: 0}
     - target: {fileID: 1160299670909165185, guid: 273e4e49b78d73741bd64f66d49ea53c, type: 3}
       propertyPath: m_Name
       value: MothersDeathNotice
@@ -37455,6 +37499,14 @@ PrefabInstance:
       propertyPath: dialogueOnPickup
       value: 
       objectReference: {fileID: 11400000, guid: 0eb3e80a18897bb41bf279fecc876e56, type: 2}
+    - target: {fileID: -5349625222717588610, guid: dac073ac6d9e7d943a2c3567382adad7, type: 3}
+      propertyPath: OnHoverExit.m_PersistentCalls.m_Calls.Array.data[0].m_Target
+      value: 
+      objectReference: {fileID: 0}
+    - target: {fileID: -5349625222717588610, guid: dac073ac6d9e7d943a2c3567382adad7, type: 3}
+      propertyPath: OnHoverEnter.m_PersistentCalls.m_Calls.Array.data[0].m_Target
+      value: 
+      objectReference: {fileID: 0}
     - target: {fileID: 4222043137706690455, guid: dac073ac6d9e7d943a2c3567382adad7, type: 3}
       propertyPath: m_LocalScale.x
       value: 1.099
@@ -40260,6 +40312,18 @@ PrefabInstance:
     - target: {fileID: 4487773393138109543, guid: 85405847ece8c2746b507de4e08fb6d5, type: 3}
       propertyPath: m_LocalEulerAnglesHint.z
       value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 7903631644064258020, guid: 85405847ece8c2746b507de4e08fb6d5, type: 3}
+      propertyPath: outlineWidth
+      value: 5
+      objectReference: {fileID: 0}
+    - target: {fileID: 7903631644064258020, guid: 85405847ece8c2746b507de4e08fb6d5, type: 3}
+      propertyPath: OnHoverExit.m_PersistentCalls.m_Calls.Array.data[0].m_Target
+      value: 
+      objectReference: {fileID: 0}
+    - target: {fileID: 7903631644064258020, guid: 85405847ece8c2746b507de4e08fb6d5, type: 3}
+      propertyPath: OnHoverEnter.m_PersistentCalls.m_Calls.Array.data[0].m_Target
+      value: 
       objectReference: {fileID: 0}
     m_RemovedComponents: []
     m_RemovedGameObjects: []

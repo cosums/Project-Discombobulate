@@ -10,11 +10,13 @@ public class LoreItemCollectible : MonoBehaviour, IInteractable
     [SerializeField] UnityEvent OnHoverEnter;
     [SerializeField] UnityEvent OnHoverExit;
 
-    private HighlightObject highlightObject;
+    const float OUTLINE_WIDTH = 8;
+    private Outline outline;
 
     private void Awake()
     {
-        highlightObject = GetComponent<HighlightObject>();
+        outline = GetComponent<Outline>();
+        outline.OutlineWidth = 0;
     }
 
     public void InteractEnter()
@@ -32,13 +34,13 @@ public class LoreItemCollectible : MonoBehaviour, IInteractable
     public void HoverExit()
     {
         OnHoverExit.Invoke();
-        highlightObject?.DeHighlight();
+        outline.OutlineWidth = 0;
     }
 
     public void HoverEnter()
     {
         OnHoverEnter.Invoke();
-        highlightObject?.Highlight();
+        outline.OutlineWidth = OUTLINE_WIDTH;
     }
 
 }

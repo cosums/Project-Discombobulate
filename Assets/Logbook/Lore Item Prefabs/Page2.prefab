@@ -11,7 +11,7 @@ GameObject:
   - component: {fileID: 4222043137706690455}
   - component: {fileID: 1181670168803700825}
   - component: {fileID: -5349625222717588610}
-  - component: {fileID: -6076627695634989145}
+  - component: {fileID: 524964977394892399}
   m_Layer: 7
   m_Name: Page2
   m_TagString: Untagged
@@ -69,13 +69,14 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::LoreItemCollectible
   loreItemData: {fileID: 0}
+  dialogueOnPickup: {fileID: 0}
   OnInteractEnter:
     m_PersistentCalls:
       m_Calls: []
   OnHoverEnter:
     m_PersistentCalls:
       m_Calls:
-      - m_Target: {fileID: -6076627695634989145}
+      - m_Target: {fileID: 0}
         m_TargetAssemblyTypeName: HighlightObject, Assembly-CSharp
         m_MethodName: Highlight
         m_Mode: 1
@@ -90,7 +91,7 @@ MonoBehaviour:
   OnHoverExit:
     m_PersistentCalls:
       m_Calls:
-      - m_Target: {fileID: -6076627695634989145}
+      - m_Target: {fileID: 0}
         m_TargetAssemblyTypeName: HighlightObject, Assembly-CSharp
         m_MethodName: DeHighlight
         m_Mode: 1
@@ -102,7 +103,7 @@ MonoBehaviour:
           m_StringArgument: 
           m_BoolArgument: 0
         m_CallState: 2
---- !u!114 &-6076627695634989145
+--- !u!114 &524964977394892399
 MonoBehaviour:
   m_ObjectHideFlags: 0
   m_CorrespondingSourceObject: {fileID: 0}
@@ -111,12 +112,46 @@ MonoBehaviour:
   m_GameObject: {fileID: 5373575675773978587}
   m_Enabled: 1
   m_EditorHideFlags: 0
-  m_Script: {fileID: 11500000, guid: 522e7345d8bfb9149a22ebd27a2c10e4, type: 3}
+  m_Script: {fileID: 11500000, guid: 5fea29bb7c508c244a1f805a5fd3fc4d, type: 3}
   m_Name: 
-  m_EditorClassIdentifier: Assembly-CSharp::HighlightObject
-  highlightedColor: {r: 1, g: 1, b: 1, a: 1}
-  rendererParent: {fileID: 5373575675773978587}
-  renderers: []
+  m_EditorClassIdentifier: Assembly-CSharp::Outline
+  outlineMode: 0
+  outlineColor: {r: 1, g: 1, b: 1, a: 1}
+  outlineWidth: 2
+  precomputeOutline: 1
+  bakeKeys:
+  - {fileID: -2535976476770844397, guid: 05037506dc6daf24ca9854c54d3dafb8, type: 3}
+  bakeValues:
+  - data:
+    - {x: 0.009145889, y: 0.9997866, z: 0.018523771}
+    - {x: 0.009145889, y: 0.9997866, z: 0.018523771}
+    - {x: -0.0142770335, y: 0.99937844, z: 0.03223222}
+    - {x: -0.0142770335, y: 0.99937844, z: 0.03223222}
+    - {x: 0.009868218, y: 0.9987877, z: 0.048225764}
+    - {x: 0.009868218, y: 0.9987877, z: 0.048225764}
+    - {x: 0.009868218, y: 0.9987877, z: 0.048225764}
+    - {x: 0.009868218, y: 0.9987877, z: 0.048225764}
+    - {x: 0.0046949927, y: 0.999989, z: 0}
+    - {x: 0.0046949927, y: 0.999989, z: 0}
+    - {x: -0.0021882497, y: 0.9998857, z: -0.014961926}
+    - {x: 0.0046949927, y: 0.999989, z: 0}
+    - {x: -0.0021882497, y: 0.9998857, z: -0.014961926}
+    - {x: 0.009145889, y: 0.9997866, z: 0.018523771}
+    - {x: -0.0021882497, y: 0.9998857, z: -0.014961926}
+    - {x: -0.0021882497, y: 0.9998857, z: -0.014961926}
+    - {x: 0.004693425, y: 0.999655, z: -0.025841994}
+    - {x: 0.0046949927, y: 0.999989, z: 0}
+    - {x: 0.004693425, y: 0.999655, z: -0.025841994}
+    - {x: 0.021354461, y: 0.9990355, z: -0.038368475}
+    - {x: 0.009868218, y: 0.9987877, z: -0.048225764}
+    - {x: 0.021354461, y: 0.9990355, z: -0.038368475}
+    - {x: 0.0019986434, y: 0.9994562, z: -0.03291175}
+    - {x: 0.0019986434, y: 0.9994562, z: -0.03291175}
+    - {x: -0.0024836364, y: 0.99990666, z: -0.013434013}
+    - {x: -0.0024836364, y: 0.99990666, z: -0.013434013}
+    - {x: 0.032562073, y: 0.99945813, z: 0.00480167}
+    - {x: 0.009145889, y: 0.9997866, z: 0.018523771}
+    - {x: 0.032562073, y: 0.99945813, z: 0.00480167}
 --- !u!1001 &2643525324462019628
 PrefabInstance:
   m_ObjectHideFlags: 0
