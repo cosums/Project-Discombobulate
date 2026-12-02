@@ -40,12 +40,13 @@ public class DoorController : MonoBehaviour, IInteractable
 
     public void HoverEnter()
     {
-        //throw new System.NotImplementedException();
+        InteractTextUI.Instance.SetText("[E] " + "Open");
+
     }
 
     public void HoverExit()
     {
-        //throw new System.NotImplementedException();
+        InteractTextUI.Instance.HideText();
     }
 
     public void InteractEnter()
@@ -53,5 +54,7 @@ public class DoorController : MonoBehaviour, IInteractable
         Debug.Log("Tried opening door!");
         OpenDoor(!_open);
         OnTryOpenDoor();
+
+        InteractTextUI.Instance.HideText();
     }
 }

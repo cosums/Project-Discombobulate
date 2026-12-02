@@ -27,20 +27,23 @@ public class LoreItemCollectible : MonoBehaviour, IInteractable
             DialogueSystem.Instance.PlayDialogue(dialogueOnPickup);
         }
 
-        InspectObjectUI.Instance.Show(loreItemData); // TODO UNCOMMENT ME
-        // commented out to test if subtitles work at base
+        InspectObjectUI.Instance.Show(loreItemData);
+
+        InteractTextUI.Instance.HideText();
     }
 
     public void HoverExit()
     {
         OnHoverExit.Invoke();
         outline.OutlineWidth = 0;
+        InteractTextUI.Instance.HideText();
     }
 
     public void HoverEnter()
     {
         OnHoverEnter.Invoke();
         outline.OutlineWidth = OUTLINE_WIDTH;
+        InteractTextUI.Instance.SetText("[E] " + "Inspect");
     }
 
 }
