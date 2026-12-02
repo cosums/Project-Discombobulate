@@ -63,6 +63,7 @@ public class ProgressManager : MonoBehaviour
         if(currentStageIndex >= stages.Count )
         {
             Debug.LogWarning($"ProgressManager tried to advance past {previous} but it was the last stage");
+            currentStageIndex--;
             return;
         }
         ProgressStage next = stages[currentStageIndex];

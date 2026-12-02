@@ -14,6 +14,7 @@ public class LoreItemManager : MonoBehaviour
     public static LoreItemManager Instance;
 
     public static Action OnCollectionChanged; // calls when player unlocks a new lore item
+    public static Action<string> OnCollectionCompleted = (string itemGroupName) => { };
 
     /// <summary>
     /// Each level has a list of lore items that need to be collected
@@ -74,6 +75,7 @@ public class LoreItemManager : MonoBehaviour
         Debug.Log($"Collected {loreItem.name} from {itemGroups[loreItem.groupIndex].name}");
 
         OnCollectionChanged?.Invoke();
+        TryIncrementGroupIndex();
 
         return true;
     }
@@ -123,12 +125,20 @@ public class LoreItemManager : MonoBehaviour
         return false;
     }
 
-    private bool TryIncrementGroupIndex()
+    /// <summary>
+    /// Checks if the current group is complete, and moves on to the next group if so.
+    /// </summary>
+    /// <returns>true if successful, false otherwise</returns>
+    public bool TryIncrementGroupIndex()
     {
-        // TODO complete this manager
-        // idk what all needs to be here yet but by this function i can tell it's unfinished
-        // on trello, "once player completes current collection, increment level"
-        // might also want an OnCollectionComplete action just for me :3
-        return itemGroups[currentGroupIndex].IsComplete;
+        if(itemGroups[currentGroupIndex].IsComplete)
+        {
+            currentGroupIndex++;
+            OnCollectionCompleted(itemGroups[currentGroupIndex].name);
+            return true;
+        } else
+        {
+            return false;
+        }
     }
 }
