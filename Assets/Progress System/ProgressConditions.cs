@@ -27,13 +27,19 @@ public abstract class ProgressCondition
 // TODO
 public class LoreItemsCollectedProgressCondition : ProgressCondition
 {
+    private string _groupToComplete;
     public LoreItemsCollectedProgressCondition(string itemGroupName) { 
-        // TODO get item group from name
-        // TODO attach CheckItemGroup to LoreItemManager.OnCollectionChanged
-        // TODO change MarkComplete to detach the above
+        _groupToComplete = itemGroupName;
+
+        LoreItemManager.Instance.OnCollectionCompleted += (string name) => { 
+            if(name == _groupToComplete)
+            {
+                MarkComplete();
+            }
+        }
     }
 
-    // TODO create CheckItemGroup that calls MarkComplete if it is correct & complete
+    // TODO detach from OnCollectionCompleted later somehow?
 }
 
 // TODO

@@ -22,9 +22,9 @@ public class ProgressManager : MonoBehaviour
     /// </summary>
     [SerializeField] private List<ProgressStage> stages = new List<ProgressStage>();
     private int currentStageIndex = 0;
+    public Action<string, string> OnStageChanged = (string previous, string next) => { };
 
     public static ProgressManager Instance;
-    public Action<string, string> OnStageChanged = (string previous, string next) => { };
 
     private void Awake()
     {
