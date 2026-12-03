@@ -14,6 +14,8 @@ public enum GameState {
 
 public class GameManager : MonoBehaviour
 {
+    public bool RanFirstLoad = false;
+
     public static GameManager Instance;
     public GameState CurrentState { get; private set; }
     

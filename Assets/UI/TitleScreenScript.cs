@@ -22,6 +22,8 @@ public class TitleScreenScript : MonoBehaviour
 
     public Button QuitButton;
 
+    public GameObject ContentWarning;
+
 
     // Start is called once before the first execution of Update after the MonoBehaviour is created
     void Start()
@@ -32,6 +34,9 @@ public class TitleScreenScript : MonoBehaviour
         loadGameButton.onClick.AddListener(OnLoadClick);
         settingsButton.onClick.AddListener(OnSettingsClick);
         QuitButton.onClick.AddListener(OnQuit);
+
+        ContentWarning.SetActive(!GameManager.Instance.RanFirstLoad);
+        GameManager.Instance.RanFirstLoad = true;
     }
 
     void OnDestroy()
