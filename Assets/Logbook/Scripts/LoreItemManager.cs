@@ -14,6 +14,7 @@ public class LoreItemManager : MonoBehaviour
     public static LoreItemManager Instance;
 
     public static Action OnCollectionChanged; // calls when player unlocks a new lore item
+    public static Action<string> OnCollectionCompleted = (string itemGroupName) => { };
 
     /// <summary>
     /// Each level has a list of lore items that need to be collected
@@ -74,6 +75,7 @@ public class LoreItemManager : MonoBehaviour
         Debug.Log($"Collected {loreItem.name} from {itemGroups[loreItem.groupIndex].name}");
 
         OnCollectionChanged?.Invoke();
+        TryIncrementGroupIndex();
 
         return true;
     }
@@ -123,8 +125,20 @@ public class LoreItemManager : MonoBehaviour
         return false;
     }
 
-    private bool TryIncrementGroupIndex()
+    /// <summary>
+    /// Checks if the current group is complete, and moves on to the next group if so.
+    /// </summary>
+    /// <returns>true if successful, false otherwise</returns>
+    public bool TryIncrementGroupIndex()
     {
-        return itemGroups[currentGroupIndex].IsComplete;
+        if(itemGroups[currentGroupIndex].IsComplete)
+        {
+            currentGroupIndex++;
+            OnCollectionCompleted(itemGroups[currentGroupIndex].name);
+            return true;
+        } else
+        {
+            return false;
+        }
     }
 }

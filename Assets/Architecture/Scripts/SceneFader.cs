@@ -12,7 +12,8 @@ public class SceneFader : MonoBehaviour
         if (Instance == null) Instance = this;
         else { Destroy(gameObject); return; }
         
-        DontDestroyOnLoad(gameObject);
+        //DontDestroyOnLoad(gameObject);
+        // Handled by a root gameobj
     }
 
     public async void FadeToScene(string scene)
@@ -41,6 +42,5 @@ public class SceneFader : MonoBehaviour
         }
 
         FaderGroup.alpha = endAlpha;
-        GameManager.Instance.ChangeState(GameState.Playing);
     }
 }

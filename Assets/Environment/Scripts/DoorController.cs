@@ -1,3 +1,4 @@
+using System;
 using UnityEngine;
 using UnityEngine.InputSystem;
 
@@ -5,6 +6,7 @@ public class DoorController : MonoBehaviour, IInteractable
 {
     // I adoor this script guys
     // reply to my code comments im so lonely
+    // hi so lonely im dad
     
     [SerializeField] private Transform m_DoorPivot;
     [SerializeField] private Vector3 m_DoorOpenRotation;
@@ -15,6 +17,8 @@ public class DoorController : MonoBehaviour, IInteractable
     private bool _open = false;
     private bool _done = false;
 
+    public Action OnTryOpenDoor = () => { };
+
     void Update()
     {
         Vector3 targetRot = _open ? m_DoorOpenRotation : _closeRotation;
@@ -24,6 +28,8 @@ public class DoorController : MonoBehaviour, IInteractable
         m_DoorPivot.localRotation = Quaternion.Lerp(Quaternion.Euler(startRot), Quaternion.Euler(targetRot), _progress);
 
         _done = targetRot == m_DoorPivot.localEulerAngles;
+
+        
     }
 
     public void OpenDoor(bool open)
@@ -34,17 +40,21 @@ public class DoorController : MonoBehaviour, IInteractable
 
     public void HoverEnter()
     {
-        //throw new System.NotImplementedException();
+        InteractTextUI.Instance.SetText("[E] " + "Open");
+
     }
 
     public void HoverExit()
     {
-        //throw new System.NotImplementedException();
+        InteractTextUI.Instance.HideText();
     }
 
     public void InteractEnter()
     {
         Debug.Log("Tried opening door!");
         OpenDoor(!_open);
+        OnTryOpenDoor();
+
+        InteractTextUI.Instance.HideText();
     }
 }
