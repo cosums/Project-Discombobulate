@@ -7,12 +7,16 @@ using UnityEngine;
  * but instead of actions it has completion conditions
  * and instead of jobs it has game progress stages
  * 
- * planned ProgressConditions
- * - Lore Items Collected
- * - Therapy Succeeded
- * 
  * TODO plan to hook up to the save manager
  */
+
+ProgressStage dummyStage = new ProgressStage("dummy", [
+    new TherapySuccessfulProgressCondition()
+    ]
+);
+ProgressStage dummyWinStage = new ProgressStage("dummyWin", [
+    new UncompletableProgressCondition()
+    ]);
 
 public class ProgressManager : MonoBehaviour
 {
@@ -69,6 +73,7 @@ public class ProgressManager : MonoBehaviour
         ProgressStage next = stages[currentStageIndex];
         next.SetActive();
         OnStageChanged(prev.name, next.name);
+        Debug.Log("Exiting progress stage " + prev.name + ", entering progress stage " + next.name);
         // TODO is that all?
     }
 
@@ -95,12 +100,18 @@ public class ProgressStage
 {
     /// <summary>
     /// Unique and human-readable name for this stage. Use this for referencing stuff, 
-    /// as it will survive if we add/remove stages, whereas an index.
+    /// as it will survive if we add/remove stages, whereas an index won't.
     /// </summary>
-    [SerializeField] public String name;
+    public String name;
     public Action OnActive = () => { };
     public Action OnComplete = () => { };
-    [SerializeField] private List<ProgressCondition> conditions = new List<ProgressCondition>(); // TODO
+    private List<ProgressCondition> conditions = new List<ProgressCondition>(); // TODO
+
+    public ProgressStage(string name, List<ProgressCondition> conditions)
+    {
+        this.name = name;
+        this.conditions = conditions;
+    }
 
     /// <summary>
     /// Initializes the stage so it is ready to start checking things.
@@ -109,6 +120,7 @@ public class ProgressStage
     {
         for(int i = 0; i < conditions.Count; i++) {
             conditions[i].OnComplete += CheckStageCompletion;
+            conditions[i].MarkActive();
         }
         OnActive();
     }

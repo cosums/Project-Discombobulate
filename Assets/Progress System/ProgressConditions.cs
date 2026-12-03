@@ -3,7 +3,16 @@ using System;
 public abstract class ProgressCondition
 {
     private bool _isComplete = false;
+    private bool _isActive = false;
     public Action OnComplete = () => { };
+
+    /// <summary>
+    /// Allows this ProgressCondition to start checking for whether it is complete.
+    /// </summary>
+    public virtual void MarkActive()
+    {
+        _isActive = true;
+    }
 
     /// <summary>
     /// Reports whether this progress condition is complete.
@@ -11,6 +20,7 @@ public abstract class ProgressCondition
     /// <returns></returns>
     public virtual bool IsComplete()
     {
+        if(!_isActive) return false;
         return _isComplete;
     }
 
@@ -19,6 +29,8 @@ public abstract class ProgressCondition
     /// </summary>
     protected virtual void MarkComplete()
     {
+        if (!_isActive) return;
+
         _isComplete = true;
         OnComplete();
     }
@@ -26,7 +38,16 @@ public abstract class ProgressCondition
     /// <summary>
     /// Unsubscribes from any Actions that this condition subscribed to
     /// </summary>
-    public virtual abstract void UnsubscribeAll(); // TODO call detach on Stage completion
+    public virtual abstract void UnsubscribeAll();
+}
+
+public class UncompletableProgressCondition : ProgressCondition
+{
+    override public void UnsubscribeAll() { }
+    protected override void MarkComplete()
+    {
+        Debug.LogWarning("Tried to mark an UncompletableProgressCondition as complete");
+    }
 }
 
 public class LoreItemsCollectedProgressCondition : ProgressCondition
@@ -45,9 +66,14 @@ public class LoreItemsCollectedProgressCondition : ProgressCondition
 
     private void onCollectionCompletedAttachment(string name)
     {
+        if (!_isActive) return;
         if (name == getGroup())
         {
+            Debug.Log("Correct collection completed :)");
             MarkComplete();
+        } else
+        {
+            Debug.LogWarning("Item collection " + name + " was completed at a progress stage where it was not expected");
         }
     }
 
@@ -57,12 +83,14 @@ public class LoreItemsCollectedProgressCondition : ProgressCondition
     }
 }
 
-// TODO
 public class TherapySuccessfulProgressCondition : ProgressCondition
 {
-    public TherapySuccessfulProgressCondition()
+    public TherapySuccessfulProgressCondition() { }
+
+    public override void MarkActive()
     {
         DialogueSystem.Instance.OnDialogueSuccess += MarkComplete;
+        base.MarkActive();
     }
 
     public override void UnsubscribeAll()
