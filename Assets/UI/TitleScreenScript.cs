@@ -4,13 +4,21 @@ using TMPro;
 
 public class TitleScreenScript : MonoBehaviour
 {
+    [SerializeField]
+    private Canvas titleScreen;
+    [SerializeField]
+    private Canvas saveScreen;
+    [SerializeField]
+    private Canvas settingsScreen;
 
-    public Canvas titleScreen;
-    public Canvas saveScreen;
-
-    public Button newGameButton;
-    public Button contGameButton;
-    public Button loadGameButton;
+    [SerializeField]
+    private Button newGameButton;
+    [SerializeField]
+    private Button contGameButton;
+    [SerializeField]
+    private Button loadGameButton;
+    [SerializeField]
+    private Button settingsButton;
 
 
     // Start is called once before the first execution of Update after the MonoBehaviour is created
@@ -20,6 +28,7 @@ public class TitleScreenScript : MonoBehaviour
         newGameButton.onClick.AddListener(OnNewClick);
         contGameButton.onClick.AddListener(OnContClick);
         loadGameButton.onClick.AddListener(OnLoadClick);
+        settingsButton.onClick.AddListener(OnSettingsClick);
     }
 
     void OnNewClick()
@@ -27,6 +36,7 @@ public class TitleScreenScript : MonoBehaviour
         Debug.Log("Button clicked!");
         saveScreen.enabled = true;
         titleScreen.enabled = false;
+        settingsScreen.enabled = false;
     }
 
     void OnContClick()
@@ -34,6 +44,7 @@ public class TitleScreenScript : MonoBehaviour
         Debug.Log("Button clicked!");
         saveScreen.enabled = true;
         titleScreen.enabled = false;
+        settingsScreen.enabled = false;
     }
     
     void OnLoadClick()
@@ -41,6 +52,15 @@ public class TitleScreenScript : MonoBehaviour
         Debug.Log("Button clicked!");
         saveScreen.enabled = true;
         titleScreen.enabled = false;
+        settingsScreen.enabled = false;
+    }
+
+    void OnSettingsClick()
+    {
+        Debug.Log("Button clicked!");
+        saveScreen.enabled = false;
+        titleScreen.enabled = false;
+        settingsScreen.enabled = true;
     }
 
 }

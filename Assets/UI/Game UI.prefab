@@ -264,6 +264,7 @@ RectTransform:
   - {fileID: 7961465928980120285}
   - {fileID: 2448493442603580188}
   - {fileID: 6307661057092016069}
+  - {fileID: 3372043041742790841}
   m_Father: {fileID: 0}
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
   m_AnchorMin: {x: 0, y: 0}
@@ -387,6 +388,26 @@ PrefabInstance:
       value: 0
       objectReference: {fileID: 0}
     - target: {fileID: 5950681707474387989, guid: bde87544a6491d6439b0bff505bf629d, type: 3}
+      propertyPath: m_AnchoredPosition.y
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 6071498847276942303, guid: bde87544a6491d6439b0bff505bf629d, type: 3}
+      propertyPath: m_AnchorMax.y
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 6071498847276942303, guid: bde87544a6491d6439b0bff505bf629d, type: 3}
+      propertyPath: m_AnchorMin.y
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 6071498847276942303, guid: bde87544a6491d6439b0bff505bf629d, type: 3}
+      propertyPath: m_SizeDelta.x
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 6071498847276942303, guid: bde87544a6491d6439b0bff505bf629d, type: 3}
+      propertyPath: m_AnchoredPosition.x
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 6071498847276942303, guid: bde87544a6491d6439b0bff505bf629d, type: 3}
       propertyPath: m_AnchoredPosition.y
       value: 0
       objectReference: {fileID: 0}
@@ -756,20 +777,9 @@ PrefabInstance:
       objectReference: {fileID: 0}
     m_RemovedComponents: []
     m_RemovedGameObjects: []
-    m_AddedGameObjects:
-    - targetCorrespondingSourceObject: {fileID: 1690157150193054575, guid: c16431ed52517f64da81388cd7909aaf, type: 3}
-      insertIndex: 2
-      addedObject: {fileID: 7320440745103549547}
-    - targetCorrespondingSourceObject: {fileID: 1690157150193054575, guid: c16431ed52517f64da81388cd7909aaf, type: 3}
-      insertIndex: 4
-      addedObject: {fileID: 5990709483489369077}
+    m_AddedGameObjects: []
     m_AddedComponents: []
   m_SourcePrefab: {fileID: 100100000, guid: c16431ed52517f64da81388cd7909aaf, type: 3}
---- !u!224 &5776467248004940997 stripped
-RectTransform:
-  m_CorrespondingSourceObject: {fileID: 1690157150193054575, guid: c16431ed52517f64da81388cd7909aaf, type: 3}
-  m_PrefabInstance: {fileID: 5142695855950968746}
-  m_PrefabAsset: {fileID: 0}
 --- !u!224 &6953174221573803022 stripped
 RectTransform:
   m_CorrespondingSourceObject: {fileID: 2819294869868772260, guid: c16431ed52517f64da81388cd7909aaf, type: 3}

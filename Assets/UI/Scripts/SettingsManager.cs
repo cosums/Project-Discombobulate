@@ -7,10 +7,12 @@ public class SettingsManager : MonoBehaviour
 {
     private bool _paused = false;
     public GameObject SettingsPanel;
+    public GameObject SettingsUIConfigPanel;
 
     void Start()
     {
         SettingsPanel.SetActive(false);
+        SettingsUIConfigPanel.SetActive(false);
     }
 
     void Update()
@@ -35,6 +37,7 @@ public class SettingsManager : MonoBehaviour
     private void SetPause(bool toPause)
     {
         SettingsPanel.SetActive(toPause);
+        SettingsUIConfigPanel.SetActive(toPause);
     }
 
     public void Resume()
