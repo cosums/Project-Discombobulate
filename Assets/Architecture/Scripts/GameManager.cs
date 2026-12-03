@@ -32,7 +32,7 @@ public class GameManager : MonoBehaviour
             DontDestroyOnLoad(gameObject);
 
             // for debug purposes!
-            if (SceneManager.GetActiveScene().name != m_StartScene)
+            if (SceneManager.GetActiveScene().name == m_LevelScene)
             {
                 ChangeState(GameState.Playing);
             } else {
@@ -120,5 +120,10 @@ public class GameManager : MonoBehaviour
     private void HandleSummoning()
     {
         ChangeState(GameState.Therapy);
+    }
+
+    public void QuitGame()
+    {
+        Application.Quit();
     }
 }
