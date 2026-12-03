@@ -12,6 +12,7 @@ public class TitleScreenScript : MonoBehaviour
     public Button contGameButton;
     public Button loadGameButton;
 
+
     // Start is called once before the first execution of Update after the MonoBehaviour is created
     void Start()
     {

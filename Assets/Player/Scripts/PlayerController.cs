@@ -180,4 +180,12 @@ public class PlayerController : MonoBehaviour
             default: return WalkSpeed;
         }
     }
+
+    public bool getIsSprinting() {
+        return isSprinting;
+    }
+
+    public bool getIsCrouching() {
+        return isCrouching;
+    }
 }
