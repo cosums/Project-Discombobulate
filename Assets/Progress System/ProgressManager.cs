@@ -10,13 +10,14 @@ using UnityEngine;
  * TODO plan to hook up to the save manager
  */
 
-ProgressStage dummyStage = new ProgressStage("dummy", [
+/*ProgressStage dummyStage = new ProgressStage("dummy", [
     new TherapySuccessfulProgressCondition()
     ]
 );
-ProgressStage dummyWinStage = new ProgressStage("dummyWin", [
+ProgressStage dummyWinStage = new ProgressStage("dummyWin", new List<ProgressCondition>([
     new UncompletableProgressCondition()
-    ]);
+    ])
+);*/
 
 public class ProgressManager : MonoBehaviour
 {
