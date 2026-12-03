@@ -35,6 +35,8 @@ public class GameManager : MonoBehaviour
             if (SceneManager.GetActiveScene().name != m_StartScene)
             {
                 ChangeState(GameState.Playing);
+            } else {
+                ChangeState(GameState.MainMenu);
             }
 
         } else
@@ -68,6 +70,11 @@ public class GameManager : MonoBehaviour
     }
 
     public void RestoreSave()
+    {
+        m_SceneFader.FadeToScene(m_LevelScene);
+    }
+
+    public void StartGame()
     {
         m_SceneFader.FadeToScene(m_LevelScene);
     }

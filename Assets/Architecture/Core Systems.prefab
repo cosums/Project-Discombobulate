@@ -240,7 +240,7 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 9e404ad878ae6534faba1ea5c6f49ec6, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::GameManager
-  m_StartScene: Menu
+  m_StartScene: MainMenu
   m_LevelScene: Level
   m_SceneFader: {fileID: 790539681870923219}
 --- !u!1 &3576854847581053480
