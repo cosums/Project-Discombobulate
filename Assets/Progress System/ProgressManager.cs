@@ -3,36 +3,11 @@ using System.Collections.Generic;
 using UnityEngine;
 
 // plan
-/* kind of reference the badger sett sim job action manager
- * but instead of actions it has completion conditions
- * and instead of jobs it has game progress stages
- * 
+/* 
  * TODO hook up to the save manager
+ * save a list of strings that are the names of the stages fully completed so far?
+ * might depend on how we receive save data, and on how LoreItemManager receives save data.
  */
-
-
-// kindof a bandaid fix to not being able to create a list of ProgressConditions in editor
-/*[Serializable]
-public struct StandardStageInitializer
-{
-    public String name;
-    public bool isCompletionStage;
-    public String itemGroupToComplete;
-
-    public ProgressStage CreateStandardProgressStage()
-    {
-        if(isCompletionStage)
-        {
-            ProgressCondition[] c = new ProgressCondition[] { new UncompletableProgressCondition() };
-            return new ProgressStage(name, new List<ProgressCondition>(c));
-        }
-
-        ProgressCondition[] conds = new ProgressCondition[2];
-        conds[0] = new LoreItemsCollectedProgressCondition(itemGroupToComplete);
-        conds[1] = new TherapySuccessfulProgressCondition();
-        return new ProgressStage(name, new List<ProgressCondition>(conds));
-    }
-}*/
 
 
 public class ProgressManager : MonoBehaviour
@@ -47,6 +22,10 @@ public class ProgressManager : MonoBehaviour
 
     public static ProgressManager Instance;
 
+    /// <summary>
+    /// Create ProgressStages based on the lore item groups in the LoreItemManager.
+    /// </summary>
+    /// <returns></returns>
     public static List<ProgressStage> CreateStages()
     {
         List<ProgressStage> stages = new List<ProgressStage>();
@@ -118,6 +97,7 @@ public class ProgressManager : MonoBehaviour
     // oh well they stay :D
     public int GetCurrentStageIndex() { return currentStageIndex; }
     public int GetFinalStageIndex() { return stages.Count - 1; }
+    public int GetPenultimateStageIndex() { return stages.Count - 2; }
     public ProgressStage GetCurrentStage() { return stages[currentStageIndex];}
     public ProgressStage GetStageByName(string name) { return stages.Find(x => x.name == name); }
     public ProgressStage GetStage(int index) {
