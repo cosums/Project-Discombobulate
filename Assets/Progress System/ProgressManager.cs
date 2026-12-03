@@ -128,7 +128,6 @@ public class ProgressStage
         if(isComplete)
         {
             OnStageCompletion();
-            // TODO anything else here?
         }
     }
 
@@ -140,9 +139,9 @@ public class ProgressStage
         for (int i = 0; i < conditions.Count; i++)
         {
             conditions[i].OnComplete -= CheckStageCompletion;
+            conditions[i].UnsubscribeAll();
         }
         OnComplete();
-        // TODO anything else here?
     }
 }
 

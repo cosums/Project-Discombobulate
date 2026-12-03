@@ -22,28 +22,51 @@ public abstract class ProgressCondition
         _isComplete = true;
         OnComplete();
     }
+
+    /// <summary>
+    /// Unsubscribes from any Actions that this condition subscribed to
+    /// </summary>
+    public virtual abstract void UnsubscribeAll(); // TODO call detach on Stage completion
 }
 
-// TODO
 public class LoreItemsCollectedProgressCondition : ProgressCondition
 {
     private string _groupToComplete;
     public LoreItemsCollectedProgressCondition(string itemGroupName) { 
         _groupToComplete = itemGroupName;
 
-        LoreItemManager.Instance.OnCollectionCompleted += (string name) => { 
-            if(name == _groupToComplete)
-            {
-                MarkComplete();
-            }
+        LoreItemManager.Instance.OnCollectionCompleted += onCollectionCompletedAttachment;
+    }
+
+    private string getGroup()
+    {
+        return _groupToComplete;
+    }
+
+    private void onCollectionCompletedAttachment(string name)
+    {
+        if (name == getGroup())
+        {
+            MarkComplete();
         }
     }
 
-    // TODO detach from OnCollectionCompleted later somehow?
+    override public void UnsubscribeAll()
+    {
+        LoreItemManager.Instance.OnCollectionCompleted -= onCollectionCompletedAttachment;
+    }
 }
 
 // TODO
 public class TherapySuccessfulProgressCondition : ProgressCondition
 {
+    public TherapySuccessfulProgressCondition()
+    {
+        DialogueSystem.Instance.OnDialogueSuccess += MarkComplete;
+    }
 
+    public override void UnsubscribeAll()
+    {
+        DialogueSystem.Instance.OnDialogueSuccess -= MarkComplete;
+    }
 }
