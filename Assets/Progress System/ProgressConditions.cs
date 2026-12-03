@@ -1,9 +1,10 @@
 using System;
+using UnityEngine;
 
 public abstract class ProgressCondition
 {
-    private bool _isComplete = false;
-    private bool _isActive = false;
+    protected bool _isComplete = false;
+    protected bool _isActive = false;
     public Action OnComplete = () => { };
 
     /// <summary>
@@ -38,7 +39,7 @@ public abstract class ProgressCondition
     /// <summary>
     /// Unsubscribes from any Actions that this condition subscribed to
     /// </summary>
-    public virtual abstract void UnsubscribeAll();
+    public abstract void UnsubscribeAll();
 }
 
 public class UncompletableProgressCondition : ProgressCondition
@@ -56,7 +57,7 @@ public class LoreItemsCollectedProgressCondition : ProgressCondition
     public LoreItemsCollectedProgressCondition(string itemGroupName) { 
         _groupToComplete = itemGroupName;
 
-        LoreItemManager.Instance.OnCollectionCompleted += onCollectionCompletedAttachment;
+        LoreItemManager.OnCollectionCompleted += onCollectionCompletedAttachment;
     }
 
     private string getGroup()
@@ -79,7 +80,7 @@ public class LoreItemsCollectedProgressCondition : ProgressCondition
 
     override public void UnsubscribeAll()
     {
-        LoreItemManager.Instance.OnCollectionCompleted -= onCollectionCompletedAttachment;
+        LoreItemManager.OnCollectionCompleted -= onCollectionCompletedAttachment;
     }
 }
 
