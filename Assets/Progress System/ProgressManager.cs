@@ -7,17 +7,33 @@ using UnityEngine;
  * but instead of actions it has completion conditions
  * and instead of jobs it has game progress stages
  * 
- * TODO plan to hook up to the save manager
+ * TODO hook up to the save manager
  */
 
-/*ProgressStage dummyStage = new ProgressStage("dummy", [
-    new TherapySuccessfulProgressCondition()
-    ]
-);
-ProgressStage dummyWinStage = new ProgressStage("dummyWin", new List<ProgressCondition>([
-    new UncompletableProgressCondition()
-    ])
-);*/
+
+// kindof a bandaid fix to not being able to create a list of ProgressConditions in editor
+/*[Serializable]
+public struct StandardStageInitializer
+{
+    public String name;
+    public bool isCompletionStage;
+    public String itemGroupToComplete;
+
+    public ProgressStage CreateStandardProgressStage()
+    {
+        if(isCompletionStage)
+        {
+            ProgressCondition[] c = new ProgressCondition[] { new UncompletableProgressCondition() };
+            return new ProgressStage(name, new List<ProgressCondition>(c));
+        }
+
+        ProgressCondition[] conds = new ProgressCondition[2];
+        conds[0] = new LoreItemsCollectedProgressCondition(itemGroupToComplete);
+        conds[1] = new TherapySuccessfulProgressCondition();
+        return new ProgressStage(name, new List<ProgressCondition>(conds));
+    }
+}*/
+
 
 public class ProgressManager : MonoBehaviour
 {
@@ -25,11 +41,28 @@ public class ProgressManager : MonoBehaviour
     /// List of all stages of the game. 
     /// The last stage should semantically be a "completed game" stage.
     /// </summary>
-    [SerializeField] private List<ProgressStage> stages = new List<ProgressStage>();
+    private List<ProgressStage> stages = new List<ProgressStage>();
     private int currentStageIndex = 0;
     public Action<string, string> OnStageChanged = (string previous, string next) => { };
 
     public static ProgressManager Instance;
+
+    public static List<ProgressStage> CreateStages()
+    {
+        List<ProgressStage> stages = new List<ProgressStage>();
+        List<String> names = LoreItemManager.Instance.GetItemGroupNames();
+        foreach(string n in names)
+        {
+            ProgressStage s = new ProgressStage(n, new List<ProgressCondition> {
+                new LoreItemsCollectedProgressCondition(n),
+                new TherapySuccessfulProgressCondition()
+            });
+            stages.Add(s);
+        }
+        ProgressStage last = new ProgressStage("GameComplete", new List<ProgressCondition> { new UncompletableProgressCondition() });
+        stages.Add(last);
+        return stages;
+    }
 
     private void Awake()
     {
@@ -41,6 +74,8 @@ public class ProgressManager : MonoBehaviour
         }
 
         Instance = this;
+
+        this.stages = CreateStages();
 
         if(stages.Count <= 0)
         {
@@ -106,7 +141,7 @@ public class ProgressStage
     public String name;
     public Action OnActive = () => { };
     public Action OnComplete = () => { };
-    private List<ProgressCondition> conditions = new List<ProgressCondition>(); // TODO
+    private List<ProgressCondition> conditions = new List<ProgressCondition>();
 
     public ProgressStage(string name, List<ProgressCondition> conditions)
     {

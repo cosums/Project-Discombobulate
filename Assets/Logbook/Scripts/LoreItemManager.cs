@@ -29,6 +29,17 @@ public class LoreItemManager : MonoBehaviour
         public bool IsComplete => collected.Count >= items.Count;
     }
 
+    public List<String> GetItemGroupNames()
+    {
+        // how come there aint no map function
+        List<String> names = new List<String>();
+        foreach(ItemGroup g in itemGroups)
+        {
+            names.Add(g.name);
+        }
+        return names;
+    }
+
     private void Awake()
     {
         if (Instance != null && Instance != this)
@@ -134,10 +145,11 @@ public class LoreItemManager : MonoBehaviour
         if(itemGroups[currentGroupIndex].IsComplete)
         {
             currentGroupIndex++;
-            OnCollectionCompleted(itemGroups[currentGroupIndex].name);
+            OnCollectionCompleted.Invoke(itemGroups[currentGroupIndex].name);
             return true;
         } else
         {
+            // Debug.Log("Collection " + itemGroups[currentGroupIndex].name + " not complete. " + itemGroups[currentGroupIndex].collected.Count  + " out of " + itemGroups[currentGroupIndex].items.Count);
             return false;
         }
     }

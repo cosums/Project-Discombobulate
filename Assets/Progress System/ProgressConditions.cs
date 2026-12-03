@@ -53,11 +53,17 @@ public class UncompletableProgressCondition : ProgressCondition
 
 public class LoreItemsCollectedProgressCondition : ProgressCondition
 {
-    private string _groupToComplete;
+    string _groupToComplete;
     public LoreItemsCollectedProgressCondition(string itemGroupName) { 
         _groupToComplete = itemGroupName;
 
         LoreItemManager.OnCollectionCompleted += onCollectionCompletedAttachment;
+    }
+
+    public override void MarkActive()
+    {
+        LoreItemManager.OnCollectionCompleted += onCollectionCompletedAttachment;
+        base.MarkActive();
     }
 
     private string getGroup()
