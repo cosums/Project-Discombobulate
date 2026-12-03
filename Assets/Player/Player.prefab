@@ -234,6 +234,7 @@ MonoBehaviour:
     serializedVersion: 2
     m_Bits: 1
   m_SaltPlaceIndicator: {fileID: 5720770750368724727}
+  m_SaltIndicatorRenderer: {fileID: 1035771912778079303}
   m_FloorAngle: 10
 --- !u!1 &3788858954456708489
 GameObject:
@@ -843,6 +844,10 @@ PrefabInstance:
       propertyPath: m_Name
       value: SaltRing
       objectReference: {fileID: 0}
+    - target: {fileID: 1383672170303999849, guid: 16655fb361826b94ab1ce4afd76171f2, type: 3}
+      propertyPath: m_Enabled
+      value: 0
+      objectReference: {fileID: 0}
     - target: {fileID: 8711350441407080328, guid: 16655fb361826b94ab1ce4afd76171f2, type: 3}
       propertyPath: m_LocalScale.x
       value: 1
@@ -904,6 +909,11 @@ PrefabInstance:
     m_AddedGameObjects: []
     m_AddedComponents: []
   m_SourcePrefab: {fileID: 100100000, guid: 16655fb361826b94ab1ce4afd76171f2, type: 3}
+--- !u!23 &1035771912778079303 stripped
+MeshRenderer:
+  m_CorrespondingSourceObject: {fileID: 1383672170303999849, guid: 16655fb361826b94ab1ce4afd76171f2, type: 3}
+  m_PrefabInstance: {fileID: 2120077853162115886}
+  m_PrefabAsset: {fileID: 0}
 --- !u!4 &7316353237490365606 stripped
 Transform:
   m_CorrespondingSourceObject: {fileID: 8711350441407080328, guid: 16655fb361826b94ab1ce4afd76171f2, type: 3}

@@ -32,14 +32,21 @@ public class ProgressManager : MonoBehaviour
         List<String> names = LoreItemManager.Instance.GetItemGroupNames();
         foreach(string n in names)
         {
+            LoreItemsCollectedProgressCondition itemsCond = new LoreItemsCollectedProgressCondition(n);
+            itemsCond.OnComplete += () => {
+                SaltMaster.allowedToPlaceSalt = true;
+            };
+
             ProgressStage s = new ProgressStage(n, new List<ProgressCondition> {
-                new LoreItemsCollectedProgressCondition(n),
+                itemsCond,
                 new TherapySuccessfulProgressCondition()
             });
             stages.Add(s);
         }
+
         ProgressStage last = new ProgressStage("GameComplete", new List<ProgressCondition> { new UncompletableProgressCondition() });
         stages.Add(last);
+
         return stages;
     }
 
@@ -53,14 +60,16 @@ public class ProgressManager : MonoBehaviour
         }
 
         Instance = this;
+    }
 
+    private void Start()
+    {
         this.stages = CreateStages();
-
-        if(stages.Count <= 0)
+        if (stages.Count <= 0)
         {
             Debug.LogWarning("No progress stages found in ProgressManager");
         }
-        foreach(ProgressStage stage in stages)
+        foreach (ProgressStage stage in stages)
         {
             stage.OnComplete += () => { Advance(stage.name); };
         }
