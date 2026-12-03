@@ -19,6 +19,8 @@ public class LogbookUI : MonoBehaviour
         // TODO: move input logic to a centralized script
         if (Keyboard.current.tabKey.wasPressedThisFrame)
         {
+            if (GameManager.CurrentState != GameState.Playing) return;
+            
             showUI = !showUI;
             SetActive(showUI);
             PlayerController.CanMove = !showUI;
