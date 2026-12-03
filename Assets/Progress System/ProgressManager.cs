@@ -85,6 +85,7 @@ public class ProgressManager : MonoBehaviour
         {
             stage.OnComplete += () => { Advance(stage.name); };
         }
+        stages[0].SetActive();
     }
 
     private void Advance(string previous)

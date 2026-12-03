@@ -144,8 +144,8 @@ public class LoreItemManager : MonoBehaviour
     {
         if(itemGroups[currentGroupIndex].IsComplete)
         {
-            currentGroupIndex++;
             OnCollectionCompleted.Invoke(itemGroups[currentGroupIndex].name);
+            currentGroupIndex++;
             return true;
         } else
         {

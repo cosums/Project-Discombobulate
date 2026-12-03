@@ -57,7 +57,7 @@ public class LoreItemsCollectedProgressCondition : ProgressCondition
     public LoreItemsCollectedProgressCondition(string itemGroupName) { 
         _groupToComplete = itemGroupName;
 
-        LoreItemManager.OnCollectionCompleted += onCollectionCompletedAttachment;
+        //LoreItemManager.OnCollectionCompleted += onCollectionCompletedAttachment;
     }
 
     public override void MarkActive()
