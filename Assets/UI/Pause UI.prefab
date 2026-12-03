@@ -330,6 +330,7 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::SettingsManager
   SettingsPanel: {fileID: 62558741580159599}
+  SettingsUIConfigPanel: {fileID: 0}
 --- !u!1 &2099520307649330334
 GameObject:
   m_ObjectHideFlags: 0
@@ -499,8 +500,8 @@ RectTransform:
   m_Children:
   - {fileID: 8791188102894134560}
   - {fileID: 4141538536263022999}
-  - {fileID: 3073507783518012012}
   - {fileID: 2392109083439819382}
+  - {fileID: 3073507783518012012}
   m_Father: {fileID: 6635061026073902648}
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
   m_AnchorMin: {x: 0.5, y: 0.5}

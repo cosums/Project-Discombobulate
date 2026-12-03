@@ -41,6 +41,5 @@ public class SceneFader : MonoBehaviour
         }
 
         FaderGroup.alpha = endAlpha;
-        GameManager.Instance.ChangeState(GameState.Playing);
     }
 }

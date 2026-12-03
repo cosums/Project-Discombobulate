@@ -72,6 +72,7 @@ public class GameManager : MonoBehaviour
     public void RestoreSave()
     {
         m_SceneFader.FadeToScene(m_LevelScene);
+        ChangeState(GameState.Playing);
     }
 
     public void StartGame()
@@ -87,11 +88,8 @@ public class GameManager : MonoBehaviour
             case GameState.Playing:
                 break;
             case GameState.Paused:
-                Time.timeScale = 1;
-                UIManager.DisableCursor();
                 break;
             case GameState.Therapy:
-                UIManager.DisableCursor();
                 break;
             case GameState.Dying:
                 break;
@@ -102,7 +100,12 @@ public class GameManager : MonoBehaviour
     {
         switch (state)
         {
+            case GameState.MainMenu:
+                Time.timeScale = 1;
+                UIManager.EnableCursor();
+                break;
             case GameState.Playing:
+                Time.timeScale = 1;
                 UIManager.DisableCursor();
                 break;
             case GameState.Paused:
@@ -110,9 +113,12 @@ public class GameManager : MonoBehaviour
                 UIManager.EnableCursor();
                 break;
             case GameState.Therapy:
+                Time.timeScale = 1;
                 UIManager.EnableCursor();
                 break;
             case GameState.Dying:
+                Time.timeScale = 1;
+                UIManager.DisableCursor();
                 break;
         }
     }
@@ -125,5 +131,12 @@ public class GameManager : MonoBehaviour
     public void QuitGame()
     {
         Application.Quit();
+    }
+
+    public void ReturnToTitle()
+    {
+        m_SceneFader.FadeToScene(m_StartScene);
+        ChangeState(GameState.MainMenu);
+        
     }
 }
