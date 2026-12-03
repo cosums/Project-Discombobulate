@@ -142,8 +142,8 @@ RectTransform:
   m_ConstrainProportionsScale: 0
   m_Children:
   - {fileID: 1136855978185719748}
-  - {fileID: 6150351620715689272}
   - {fileID: 6971863497923882616}
+  - {fileID: 6150351620715689272}
   m_Father: {fileID: 9041802878410657596}
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
   m_AnchorMin: {x: 0, y: 0}
@@ -1352,7 +1352,7 @@ PrefabInstance:
       objectReference: {fileID: 0}
     - target: {fileID: 4023402789523333845, guid: 5bf167e994941c24a96c00e114011512, type: 3}
       propertyPath: m_OnClick.m_PersistentCalls.m_Calls.Array.size
-      value: 2
+      value: 1
       objectReference: {fileID: 0}
     - target: {fileID: 4023402789523333845, guid: 5bf167e994941c24a96c00e114011512, type: 3}
       propertyPath: m_OnClick.m_PersistentCalls.m_Calls.Array.data[0].m_Mode
@@ -1365,7 +1365,7 @@ PrefabInstance:
     - target: {fileID: 4023402789523333845, guid: 5bf167e994941c24a96c00e114011512, type: 3}
       propertyPath: m_OnClick.m_PersistentCalls.m_Calls.Array.data[0].m_Target
       value: 
-      objectReference: {fileID: 3611827393769299838, guid: 18031d5d877c3294990ed1b74ed3b61d, type: 3}
+      objectReference: {fileID: 0}
     - target: {fileID: 4023402789523333845, guid: 5bf167e994941c24a96c00e114011512, type: 3}
       propertyPath: m_OnClick.m_PersistentCalls.m_Calls.Array.data[1].m_Target
       value: 
@@ -1509,14 +1509,34 @@ PrefabInstance:
     m_RemovedComponents: []
     m_RemovedGameObjects: []
     m_AddedGameObjects: []
-    m_AddedComponents: []
+    m_AddedComponents:
+    - targetCorrespondingSourceObject: {fileID: 4553291386244715465, guid: 5bf167e994941c24a96c00e114011512, type: 3}
+      insertIndex: -1
+      addedObject: {fileID: 1509154175430103286}
   m_SourcePrefab: {fileID: 100100000, guid: 5bf167e994941c24a96c00e114011512, type: 3}
+--- !u!1 &79017895884547639 stripped
+GameObject:
+  m_CorrespondingSourceObject: {fileID: 4553291386244715465, guid: 5bf167e994941c24a96c00e114011512, type: 3}
+  m_PrefabInstance: {fileID: 4478882879730791934}
+  m_PrefabAsset: {fileID: 0}
+--- !u!114 &1509154175430103286
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 79017895884547639}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 4e663132439c0694bb3de9c641d701ab, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::dummyswitchtogame
 --- !u!114 &763670712111021693 stripped
 MonoBehaviour:
   m_CorrespondingSourceObject: {fileID: 3796862453003946883, guid: 5bf167e994941c24a96c00e114011512, type: 3}
   m_PrefabInstance: {fileID: 4478882879730791934}
   m_PrefabAsset: {fileID: 0}
-  m_GameObject: {fileID: 0}
+  m_GameObject: {fileID: 79017895884547639}
   m_Enabled: 1
   m_EditorHideFlags: 0
   m_Script: {fileID: 11500000, guid: fe87c0e1cc204ed48ad3b37840f39efc, type: 3}

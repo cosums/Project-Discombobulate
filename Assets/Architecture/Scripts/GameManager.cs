@@ -77,6 +77,7 @@ public class GameManager : MonoBehaviour
     public void StartGame()
     {
         m_SceneFader.FadeToScene(m_LevelScene);
+        ChangeState(GameState.Playing);
     }
 
     private void ExitState(GameState state)
