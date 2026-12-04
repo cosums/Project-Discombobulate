@@ -273,7 +273,7 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: ba2991361823f4147bf78edecab56412, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::GhostlyDoorController
-  stageToUnlockAt: 2
+  stageToUnlockAt: Stage2
   vfx: {fileID: 1130098244509118120}
 --- !u!1 &225050138498267879
 GameObject:
@@ -963,7 +963,7 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: ba2991361823f4147bf78edecab56412, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::GhostlyDoorController
-  stageToUnlockAt: 2
+  stageToUnlockAt: Stage2
   vfx: {fileID: 2129086181677779059}
 --- !u!1 &3941791204509590894
 GameObject:

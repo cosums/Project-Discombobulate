@@ -2,7 +2,6 @@ using UnityEngine;
 
 public class GhostlyDoorController : MonoBehaviour
 {
-    // TODO refactor to list of doorControllers for double door
     private DoorController doorController;
     [SerializeField] private string stageToUnlockAt;
     [SerializeField] private GameObject vfx;
