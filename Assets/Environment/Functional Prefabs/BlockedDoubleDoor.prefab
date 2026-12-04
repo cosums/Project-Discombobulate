@@ -11,7 +11,7 @@ GameObject:
   - component: {fileID: 3090422780655373921}
   - component: {fileID: 8699676691266084870}
   - component: {fileID: 8165438905746641694}
-  m_Layer: 0
+  m_Layer: 7
   m_Name: Doorknob.001
   m_TagString: Untagged
   m_Icon: {fileID: 0}
@@ -101,7 +101,7 @@ GameObject:
   - component: {fileID: 6972476494774917941}
   - component: {fileID: 3247800592034119286}
   - component: {fileID: 5842380347030921289}
-  m_Layer: 0
+  m_Layer: 7
   m_Name: left
   m_TagString: Untagged
   m_Icon: {fileID: 0}
@@ -219,7 +219,7 @@ GameObject:
   - component: {fileID: 5513440870197458100}
   - component: {fileID: 2341156275436202040}
   - component: {fileID: 515903373785479185}
-  m_Layer: 0
+  m_Layer: 7
   m_Name: Pivot1
   m_TagString: Untagged
   m_Icon: {fileID: 0}
@@ -260,7 +260,7 @@ MonoBehaviour:
   m_DoorPivot: {fileID: 5513440870197458100}
   m_DoorOpenRotation: {x: 0, y: 90, z: 0}
   m_DoorAjarRotation: {x: 0, y: 15, z: 0}
-  m_Speed: 0
+  m_Speed: 1
 --- !u!114 &515903373785479185
 MonoBehaviour:
   m_ObjectHideFlags: 0
@@ -286,7 +286,7 @@ GameObject:
   - component: {fileID: 746156599987396791}
   - component: {fileID: 1017945144386794710}
   - component: {fileID: 8146529068209804744}
-  m_Layer: 0
+  m_Layer: 7
   m_Name: center
   m_TagString: Untagged
   m_Icon: {fileID: 0}
@@ -405,7 +405,7 @@ GameObject:
   - component: {fileID: 690265189783414577}
   - component: {fileID: 726851651658306261}
   - component: {fileID: 6280770674817664641}
-  m_Layer: 0
+  m_Layer: 7
   m_Name: door.001
   m_TagString: Untagged
   m_Icon: {fileID: 0}
@@ -516,7 +516,7 @@ GameObject:
   - component: {fileID: 6799630948601660418}
   - component: {fileID: 931445485798496214}
   - component: {fileID: 3351680519188665663}
-  m_Layer: 0
+  m_Layer: 7
   m_Name: right
   m_TagString: Untagged
   m_Icon: {fileID: 0}
@@ -632,7 +632,7 @@ GameObject:
   serializedVersion: 6
   m_Component:
   - component: {fileID: 2228168801854824210}
-  m_Layer: 0
+  m_Layer: 7
   m_Name: particles
   m_TagString: Untagged
   m_Icon: {fileID: 0}
@@ -668,7 +668,7 @@ GameObject:
   - component: {fileID: 1476394359693823891}
   - component: {fileID: 5030469057227334852}
   - component: {fileID: 6228595696310961348}
-  m_Layer: 0
+  m_Layer: 7
   m_Name: Cylinder.002
   m_TagString: Untagged
   m_Icon: {fileID: 0}
@@ -756,7 +756,7 @@ GameObject:
   serializedVersion: 6
   m_Component:
   - component: {fileID: 3191752380929867185}
-  m_Layer: 0
+  m_Layer: 7
   m_Name: particles2
   m_TagString: Untagged
   m_Icon: {fileID: 0}
@@ -791,7 +791,7 @@ GameObject:
   - component: {fileID: 4646038184456931188}
   - component: {fileID: 6821852281634584495}
   - component: {fileID: 5824534142148253741}
-  m_Layer: 0
+  m_Layer: 7
   m_Name: under
   m_TagString: Untagged
   m_Icon: {fileID: 0}
@@ -909,7 +909,7 @@ GameObject:
   - component: {fileID: 4647813618605306442}
   - component: {fileID: 5936216979140413774}
   - component: {fileID: 9202759827831593399}
-  m_Layer: 0
+  m_Layer: 7
   m_Name: Pivot2
   m_TagString: Untagged
   m_Icon: {fileID: 0}
@@ -948,9 +948,9 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::DoorController
   m_DoorPivot: {fileID: 4647813618605306442}
-  m_DoorOpenRotation: {x: 0, y: 90, z: 0}
+  m_DoorOpenRotation: {x: 0, y: -90, z: 0}
   m_DoorAjarRotation: {x: 0, y: -15, z: 0}
-  m_Speed: 0
+  m_Speed: 1
 --- !u!114 &9202759827831593399
 MonoBehaviour:
   m_ObjectHideFlags: 0
@@ -974,7 +974,7 @@ GameObject:
   serializedVersion: 6
   m_Component:
   - component: {fileID: 4467534116186619860}
-  m_Layer: 0
+  m_Layer: 7
   m_Name: DoubleDoor (1)
   m_TagString: Untagged
   m_Icon: {fileID: 0}
@@ -1008,7 +1008,7 @@ GameObject:
   - component: {fileID: 5430168783371724561}
   - component: {fileID: 4012734545011068931}
   - component: {fileID: 8696747887246217160}
-  m_Layer: 0
+  m_Layer: 7
   m_Name: under 1
   m_TagString: Untagged
   m_Icon: {fileID: 0}
@@ -1126,7 +1126,7 @@ GameObject:
   - component: {fileID: 2430596389062503236}
   - component: {fileID: 867462774384254460}
   - component: {fileID: 5160689089879267686}
-  m_Layer: 0
+  m_Layer: 7
   m_Name: keyhole_shadow.002
   m_TagString: Untagged
   m_Icon: {fileID: 0}
@@ -1216,7 +1216,7 @@ GameObject:
   - component: {fileID: 2959460865044105521}
   - component: {fileID: 3609348403245334023}
   - component: {fileID: 5860021274968771826}
-  m_Layer: 0
+  m_Layer: 7
   m_Name: Doorknob
   m_TagString: Untagged
   m_Icon: {fileID: 0}
@@ -1306,7 +1306,7 @@ GameObject:
   - component: {fileID: 7491366974638574318}
   - component: {fileID: 248513468436432942}
   - component: {fileID: 6364858026430722181}
-  m_Layer: 0
+  m_Layer: 7
   m_Name: Cylinder.001
   m_TagString: Untagged
   m_Icon: {fileID: 0}
@@ -1396,7 +1396,7 @@ GameObject:
   - component: {fileID: 3702228589971460108}
   - component: {fileID: 4224180844132528065}
   - component: {fileID: 1176925051503223502}
-  m_Layer: 0
+  m_Layer: 7
   m_Name: frame.001
   m_TagString: Untagged
   m_Icon: {fileID: 0}
@@ -1487,7 +1487,7 @@ GameObject:
   - component: {fileID: 4799737608722668792}
   - component: {fileID: 4320090911658071059}
   - component: {fileID: 2588920313098429074}
-  m_Layer: 0
+  m_Layer: 7
   m_Name: door.002
   m_TagString: Untagged
   m_Icon: {fileID: 0}
@@ -1598,7 +1598,7 @@ GameObject:
   - component: {fileID: 4014070373925911488}
   - component: {fileID: 2897390560902918016}
   - component: {fileID: 1094550682388768283}
-  m_Layer: 0
+  m_Layer: 7
   m_Name: keyhole_shadow.001
   m_TagString: Untagged
   m_Icon: {fileID: 0}
@@ -1686,7 +1686,7 @@ GameObject:
   serializedVersion: 6
   m_Component:
   - component: {fileID: 6875388608773320468}
-  m_Layer: 0
+  m_Layer: 7
   m_Name: BlockedDoubleDoor
   m_TagString: Untagged
   m_Icon: {fileID: 0}
