@@ -19,14 +19,15 @@ public class BookcaseDoorController : MonoBehaviour
             Debug.LogWarning("bookcase door cant find door controller");
         }
         if (hintVfx == null) Debug.LogWarning("bookcase door cant find hint vfx");
-        // TODO determine and subscribe to game state change
-        AllowOpening();
-    }
-
-    // Update is called once per frame
-    void Update()
-    {
         
+        ProgressManager pm = ProgressManager.Instance;
+        pm.OnStageChanged += (string prev, string next) =>
+        {
+            if (next == pm.GetStage(pm.GetPenultimateStageIndex()).name)
+            {
+                AllowOpening();
+            }
+        };
     }
 
     void AllowOpening()

@@ -9,12 +9,21 @@ public class SaltMaster : MonoBehaviour
     [SerializeField] private float m_InteractDistance;
     [SerializeField] private LayerMask m_InteractLayer;
     [SerializeField] private GameObject m_SaltPlaceIndicator;
+    [SerializeField] private Renderer m_SaltIndicatorRenderer;
     [SerializeField] private float m_FloorAngle;
 
     private bool _validSurface = false;
+    public static bool allowedToPlaceSalt = false;
+    private bool lastAllowedToPlaceSalt = false;
 
     void Update()
     {
+        if (!allowedToPlaceSalt) return;
+        if(!lastAllowedToPlaceSalt)
+        {
+            lastAllowedToPlaceSalt = true;
+            m_SaltIndicatorRenderer.enabled = true;
+        }
         CheckForSurface();
         CheckForInput();
     }
@@ -42,6 +51,8 @@ public class SaltMaster : MonoBehaviour
         if (Keyboard.current.rKey.wasPressedThisFrame && _validSurface)
         {
             OnSaltPlaced?.Invoke(m_SaltPlaceIndicator.transform.position);
+            allowedToPlaceSalt = false;
+            m_SaltIndicatorRenderer.enabled = false;
         }
     }
 }
