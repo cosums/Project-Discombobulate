@@ -23,8 +23,8 @@ public class SaveData
     public float Brightness;
 
     // player state
-    public Vector3 PlayerPosition;
-    public Vector3 PlayerRotation;
+    //public Vector3 PlayerPosition;
+    //public Vector3 PlayerRotation;
     public bool FlashLightOn;
 
     // ghost state
