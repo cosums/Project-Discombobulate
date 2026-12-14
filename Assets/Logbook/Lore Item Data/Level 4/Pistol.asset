@@ -10,11 +10,11 @@ MonoBehaviour:
   m_Enabled: 1
   m_EditorHideFlags: 0
   m_Script: {fileID: 11500000, guid: 8f456dd90663a104c832225327102d56, type: 3}
-  m_Name: Letter with Enevelope
+  m_Name: Pistol
   m_EditorClassIdentifier: Assembly-CSharp::LoreItem
-  Name: Letter with Enevelope
-  Description: A letter addressed to Lord Rosethorne demanding payment of his outstanding
-    debts.
-  Icon: {fileID: 21300000, guid: 33b644efcb26e664cb8cac7649720ab0, type: 3}
-  modelPrefab: {fileID: 6361628529348875627, guid: 2d465d081d9400d4c844cfcf21f01817, type: 3}
-  groupIndex: 0
+  ItemName: Pistol
+  Description: An old pistol, apparently left untouched since the night of the Rosethorne
+    deaths.
+  Icon: {fileID: 0}
+  ModelPrefab: {fileID: 5667650807934127967, guid: f60ba5c1a2165a1429cac9588a717b95, type: 3}
+  groupIndex: -1

@@ -12,8 +12,9 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 8f456dd90663a104c832225327102d56, type: 3}
   m_Name: Knife
   m_EditorClassIdentifier: Assembly-CSharp::LoreItem
-  Name: Knife
-  Description: A murder weapon of some sort
-  Icon: {fileID: 0}
-  modelPrefab: {fileID: 0}
+  ItemName: Letter Opener Knife
+  Description: An ornate letter opener bearing the Rosethorne crest. Its blade is
+    stained with what appears to be dried blood.
+  Icon: {fileID: 21300000, guid: d8321c51e91b9524988546a9e1a86e98, type: 3}
+  ModelPrefab: {fileID: 7602238700222031726, guid: e6a67947c624d7140b39d0ae051601a3, type: 3}
   groupIndex: -1
