@@ -13469,7 +13469,7 @@ PrefabInstance:
       objectReference: {fileID: 0}
     - target: {fileID: 1129807219994260408, guid: b8207ca11ea38384d941ed3f6d5acc98, type: 3}
       propertyPath: itemGroups.Array.data[1].items.Array.size
-      value: 5
+      value: 4
       objectReference: {fileID: 0}
     - target: {fileID: 1129807219994260408, guid: b8207ca11ea38384d941ed3f6d5acc98, type: 3}
       propertyPath: itemGroups.Array.data[2].items.Array.size
@@ -13502,7 +13502,7 @@ PrefabInstance:
     - target: {fileID: 1129807219994260408, guid: b8207ca11ea38384d941ed3f6d5acc98, type: 3}
       propertyPath: 'itemGroups.Array.data[2].items.Array.data[0]'
       value: 
-      objectReference: {fileID: 11400000, guid: 72243e22f7460c24e939b20a7d30bc0f, type: 2}
+      objectReference: {fileID: 11400000, guid: 8edfa763ab93fd14fa49e1d2b0f7ae25, type: 2}
     - target: {fileID: 6550322378172262882, guid: b8207ca11ea38384d941ed3f6d5acc98, type: 3}
       propertyPath: m_Name
       value: Core Systems

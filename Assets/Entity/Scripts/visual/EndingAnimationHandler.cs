@@ -1,3 +1,4 @@
+using Unity.VisualScripting;
 using UnityEngine;
 
 public class EndingAnimationHandler : MonoBehaviour
@@ -9,7 +10,8 @@ public class EndingAnimationHandler : MonoBehaviour
     [SerializeField] float secondsUntilSpawnVFX = 0.8f;
     [SerializeField] float secondsUntilRemoveVFX = 0.75f;
     private float elapsedTime = 0f;
-    static private bool started = false;
+    private bool initialized = false;
+    private bool started = false;
     private bool triggered = false;
 
     public void TriggerEndingAnimation()
@@ -28,7 +30,11 @@ public class EndingAnimationHandler : MonoBehaviour
         {
             Debug.LogWarning("VFX not set in EndingAnimationHandler");
         }
-        
+    }
+
+    private void init()
+    {
+        initialized = true;
         int i = ProgressManager.Instance.GetPenultimateStageIndex();
         Debug.Log(i);
         ProgressStage stage = ProgressManager.Instance.GetStage(i);
@@ -42,6 +48,11 @@ public class EndingAnimationHandler : MonoBehaviour
 
     private void Update()
     {
+        if(!initialized)
+        {
+            init();
+        }
+
         if (!started) return;
 
         elapsedTime += Time.deltaTime;
