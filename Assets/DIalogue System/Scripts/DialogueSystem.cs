@@ -1,4 +1,5 @@
 using System.Collections;
+using System;
 using UnityEngine;
 using UnityEngine.SceneManagement;
 
@@ -12,6 +13,8 @@ public class DialogueSystem : MonoBehaviour
 
     public static DialogueSystem Instance { get; private set; }
     public bool IsPlaying => currentRoutine != null;
+
+    public Action OnDialogueSuccess = () => { };
 
     
     public Dialogue TestDialogue;
@@ -117,6 +120,8 @@ public class DialogueSystem : MonoBehaviour
         if (dialogue.result == DialogueResult.HappyHappyHappy)
         {
             GameManager.Instance.ChangeState(GameState.Playing);
+            OnDialogueSuccess?.Invoke(); // idk if this is the right place i havent wrote iterators in 3000 years
+            
             yield break;
         }
     }

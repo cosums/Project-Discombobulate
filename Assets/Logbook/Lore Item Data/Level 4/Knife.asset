@@ -1,0 +1,20 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 8f456dd90663a104c832225327102d56, type: 3}
+  m_Name: Knife
+  m_EditorClassIdentifier: Assembly-CSharp::LoreItem
+  ItemName: Letter Opener Knife
+  Description: An ornate letter opener bearing the Rosethorne crest. Its blade is
+    stained with what appears to be dried blood.
+  Icon: {fileID: 21300000, guid: d8321c51e91b9524988546a9e1a86e98, type: 3}
+  ModelPrefab: {fileID: 7602238700222031726, guid: e6a67947c624d7140b39d0ae051601a3, type: 3}
+  groupIndex: -1

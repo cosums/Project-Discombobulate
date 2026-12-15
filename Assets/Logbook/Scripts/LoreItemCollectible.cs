@@ -10,11 +10,13 @@ public class LoreItemCollectible : MonoBehaviour, IInteractable
     [SerializeField] UnityEvent OnHoverEnter;
     [SerializeField] UnityEvent OnHoverExit;
 
-    private HighlightObject highlightObject;
+    const float OUTLINE_WIDTH = 8;
+    private Outline outline;
 
     private void Awake()
     {
-        highlightObject = GetComponent<HighlightObject>();
+        outline = GetComponent<Outline>();
+        outline.OutlineWidth = 0;
     }
 
     public void InteractEnter()
@@ -25,20 +27,23 @@ public class LoreItemCollectible : MonoBehaviour, IInteractable
             DialogueSystem.Instance.PlayDialogue(dialogueOnPickup);
         }
 
-        InspectObjectUI.Instance.Show(loreItemData); // TODO UNCOMMENT ME
-        // commented out to test if subtitles work at base
+        InspectObjectUI.Instance.Show(loreItemData);
+
+        InteractTextUI.Instance.HideText();
     }
 
     public void HoverExit()
     {
         OnHoverExit.Invoke();
-        highlightObject?.DeHighlight();
+        outline.OutlineWidth = 0;
+        InteractTextUI.Instance.HideText();
     }
 
     public void HoverEnter()
     {
         OnHoverEnter.Invoke();
-        highlightObject?.Highlight();
+        outline.OutlineWidth = OUTLINE_WIDTH;
+        InteractTextUI.Instance.SetText("[E] " + "Inspect");
     }
 
 }
