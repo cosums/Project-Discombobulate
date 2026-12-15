@@ -13500,6 +13500,10 @@ PrefabInstance:
       value: 
       objectReference: {fileID: 11400000, guid: 526c36bb4cd71e94dbe04551e371e7c4, type: 2}
     - target: {fileID: 1129807219994260408, guid: b8207ca11ea38384d941ed3f6d5acc98, type: 3}
+      propertyPath: itemGroups.Array.size
+      value: 2
+      objectReference: {fileID: 0}
+    - target: {fileID: 1129807219994260408, guid: b8207ca11ea38384d941ed3f6d5acc98, type: 3}
       propertyPath: itemGroups.Array.data[0].name
       value: DummyStage
       objectReference: {fileID: 0}
@@ -13521,7 +13525,7 @@ PrefabInstance:
       objectReference: {fileID: 0}
     - target: {fileID: 1129807219994260408, guid: b8207ca11ea38384d941ed3f6d5acc98, type: 3}
       propertyPath: itemGroups.Array.data[2].items.Array.size
-      value: 1
+      value: 0
       objectReference: {fileID: 0}
     - target: {fileID: 1129807219994260408, guid: b8207ca11ea38384d941ed3f6d5acc98, type: 3}
       propertyPath: 'itemGroups.Array.data[1].items.Array.data[0]'
