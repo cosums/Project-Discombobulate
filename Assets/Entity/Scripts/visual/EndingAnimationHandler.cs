@@ -1,0 +1,63 @@
+using UnityEngine;
+
+public class EndingAnimationHandler : MonoBehaviour
+{
+    [SerializeField] Animator animator;
+    private string TRIGGER_NAME_INIT = "ForceRelaxed";
+    private string TRIGGER_NAME_END = "StartEnding";
+    [SerializeField] GameObject vfx;
+    [SerializeField] float secondsUntilSpawnVFX = 0.8f;
+    [SerializeField] float secondsUntilRemoveVFX = 0.75f;
+    private float elapsedTime = 0f;
+    static private bool started = false;
+    private bool triggered = false;
+
+    public void TriggerEndingAnimation()
+    {
+        started = true;
+        animator.SetTrigger(TRIGGER_NAME_INIT);
+    }
+
+    private void Start()
+    {
+        if(!animator)
+        {
+            Debug.LogWarning("Animator not set in EndingAnimationHandler");
+        }
+        if (!vfx)
+        {
+            Debug.LogWarning("VFX not set in EndingAnimationHandler");
+        }
+        
+        int i = ProgressManager.Instance.GetPenultimateStageIndex();
+        Debug.Log(i);
+        ProgressStage stage = ProgressManager.Instance.GetStage(i);
+        if (stage == null)
+        {
+            Debug.LogWarning("Unable to find stage in EndingAnimationHandler");
+            return;
+        }
+        stage.OnComplete += TriggerEndingAnimation;
+    }
+
+    private void Update()
+    {
+        if (!started) return;
+
+        elapsedTime += Time.deltaTime;
+
+        if(elapsedTime > 0.001f && !triggered)
+        {
+            triggered = true;
+            animator.SetTrigger(TRIGGER_NAME_END);
+        }
+
+        if(elapsedTime > secondsUntilSpawnVFX && elapsedTime < secondsUntilSpawnVFX+secondsUntilRemoveVFX)
+        {
+            vfx.SetActive(true);
+        } else
+        {
+            vfx.SetActive(false);
+        }
+    }
+}

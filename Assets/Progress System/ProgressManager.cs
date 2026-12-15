@@ -44,8 +44,8 @@ public class ProgressManager : MonoBehaviour
             stages.Add(s);
         }
 
-        ProgressStage last = new ProgressStage("GameComplete", new List<ProgressCondition> { new UncompletableProgressCondition() });
-        stages.Add(last);
+        ProgressStage completed = new ProgressStage("GameComplete", new List<ProgressCondition> { new UncompletableProgressCondition() });
+        stages.Add(completed);
 
         return stages;
     }
