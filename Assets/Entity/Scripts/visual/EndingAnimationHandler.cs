@@ -13,6 +13,8 @@ public class EndingAnimationHandler : MonoBehaviour
     private bool initialized = false;
     private bool started = false;
     private bool triggered = false;
+    [SerializeField] GameObject eyeL;
+    [SerializeField] GameObject eyeR;
 
     public void TriggerEndingAnimation()
     {
@@ -66,6 +68,8 @@ public class EndingAnimationHandler : MonoBehaviour
         if(elapsedTime > secondsUntilSpawnVFX && elapsedTime < secondsUntilSpawnVFX+secondsUntilRemoveVFX)
         {
             vfx.SetActive(true);
+            eyeL.SetActive(false);
+            eyeR.SetActive(false);
         } else
         {
             vfx.SetActive(false);
