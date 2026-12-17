@@ -10449,6 +10449,34 @@ PrefabInstance:
       propertyPath: m_PropertySheet.m_Vector3f.m_Array.Array.data[1].m_Value.z
       value: 0.00000006304347
       objectReference: {fileID: 0}
+    - target: {fileID: 1749843856565817196, guid: 1e2d22dac4d306049a37b8e390996ad7, type: 3}
+      propertyPath: m_PropertySheet.m_Vector3f.m_Array.Array.data[0].m_Value.x
+      value: 1.2213333e-12
+      objectReference: {fileID: 0}
+    - target: {fileID: 1749843856565817196, guid: 1e2d22dac4d306049a37b8e390996ad7, type: 3}
+      propertyPath: m_PropertySheet.m_Vector3f.m_Array.Array.data[0].m_Value.y
+      value: 269.99997
+      objectReference: {fileID: 0}
+    - target: {fileID: 1749843856565817196, guid: 1e2d22dac4d306049a37b8e390996ad7, type: 3}
+      propertyPath: m_PropertySheet.m_Vector3f.m_Array.Array.data[0].m_Value.z
+      value: 4.8531407e-20
+      objectReference: {fileID: 0}
+    - target: {fileID: 1749843856565817196, guid: 1e2d22dac4d306049a37b8e390996ad7, type: 3}
+      propertyPath: m_PropertySheet.m_Vector3f.m_Array.Array.data[1].m_Value.x
+      value: -1.5575008
+      objectReference: {fileID: 0}
+    - target: {fileID: 1749843856565817196, guid: 1e2d22dac4d306049a37b8e390996ad7, type: 3}
+      propertyPath: m_PropertySheet.m_Vector3f.m_Array.Array.data[1].m_Value.z
+      value: -2.6484404
+      objectReference: {fileID: 0}
+    - target: {fileID: 1749843856565817196, guid: 1e2d22dac4d306049a37b8e390996ad7, type: 3}
+      propertyPath: m_PropertySheet.m_Vector3f.m_Array.Array.data[2].m_Value.x
+      value: 1.0000004
+      objectReference: {fileID: 0}
+    - target: {fileID: 1749843856565817196, guid: 1e2d22dac4d306049a37b8e390996ad7, type: 3}
+      propertyPath: m_PropertySheet.m_Vector3f.m_Array.Array.data[2].m_Value.z
+      value: 1.0000004
+      objectReference: {fileID: 0}
     - target: {fileID: 2954834564213072215, guid: 1e2d22dac4d306049a37b8e390996ad7, type: 3}
       propertyPath: m_PropertySheet.m_Vector3f.m_Array.Array.data[0].m_Value.x
       value: 1.221333e-12
@@ -10475,6 +10503,10 @@ PrefabInstance:
       objectReference: {fileID: 0}
     - target: {fileID: 2954834564213072215, guid: 1e2d22dac4d306049a37b8e390996ad7, type: 3}
       propertyPath: m_PropertySheet.m_Vector3f.m_Array.Array.data[2].m_Value.z
+      value: 1
+      objectReference: {fileID: 0}
+    - target: {fileID: 3640881957502785035, guid: 1e2d22dac4d306049a37b8e390996ad7, type: 3}
+      propertyPath: m_Enabled
       value: 1
       objectReference: {fileID: 0}
     - target: {fileID: 3939634697478936566, guid: 1e2d22dac4d306049a37b8e390996ad7, type: 3}
@@ -10521,6 +10553,10 @@ PrefabInstance:
       propertyPath: m_IsActive
       value: 0
       objectReference: {fileID: 0}
+    - target: {fileID: 4749857496490852193, guid: 1e2d22dac4d306049a37b8e390996ad7, type: 3}
+      propertyPath: m_IsActive
+      value: 1
+      objectReference: {fileID: 0}
     - target: {fileID: 4905316657505248884, guid: 1e2d22dac4d306049a37b8e390996ad7, type: 3}
       propertyPath: Player
       value: 
@@ -10541,6 +10577,38 @@ PrefabInstance:
       propertyPath: StalkTargetDistance
       value: 8
       objectReference: {fileID: 0}
+    - target: {fileID: 6441332415269338411, guid: 1e2d22dac4d306049a37b8e390996ad7, type: 3}
+      propertyPath: m_PropertySheet.m_Vector3f.m_Array.Array.data[0].m_Value.x
+      value: 1.2213333e-12
+      objectReference: {fileID: 0}
+    - target: {fileID: 6441332415269338411, guid: 1e2d22dac4d306049a37b8e390996ad7, type: 3}
+      propertyPath: m_PropertySheet.m_Vector3f.m_Array.Array.data[0].m_Value.y
+      value: 269.99997
+      objectReference: {fileID: 0}
+    - target: {fileID: 6441332415269338411, guid: 1e2d22dac4d306049a37b8e390996ad7, type: 3}
+      propertyPath: m_PropertySheet.m_Vector3f.m_Array.Array.data[0].m_Value.z
+      value: -4.8531407e-20
+      objectReference: {fileID: 0}
+    - target: {fileID: 6441332415269338411, guid: 1e2d22dac4d306049a37b8e390996ad7, type: 3}
+      propertyPath: m_PropertySheet.m_Vector3f.m_Array.Array.data[1].m_Value.x
+      value: -1.5575007
+      objectReference: {fileID: 0}
+    - target: {fileID: 6441332415269338411, guid: 1e2d22dac4d306049a37b8e390996ad7, type: 3}
+      propertyPath: m_PropertySheet.m_Vector3f.m_Array.Array.data[2].m_Value.x
+      value: 1.0000004
+      objectReference: {fileID: 0}
+    - target: {fileID: 6441332415269338411, guid: 1e2d22dac4d306049a37b8e390996ad7, type: 3}
+      propertyPath: m_PropertySheet.m_Vector3f.m_Array.Array.data[2].m_Value.z
+      value: 1.0000004
+      objectReference: {fileID: 0}
+    - target: {fileID: 6572771632756920733, guid: 1e2d22dac4d306049a37b8e390996ad7, type: 3}
+      propertyPath: m_PropertySheet.m_Vector3f.m_Array.Array.data[1].m_Value.z
+      value: 0.28156027
+      objectReference: {fileID: 0}
+    - target: {fileID: 7047938827087579583, guid: 1e2d22dac4d306049a37b8e390996ad7, type: 3}
+      propertyPath: m_PropertySheet.m_Vector3f.m_Array.Array.data[1].m_Value.z
+      value: 7.265751
+      objectReference: {fileID: 0}
     - target: {fileID: 7560147489570512845, guid: 1e2d22dac4d306049a37b8e390996ad7, type: 3}
       propertyPath: lookTarget
       value: 
@@ -10557,6 +10625,14 @@ PrefabInstance:
       propertyPath: playerDeathHandler
       value: 
       objectReference: {fileID: 799400680}
+    - target: {fileID: 7617612855944579916, guid: 1e2d22dac4d306049a37b8e390996ad7, type: 3}
+      propertyPath: m_Enabled
+      value: 1
+      objectReference: {fileID: 0}
+    - target: {fileID: 7665180470891229398, guid: 1e2d22dac4d306049a37b8e390996ad7, type: 3}
+      propertyPath: m_LocalPosition.x
+      value: -1.1
+      objectReference: {fileID: 0}
     - target: {fileID: 7752123301521875883, guid: 1e2d22dac4d306049a37b8e390996ad7, type: 3}
       propertyPath: m_PropertySheet.m_Vector3f.m_Array.Array.data[1].m_Value.x
       value: 0
@@ -10564,6 +10640,10 @@ PrefabInstance:
     - target: {fileID: 7752123301521875883, guid: 1e2d22dac4d306049a37b8e390996ad7, type: 3}
       propertyPath: m_PropertySheet.m_Vector3f.m_Array.Array.data[1].m_Value.z
       value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 7797126573494590194, guid: 1e2d22dac4d306049a37b8e390996ad7, type: 3}
+      propertyPath: m_Enabled
+      value: 1
       objectReference: {fileID: 0}
     - target: {fileID: 8817665943609829077, guid: 1e2d22dac4d306049a37b8e390996ad7, type: 3}
       propertyPath: m_PropertySheet.m_Vector3f.m_Array.Array.data[0].m_Value.x
