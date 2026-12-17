@@ -38,7 +38,7 @@ public class EndingAnimationHandler : MonoBehaviour
     {
         initialized = true;
         int i = ProgressManager.Instance.GetPenultimateStageIndex();
-        Debug.Log(i);
+        // Debug.Log(i);
         ProgressStage stage = ProgressManager.Instance.GetStage(i);
         if (stage == null)
         {
