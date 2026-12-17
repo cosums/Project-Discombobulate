@@ -1,3 +1,4 @@
+using System;
 using Unity.VisualScripting;
 using UnityEngine;
 
@@ -6,13 +7,15 @@ public class EndingAnimationHandler : MonoBehaviour
     [SerializeField] Animator animator;
     private string TRIGGER_NAME_INIT = "ForceRelaxed";
     private string TRIGGER_NAME_END = "StartEnding";
-    [SerializeField] GameObject vfx;
+    [SerializeField] GameObject vfxPrefab;
     [SerializeField] float secondsUntilSpawnVFX = 0.8f;
     [SerializeField] float secondsUntilRemoveVFX = 0.75f;
     private float elapsedTime = 0f;
     private bool initialized = false;
     private bool started = false;
     private bool triggered = false;
+    private bool spawned = false;
+    private GameObject instance;
     [SerializeField] GameObject eyeL;
     [SerializeField] GameObject eyeR;
 
@@ -28,9 +31,9 @@ public class EndingAnimationHandler : MonoBehaviour
         {
             Debug.LogWarning("Animator not set in EndingAnimationHandler");
         }
-        if (!vfx)
+        if (!vfxPrefab)
         {
-            Debug.LogWarning("VFX not set in EndingAnimationHandler");
+            Debug.LogWarning("VFX prefab not set in EndingAnimationHandler");
         }
     }
 
@@ -67,12 +70,21 @@ public class EndingAnimationHandler : MonoBehaviour
 
         if(elapsedTime > secondsUntilSpawnVFX && elapsedTime < secondsUntilSpawnVFX+secondsUntilRemoveVFX)
         {
-            vfx.SetActive(true);
             eyeL.SetActive(false);
             eyeR.SetActive(false);
+            if(!spawned)
+            {
+                spawned = true;
+                instance = Instantiate(vfxPrefab);
+                instance.transform.position = transform.position;
+                instance.SetActive(true);
+            }
         } else
         {
-            vfx.SetActive(false);
+            if(instance != null)
+            {
+                instance.SetActive(false);
+            }
         }
     }
 }
