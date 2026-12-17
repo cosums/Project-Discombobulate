@@ -1,12 +1,11 @@
 using UnityEngine;
+using System.Collections.Generic;
+using UnityEngine.InputSystem;
 
 public class TestAnimationScript : MonoBehaviour
 {
     [SerializeField] private Animator animator;
-    private bool playerInRange = false;
-    private bool last = false;
-    private bool playerAttacked = false;
-    private float totalTime = 0f;
+    [SerializeField] private List<string> names;
 
     // Start is called once before the first execution of Update after the MonoBehaviour is created
     void Start()
@@ -16,31 +15,31 @@ public class TestAnimationScript : MonoBehaviour
     // Update is called once per frame
     void Update()
     {
-        /*if(Input.GetKeyDown(KeyCode.E))
+        if (!animator.GetAnimatorTransitionInfo(0).Equals(null))
         {
-            playerInRange = !playerInRange;
+            Debug.Log("Transitioning ");
+            
         }
-        if (Input.GetKeyDown(KeyCode.Q))
+        foreach (string name in names)
         {
-            playerAttacked = !playerAttacked;
-        }*/
+            bool b = animator.GetCurrentAnimatorStateInfo(0).IsName(name);
+            if(b)
+            {
+                Debug.Log("In State " + name);
+            }
+        }
+        if (Keyboard.current.qKey.wasPressedThisFrame)
+        {
+            Debug.Log("pressed q");
+            animator.SetTrigger("ForceRelax");
+            animator.SetBool("ForceRelax", true);
+        }
+        if (Keyboard.current.eKey.wasPressedThisFrame)
+        {
+            Debug.Log("pressed e");
+            animator.SetTrigger("StartEnding");
+            animator.SetBool("StartEnding", true);
+        }
 
-        totalTime += Time.deltaTime;
-        if(totalTime > 3f)
-        {
-            playerAttacked = true;
-            totalTime = 0f;
-        }
-
-        if(playerAttacked)
-        {
-            playerAttacked = false;
-            animator.SetTrigger("PlayerIsAttacked");
-        }
-        if(playerInRange != last)
-        {
-            last = playerInRange;
-            animator.SetBool("PlayerIsCloseEnoughForTense", playerInRange);
-        }
     }
 }
