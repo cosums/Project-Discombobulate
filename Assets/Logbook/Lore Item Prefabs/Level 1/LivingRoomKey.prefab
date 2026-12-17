@@ -13,7 +13,7 @@ GameObject:
   - component: {fileID: 5298020592195419977}
   - component: {fileID: 6312853189532499597}
   m_Layer: 7
-  m_Name: KeySimple
+  m_Name: LivingRoomKey
   m_TagString: Untagged
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0
