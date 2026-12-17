@@ -5,7 +5,8 @@ using UnityEngine;
 public class EndingAnimationHandler : MonoBehaviour
 {
     [SerializeField] Animator animator;
-    private string TRIGGER_NAME_INIT = "ForceRelaxed";
+    [SerializeField] EntityController controller;
+    //private string TRIGGER_NAME_INIT = "ForceRelaxed";
     private string TRIGGER_NAME_END = "StartEnding";
     [SerializeField] GameObject vfxPrefab;
     [SerializeField] float secondsUntilSpawnVFX = 0.8f;
@@ -25,7 +26,7 @@ public class EndingAnimationHandler : MonoBehaviour
     public void TriggerEndingAnimation()
     {
         started = true;
-        animator.SetTrigger(TRIGGER_NAME_INIT);
+        //animator.SetTrigger(TRIGGER_NAME_INIT);
         if(attackHandler != null) attackHandler.SetActive(false);
         if (attackHandler != null) idleHandler.SetActive(false);
     }
@@ -67,10 +68,11 @@ public class EndingAnimationHandler : MonoBehaviour
 
         elapsedTime += Time.deltaTime;
 
-        if(elapsedTime > 0.001f && !triggered)
+        if (elapsedTime > 0.001f && !triggered)
         {
             triggered = true;
             animator.SetTrigger(TRIGGER_NAME_END);
+            controller.ChangeBehavior(new StayBehavior(controller.transform.position));
         }
 
         if(elapsedTime > secondsUntilSpawnVFX && elapsedTime < secondsUntilSpawnVFX+secondsUntilRemoveVFX)
