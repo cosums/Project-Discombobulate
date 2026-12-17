@@ -5,11 +5,15 @@ using UnityEngine.InputSystem;
 public class TestAnimationScript : MonoBehaviour
 {
     [SerializeField] private Animator animator;
-    [SerializeField] private List<string> names;
+    [SerializeField] private EndingAnimationHandler endingAnimationHandler;
 
     // Start is called once before the first execution of Update after the MonoBehaviour is created
     void Start()
     {
+        if(endingAnimationHandler == null)
+        {
+            endingAnimationHandler = GetComponent< EndingAnimationHandler>();
+        }
     }
 
     // Update is called once per frame
@@ -20,14 +24,7 @@ public class TestAnimationScript : MonoBehaviour
             Debug.Log("Transitioning ");
             
         }
-        foreach (string name in names)
-        {
-            bool b = animator.GetCurrentAnimatorStateInfo(0).IsName(name);
-            if(b)
-            {
-                Debug.Log("In State " + name);
-            }
-        }
+
         if (Keyboard.current.qKey.wasPressedThisFrame)
         {
             Debug.Log("pressed q");
@@ -37,6 +34,11 @@ public class TestAnimationScript : MonoBehaviour
         if (Keyboard.current.eKey.wasPressedThisFrame)
         {
             Debug.Log("pressed e");
+            if(endingAnimationHandler != null)
+            {
+                endingAnimationHandler.TriggerEndingAnimation();
+                return;
+            }
             animator.SetTrigger("StartEnding");
             animator.SetBool("StartEnding", true);
         }
