@@ -18,11 +18,16 @@ public class EndingAnimationHandler : MonoBehaviour
     private GameObject instance;
     [SerializeField] GameObject eyeL;
     [SerializeField] GameObject eyeR;
+    [SerializeField] GameObject attackHandler;
+    [SerializeField] GameObject idleHandler;
+    [SerializeField] GameObject shadowVfx;
 
     public void TriggerEndingAnimation()
     {
         started = true;
         animator.SetTrigger(TRIGGER_NAME_INIT);
+        if(attackHandler != null) attackHandler.SetActive(false);
+        if (attackHandler != null) idleHandler.SetActive(false);
     }
 
     private void Start()
@@ -72,6 +77,7 @@ public class EndingAnimationHandler : MonoBehaviour
         {
             eyeL.SetActive(false);
             eyeR.SetActive(false);
+            shadowVfx.SetActive(false);
             if(!spawned)
             {
                 spawned = true;

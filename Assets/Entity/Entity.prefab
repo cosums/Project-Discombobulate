@@ -244,7 +244,7 @@ GameObject:
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0
   m_StaticEditorFlags: 0
-  m_IsActive: 1
+  m_IsActive: 0
 --- !u!4 &7189987316783106082
 Transform:
   m_ObjectHideFlags: 0
@@ -572,6 +572,14 @@ PrefabInstance:
       propertyPath: m_PropertySheet.m_Vector3f.m_Array.Array.data[2].m_Value.z
       value: 1.0000001
       objectReference: {fileID: 0}
+    - target: {fileID: 4666983609486392667, guid: 774674e17973835439045abe3fa46c60, type: 3}
+      propertyPath: idleHandler
+      value: 
+      objectReference: {fileID: 283056904431961853}
+    - target: {fileID: 4666983609486392667, guid: 774674e17973835439045abe3fa46c60, type: 3}
+      propertyPath: attackHandler
+      value: 
+      objectReference: {fileID: 7457347657982405730}
     - target: {fileID: 5037132675930843841, guid: 774674e17973835439045abe3fa46c60, type: 3}
       propertyPath: m_PropertySheet.m_Vector3f.m_Array.Array.data[0].m_Value.x
       value: 1.221333e-12
@@ -615,6 +623,34 @@ PrefabInstance:
     - target: {fileID: 7566431108441137534, guid: 774674e17973835439045abe3fa46c60, type: 3}
       propertyPath: m_Name
       value: Ghost Visuals
+      objectReference: {fileID: 0}
+    - target: {fileID: 8581147152753226817, guid: 774674e17973835439045abe3fa46c60, type: 3}
+      propertyPath: m_PropertySheet.m_Vector3f.m_Array.Array.data[0].m_Value.x
+      value: 1.2213333e-12
+      objectReference: {fileID: 0}
+    - target: {fileID: 8581147152753226817, guid: 774674e17973835439045abe3fa46c60, type: 3}
+      propertyPath: m_PropertySheet.m_Vector3f.m_Array.Array.data[0].m_Value.y
+      value: 269.99997
+      objectReference: {fileID: 0}
+    - target: {fileID: 8581147152753226817, guid: 774674e17973835439045abe3fa46c60, type: 3}
+      propertyPath: m_PropertySheet.m_Vector3f.m_Array.Array.data[0].m_Value.z
+      value: -4.8531407e-20
+      objectReference: {fileID: 0}
+    - target: {fileID: 8581147152753226817, guid: 774674e17973835439045abe3fa46c60, type: 3}
+      propertyPath: m_PropertySheet.m_Vector3f.m_Array.Array.data[1].m_Value.x
+      value: -1.5575007
+      objectReference: {fileID: 0}
+    - target: {fileID: 8581147152753226817, guid: 774674e17973835439045abe3fa46c60, type: 3}
+      propertyPath: m_PropertySheet.m_Vector3f.m_Array.Array.data[1].m_Value.z
+      value: 0.28156018
+      objectReference: {fileID: 0}
+    - target: {fileID: 8581147152753226817, guid: 774674e17973835439045abe3fa46c60, type: 3}
+      propertyPath: m_PropertySheet.m_Vector3f.m_Array.Array.data[2].m_Value.x
+      value: 1.0000004
+      objectReference: {fileID: 0}
+    - target: {fileID: 8581147152753226817, guid: 774674e17973835439045abe3fa46c60, type: 3}
+      propertyPath: m_PropertySheet.m_Vector3f.m_Array.Array.data[2].m_Value.z
+      value: 1.0000004
       objectReference: {fileID: 0}
     m_RemovedComponents: []
     m_RemovedGameObjects: []

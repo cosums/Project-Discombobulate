@@ -299,7 +299,7 @@ VisualEffect:
       - m_Value: {x: 1.221333e-12, y: 270, z: 7.765026e-19}
         m_Name: Transform_angles
         m_Overridden: 1
-      - m_Value: {x: -1.5575008, y: 0.000000059604645, z: 0.28156024}
+      - m_Value: {x: -1.5575008, y: 0.000000059604645, z: 0.28156018}
         m_Name: Transform_position
         m_Overridden: 1
       - m_Value: {x: 1.0000006, y: 1, z: 1.0000006}
@@ -559,6 +559,9 @@ MonoBehaviour:
   secondsUntilRemoveVFX: 2
   eyeL: {fileID: 1806683043827685859}
   eyeR: {fileID: 2491096993270317235}
+  attackHandler: {fileID: 0}
+  idleHandler: {fileID: 0}
+  shadowVfx: {fileID: 2636425372128743621}
 --- !u!4 &8171780779382107041 stripped
 Transform:
   m_CorrespondingSourceObject: {fileID: -7908854399926935301, guid: d095f484b3ab90e4ba3ec167ff85dc77, type: 3}
