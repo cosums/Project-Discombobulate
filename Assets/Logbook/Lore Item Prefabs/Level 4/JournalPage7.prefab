@@ -286,15 +286,15 @@ MonoBehaviour:
     of her.\r\nAnd now the girl thinks she may simply walk out of this house. After
     all I have lost. After all she has cost me.\r\nNo.\r\nThere will be no train.\r\n"
   m_isRightToLeft: 0
-  m_fontAsset: {fileID: 11400000, guid: a6337f52aa7bb8148b7d66ac12e2be10, type: 2}
-  m_sharedMaterial: {fileID: -3919769893924339571, guid: a6337f52aa7bb8148b7d66ac12e2be10, type: 2}
+  m_fontAsset: {fileID: 11400000, guid: 30df2241e8b339349ac460e1592d38ec, type: 2}
+  m_sharedMaterial: {fileID: 3760897426965329690, guid: 30df2241e8b339349ac460e1592d38ec, type: 2}
   m_fontSharedMaterials: []
   m_fontMaterial: {fileID: 0}
   m_fontMaterials: []
   m_fontColor32:
     serializedVersion: 2
-    rgba: 4282335039
-  m_fontColor: {r: 0.24528301, g: 0.24528301, b: 0.24528301, a: 1}
+    rgba: 4278190080
+  m_fontColor: {r: 0, g: 0, b: 0, a: 1}
   m_enableVertexGradient: 0
   m_colorMode: 3
   m_fontColorGradient:
@@ -425,7 +425,7 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 0d967e6cf0e96ae4783fc9c22ebe87a4, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::LoreItemCollectible
-  loreItemData: {fileID: 0}
+  loreItemData: {fileID: 11400000, guid: feabef6fb23afb244b9e197f3b9ada53, type: 2}
   dialogueOnPickup: {fileID: 0}
   OnInteractEnter:
     m_PersistentCalls:

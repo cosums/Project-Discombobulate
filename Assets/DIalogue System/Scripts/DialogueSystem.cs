@@ -6,7 +6,6 @@ using UnityEngine.SceneManagement;
 public class DialogueSystem : MonoBehaviour
 {
     [SerializeField] DialogueUIPanel dialogUI;
-    [SerializeField] Dialogue redDialogue;
 
     Coroutine currentRoutine;
     AudioSource currentVoice;
@@ -86,7 +85,7 @@ public class DialogueSystem : MonoBehaviour
     {
         foreach (var line in dialogue.GetLines())
         {
-            Debug.Log("[Dialogue]: " + line.dialogLine);
+            // Debug.Log("[Dialogue]: " + line.dialogLine);
             if (dialogUI == null) break;
             GameObject lineObj = dialogUI.AddLine(line.dialogLine);
 

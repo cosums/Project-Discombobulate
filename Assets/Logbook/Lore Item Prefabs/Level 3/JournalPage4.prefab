@@ -289,13 +289,13 @@ MonoBehaviour:
     whilst I wept. She did not ask what had happened. I suppose she did not need
     to.
 
-    When she had finished tending to me, she took my hands and told me
-    that I must leave.
+    When she had finished tending to me, she took my hands and told me that
+    I must leave.
 
     I laughed at her.
 
-    Where would I go? What would
-    I live on? Father has seen to it that everything I possess is his first.
+    Where would I go? What would I live
+    on? Father has seen to it that everything I possess is his first.
 
     Edith
     said London is large enough for a woman to disappear.
@@ -434,7 +434,7 @@ BoxCollider:
   m_ProvidesContacts: 0
   m_Enabled: 1
   serializedVersion: 3
-  m_Size: {x: 0.4, y: 0.05, z: 0.55}
+  m_Size: {x: 0.5, y: 0.65, z: 0.05}
   m_Center: {x: 0, y: 0, z: 0}
 --- !u!114 &-5349625222717588610
 MonoBehaviour:
@@ -448,7 +448,7 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 0d967e6cf0e96ae4783fc9c22ebe87a4, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::LoreItemCollectible
-  loreItemData: {fileID: 0}
+  loreItemData: {fileID: 11400000, guid: 82b0a23f8789a764990307577d820d06, type: 2}
   dialogueOnPickup: {fileID: 0}
   OnInteractEnter:
     m_PersistentCalls:

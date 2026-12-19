@@ -287,11 +287,11 @@ MonoBehaviour:
     had meant to wait until I had enough to be certain of my escape, but Father''s
     temper grows worse by the day. I scarcely recognize him anymore.
 
-    There
-    is hardly a place upon me that does not bear some mark of his anger.
+    There is
+    hardly a place upon me that does not bear some mark of his anger.
 
-    I
-    cannot keep waiting. I cannot keep telling myself that tomorrow he may be better.
+    I cannot
+    keep waiting. I cannot keep telling myself that tomorrow he may be better.
 
     I
     am afraid that if I do not leave now, I shall never leave this house at all.
@@ -423,7 +423,7 @@ BoxCollider:
   m_ProvidesContacts: 0
   m_Enabled: 1
   serializedVersion: 3
-  m_Size: {x: 0.4, y: 0.05, z: 0.55}
+  m_Size: {x: 0.5, y: 0.65, z: 0.05}
   m_Center: {x: 0, y: 0, z: 0}
 --- !u!114 &-5349625222717588610
 MonoBehaviour:
@@ -437,7 +437,7 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 0d967e6cf0e96ae4783fc9c22ebe87a4, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::LoreItemCollectible
-  loreItemData: {fileID: 0}
+  loreItemData: {fileID: 11400000, guid: 0326df99af0a9df43bda04307d0963de, type: 2}
   dialogueOnPickup: {fileID: 0}
   OnInteractEnter:
     m_PersistentCalls:

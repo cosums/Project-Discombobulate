@@ -6663,7 +6663,7 @@ MonoBehaviour:
   outlineImage: {fileID: 6972542881238030606}
   itemNameTmp: {fileID: 1167949252570631367}
   button: {fileID: 1888874479685473275}
-  itemData: {fileID: 11400000, guid: 81736bc8459b19640ba7ceda5d9337fe, type: 2}
+  itemData: {fileID: 11400000, guid: e83068e127413b3499a6f888c39f0d37, type: 2}
 --- !u!95 &8738594754120128185
 Animator:
   serializedVersion: 7

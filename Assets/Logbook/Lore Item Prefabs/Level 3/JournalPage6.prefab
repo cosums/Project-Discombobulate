@@ -308,8 +308,8 @@ MonoBehaviour:
   m_fontMaterials: []
   m_fontColor32:
     serializedVersion: 2
-    rgba: 4282335039
-  m_fontColor: {r: 0.24528301, g: 0.24528301, b: 0.24528301, a: 1}
+    rgba: 4278190080
+  m_fontColor: {r: 0, g: 0, b: 0, a: 1}
   m_enableVertexGradient: 0
   m_colorMode: 3
   m_fontColorGradient:
@@ -426,7 +426,7 @@ BoxCollider:
   m_ProvidesContacts: 0
   m_Enabled: 1
   serializedVersion: 3
-  m_Size: {x: 0.4, y: 0.05, z: 0.55}
+  m_Size: {x: 0.5, y: 0.65, z: 0.05}
   m_Center: {x: 0, y: 0, z: 0}
 --- !u!114 &-5349625222717588610
 MonoBehaviour:
@@ -440,7 +440,7 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 0d967e6cf0e96ae4783fc9c22ebe87a4, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::LoreItemCollectible
-  loreItemData: {fileID: 0}
+  loreItemData: {fileID: 11400000, guid: 2eeba4b36c8dd4847b9977ccedb81459, type: 2}
   dialogueOnPickup: {fileID: 0}
   OnInteractEnter:
     m_PersistentCalls:

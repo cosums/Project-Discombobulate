@@ -16,5 +16,5 @@ MonoBehaviour:
   Description: A newspaper reporting the deaths of Lord Rosethorne and his daughter.
     The circumstances remain disturbingly vague.
   Icon: {fileID: 21300000, guid: 33b644efcb26e664cb8cac7649720ab0, type: 3}
-  ModelPrefab: {fileID: 6361628529348875627, guid: 2d465d081d9400d4c844cfcf21f01817, type: 3}
+  ModelPrefab: {fileID: 6361628529348875627, guid: a011d507c33e2374281e00d90a927f10, type: 3}
   groupIndex: 1

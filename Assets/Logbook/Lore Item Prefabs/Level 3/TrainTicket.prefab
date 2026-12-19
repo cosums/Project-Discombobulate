@@ -11,7 +11,7 @@ GameObject:
   - component: {fileID: 4656218429425888691}
   - component: {fileID: 5107750272493686363}
   - component: {fileID: -5970863156377499849}
-  - component: {fileID: -7682891230263824807}
+  - component: {fileID: 1018934976096967230}
   m_Layer: 7
   m_Name: TrainTicket
   m_TagString: Untagged
@@ -69,7 +69,7 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 0d967e6cf0e96ae4783fc9c22ebe87a4, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::LoreItemCollectible
-  loreItemData: {fileID: 0}
+  loreItemData: {fileID: 11400000, guid: 383fe68f1dda87f4fa35d9e36ca8170b, type: 2}
   dialogueOnPickup: {fileID: 0}
   OnInteractEnter:
     m_PersistentCalls:
@@ -88,35 +88,11 @@ MonoBehaviour:
         m_CallState: 2
   OnHoverEnter:
     m_PersistentCalls:
-      m_Calls:
-      - m_Target: {fileID: -7682891230263824807}
-        m_TargetAssemblyTypeName: HighlightObject, Assembly-CSharp
-        m_MethodName: Highlight
-        m_Mode: 1
-        m_Arguments:
-          m_ObjectArgument: {fileID: 0}
-          m_ObjectArgumentAssemblyTypeName: UnityEngine.Object, UnityEngine
-          m_IntArgument: 0
-          m_FloatArgument: 0
-          m_StringArgument: 
-          m_BoolArgument: 0
-        m_CallState: 2
+      m_Calls: []
   OnHoverExit:
     m_PersistentCalls:
-      m_Calls:
-      - m_Target: {fileID: -7682891230263824807}
-        m_TargetAssemblyTypeName: HighlightObject, Assembly-CSharp
-        m_MethodName: DeHighlight
-        m_Mode: 1
-        m_Arguments:
-          m_ObjectArgument: {fileID: 0}
-          m_ObjectArgumentAssemblyTypeName: UnityEngine.Object, UnityEngine
-          m_IntArgument: 0
-          m_FloatArgument: 0
-          m_StringArgument: 
-          m_BoolArgument: 0
-        m_CallState: 2
---- !u!114 &-7682891230263824807
+      m_Calls: []
+--- !u!114 &1018934976096967230
 MonoBehaviour:
   m_ObjectHideFlags: 0
   m_CorrespondingSourceObject: {fileID: 0}
@@ -125,12 +101,15 @@ MonoBehaviour:
   m_GameObject: {fileID: 2294909345974939527}
   m_Enabled: 1
   m_EditorHideFlags: 0
-  m_Script: {fileID: 11500000, guid: 522e7345d8bfb9149a22ebd27a2c10e4, type: 3}
+  m_Script: {fileID: 11500000, guid: 5fea29bb7c508c244a1f805a5fd3fc4d, type: 3}
   m_Name: 
-  m_EditorClassIdentifier: Assembly-CSharp::HighlightObject
-  highlightedColor: {r: 1, g: 1, b: 1, a: 1}
-  rendererParent: {fileID: 2294909345974939527}
-  renderers: []
+  m_EditorClassIdentifier: Assembly-CSharp::Outline
+  outlineMode: 1
+  outlineColor: {r: 1, g: 1, b: 1, a: 1}
+  outlineWidth: 2
+  precomputeOutline: 0
+  bakeKeys: []
+  bakeValues: []
 --- !u!1 &9159043881288156397
 GameObject:
   m_ObjectHideFlags: 0

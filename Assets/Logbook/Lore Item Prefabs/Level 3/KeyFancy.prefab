@@ -11,7 +11,7 @@ GameObject:
   - component: {fileID: 5939789842764181290}
   - component: {fileID: 6296168729322987981}
   - component: {fileID: -6953422743715090535}
-  - component: {fileID: 7812761500539279623}
+  - component: {fileID: 5356229351639954069}
   m_Layer: 7
   m_Name: KeyFancy
   m_TagString: Untagged
@@ -69,7 +69,7 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 0d967e6cf0e96ae4783fc9c22ebe87a4, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::LoreItemCollectible
-  loreItemData: {fileID: 0}
+  loreItemData: {fileID: 11400000, guid: 040463c21721a564ca4fd0da6d0300ad, type: 2}
   dialogueOnPickup: {fileID: 0}
   OnInteractEnter:
     m_PersistentCalls:
@@ -88,35 +88,11 @@ MonoBehaviour:
         m_CallState: 2
   OnHoverEnter:
     m_PersistentCalls:
-      m_Calls:
-      - m_Target: {fileID: 7812761500539279623}
-        m_TargetAssemblyTypeName: HighlightObject, Assembly-CSharp
-        m_MethodName: Highlight
-        m_Mode: 1
-        m_Arguments:
-          m_ObjectArgument: {fileID: 0}
-          m_ObjectArgumentAssemblyTypeName: UnityEngine.Object, UnityEngine
-          m_IntArgument: 0
-          m_FloatArgument: 0
-          m_StringArgument: 
-          m_BoolArgument: 0
-        m_CallState: 2
+      m_Calls: []
   OnHoverExit:
     m_PersistentCalls:
-      m_Calls:
-      - m_Target: {fileID: 7812761500539279623}
-        m_TargetAssemblyTypeName: HighlightObject, Assembly-CSharp
-        m_MethodName: DeHighlight
-        m_Mode: 1
-        m_Arguments:
-          m_ObjectArgument: {fileID: 0}
-          m_ObjectArgumentAssemblyTypeName: UnityEngine.Object, UnityEngine
-          m_IntArgument: 0
-          m_FloatArgument: 0
-          m_StringArgument: 
-          m_BoolArgument: 0
-        m_CallState: 2
---- !u!114 &7812761500539279623
+      m_Calls: []
+--- !u!114 &5356229351639954069
 MonoBehaviour:
   m_ObjectHideFlags: 0
   m_CorrespondingSourceObject: {fileID: 0}
@@ -125,13 +101,15 @@ MonoBehaviour:
   m_GameObject: {fileID: 1536173643022922386}
   m_Enabled: 1
   m_EditorHideFlags: 0
-  m_Script: {fileID: 11500000, guid: 522e7345d8bfb9149a22ebd27a2c10e4, type: 3}
+  m_Script: {fileID: 11500000, guid: 5fea29bb7c508c244a1f805a5fd3fc4d, type: 3}
   m_Name: 
-  m_EditorClassIdentifier: Assembly-CSharp::HighlightObject
-  highlightedColor: {r: 1, g: 1, b: 1, a: 1}
-  rendererParent: {fileID: 1536173643022922386}
-  renderers:
-  - {fileID: 3677959215899229379}
+  m_EditorClassIdentifier: Assembly-CSharp::Outline
+  outlineMode: 1
+  outlineColor: {r: 1, g: 1, b: 1, a: 1}
+  outlineWidth: 2
+  precomputeOutline: 0
+  bakeKeys: []
+  bakeValues: []
 --- !u!1 &7407845767152728636
 GameObject:
   m_ObjectHideFlags: 0
@@ -326,10 +304,5 @@ PrefabInstance:
 --- !u!4 &2540470781508569004 stripped
 Transform:
   m_CorrespondingSourceObject: {fileID: -8679921383154817045, guid: fd6ee39a2be6ee04a8888fbb58940763, type: 3}
-  m_PrefabInstance: {fileID: 2651258754282987591}
-  m_PrefabAsset: {fileID: 0}
---- !u!23 &3677959215899229379 stripped
-MeshRenderer:
-  m_CorrespondingSourceObject: {fileID: -7511558181221131132, guid: fd6ee39a2be6ee04a8888fbb58940763, type: 3}
   m_PrefabInstance: {fileID: 2651258754282987591}
   m_PrefabAsset: {fileID: 0}
