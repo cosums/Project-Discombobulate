@@ -585,6 +585,10 @@ PrefabInstance:
       propertyPath: m_SizeDelta.y
       value: -17
       objectReference: {fileID: 0}
+    - target: {fileID: 5768445317557337226, guid: 74abe581a46585f4f984ac2d52ff8b95, type: 3}
+      propertyPath: controller
+      value: 
+      objectReference: {fileID: 799400682}
     - target: {fileID: 5976776787431877293, guid: 74abe581a46585f4f984ac2d52ff8b95, type: 3}
       propertyPath: m_Name
       value: Settings
@@ -609,6 +613,10 @@ PrefabInstance:
       propertyPath: m_AnchoredPosition.y
       value: -251.91
       objectReference: {fileID: 0}
+    - target: {fileID: 7102715749489177817, guid: 74abe581a46585f4f984ac2d52ff8b95, type: 3}
+      propertyPath: globalVolume
+      value: 
+      objectReference: {fileID: 924909883}
     - target: {fileID: 7134914412435071367, guid: 74abe581a46585f4f984ac2d52ff8b95, type: 3}
       propertyPath: m_AnchorMax.x
       value: 0.06666667
@@ -12941,6 +12949,10 @@ PrefabInstance:
       propertyPath: previewCamera
       value: 
       objectReference: {fileID: 1913986000}
+    - target: {fileID: 8285631618189434562, guid: ac7f1c8c7c2fbd34cbdee579c71db2af, type: 3}
+      propertyPath: m_Enabled
+      value: 1
+      objectReference: {fileID: 0}
     - target: {fileID: 9167698136936695056, guid: ac7f1c8c7c2fbd34cbdee579c71db2af, type: 3}
       propertyPath: m_AnchorMax.y
       value: 1
