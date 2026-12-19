@@ -16,6 +16,7 @@ public class EndingAnimationHandler : MonoBehaviour
     private bool started = false;
     private bool triggered = false;
     private bool spawned = false;
+    private bool creditsTransitionStarted = false;
     private GameObject instance;
     [SerializeField] GameObject eyeL;
     [SerializeField] GameObject eyeR;
@@ -93,6 +94,19 @@ public class EndingAnimationHandler : MonoBehaviour
             {
                 instance.SetActive(false);
             }
+        }
+
+        if (!creditsTransitionStarted &&
+            elapsedTime >= secondsUntilSpawnVFX + secondsUntilRemoveVFX)
+        {
+            creditsTransitionStarted = true;
+            if (SceneFader.Instance == null)
+            {
+                Debug.LogError("[EndingAnimationHandler] Cannot load credits because SceneFader is missing.");
+                return;
+            }
+
+            SceneFader.Instance.FadeToScene("Credits");
         }
     }
 }

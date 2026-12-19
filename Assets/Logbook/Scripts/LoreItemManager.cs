@@ -88,6 +88,7 @@ public class LoreItemManager : MonoBehaviour
         OnCollectionChanged?.Invoke();
         if (IsCurrentGroupComplete)
         {
+            Debug.Log("Complete Item Group " + itemGroups[currentGroupIndex].name);
             OnCollectionCompleted.Invoke(itemGroups[currentGroupIndex].name);
         }
 
@@ -138,6 +139,28 @@ public class LoreItemManager : MonoBehaviour
 
         return false;
     }
+
+#if UNITY_EDITOR
+    public void CompleteCurrentGroupForTesting()
+    {
+        if (currentGroupIndex >= itemGroups.Count)
+        {
+            throw new InvalidOperationException("There is no current lore item group to complete.");
+        }
+
+        ItemGroup group = itemGroups[currentGroupIndex];
+        foreach (LoreItemData item in group.items)
+        {
+            group.collected.Add(item);
+        }
+
+        OnCollectionChanged?.Invoke();
+        if (group.IsComplete)
+        {
+            OnCollectionCompleted?.Invoke(group.name);
+        }
+    }
+#endif
 
     /// <summary>
     /// Whether all items for the current stage have been collected.

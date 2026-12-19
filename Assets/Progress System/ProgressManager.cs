@@ -104,6 +104,40 @@ public class ProgressManager : MonoBehaviour
         // TODO is that all?
     }
 
+#if UNITY_EDITOR
+    [ContextMenu("Debug/Skip to Last Stage")]
+    private void SkipToLastStageForTesting()
+    {
+        if (!Application.isPlaying)
+        {
+            Debug.LogWarning("Skip to Last Stage is only available in Play mode.");
+            return;
+        }
+
+        if (stages.Count < 2 || LoreItemManager.Instance == null || DialogueSystem.Instance == null)
+        {
+            Debug.LogError("Cannot skip to the last stage before progression systems are initialized.");
+            return;
+        }
+
+        int lastPlayableStage = stages.Count - 2;
+        while (currentStageIndex < lastPlayableStage)
+        {
+            int previousStageIndex = currentStageIndex;
+            LoreItemManager.Instance.CompleteCurrentGroupForTesting();
+            DialogueSystem.Instance.OnDialogueSuccess.Invoke();
+
+            if (currentStageIndex == previousStageIndex)
+            {
+                Debug.LogError("Skip to Last Stage could not advance progression.");
+                return;
+            }
+        }
+
+        Debug.Log($"Skipped to {stages[currentStageIndex].name} for testing.");
+    }
+#endif
+
     // since I added OnStageChanged idk if I really need these anymore
     // oh well they stay :D
     public int GetCurrentStageIndex() { return currentStageIndex; }

@@ -13,6 +13,9 @@ public class DoorController : MonoBehaviour, IInteractable
     [SerializeField] private Vector3 m_DoorAjarRotation;
     [SerializeField] private float m_Speed;
 
+    private static AudioClip _doorOpenClip;
+    private static bool _attemptedDoorOpenClipLoad;
+
     private Vector3 _closeRotation = Vector3.zero;
     private float _progress = 0;
     private bool _open = false;
@@ -40,8 +43,36 @@ public class DoorController : MonoBehaviour, IInteractable
 
     public void OpenDoor(bool open)
     {
+        if (open != _open)
+        {
+            PlayDoorOpenSound();
+        }
+
         _open = open;
         _progress = 0;
+    }
+
+    private void PlayDoorOpenSound()
+    {
+        if (!_attemptedDoorOpenClipLoad)
+        {
+            _doorOpenClip = Resources.Load<AudioClip>("door_open");
+            _attemptedDoorOpenClipLoad = true;
+        }
+
+        if (_doorOpenClip == null)
+        {
+            Debug.LogError("[DoorController] Could not load Resources/door_open.");
+            return;
+        }
+
+        if (AudioManager.Instance == null)
+        {
+            Debug.LogError("[DoorController] Cannot play door_open because AudioManager is missing.");
+            return;
+        }
+
+        AudioManager.Instance.PlayOneShot(_doorOpenClip, 1f, transform);
     }
 
     public void LeaveDoorAjar()

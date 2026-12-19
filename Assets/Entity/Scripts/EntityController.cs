@@ -95,7 +95,26 @@ public class EntityController : MonoBehaviour
     {
         _therapyMode = true;
         Freeze();
-        transform.position = SummoningManager.transform.position;
+
+        if (SummoningManager == null)
+        {
+            Debug.LogError("[EntityController] Cannot enter therapy because SummoningManager is missing.");
+            return;
+        }
+
+        Vector3 summonPosition = SummoningManager.transform.position;
+        if (!NavMesh.SamplePosition(summonPosition, out NavMeshHit hit, 1.5f, Agent.areaMask))
+        {
+            Debug.LogError($"[EntityController] Could not find NavMesh near the summoning circle at {summonPosition}.");
+            return;
+        }
+
+        if (!Agent.Warp(hit.position))
+        {
+            Debug.LogError($"[EntityController] Could not warp the ghost to the summoning circle at {hit.position}.");
+            return;
+        }
+
         LookAtPlayer();
     }
 
