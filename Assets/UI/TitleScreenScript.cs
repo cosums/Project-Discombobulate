@@ -12,8 +12,6 @@ public class TitleScreenScript : MonoBehaviour
     private Canvas settingsScreen;
 
     [SerializeField]
-    private Button newGameButton;
-    [SerializeField]
     private Button contGameButton;
     [SerializeField]
     private Button loadGameButton;
@@ -25,18 +23,9 @@ public class TitleScreenScript : MonoBehaviour
     void Start()
     {
         // Add event listeners
-        newGameButton.onClick.AddListener(OnNewClick);
         contGameButton.onClick.AddListener(OnContClick);
         loadGameButton.onClick.AddListener(OnLoadClick);
         settingsButton.onClick.AddListener(OnSettingsClick);
-    }
-
-    void OnNewClick()
-    {
-        Debug.Log("Button clicked!");
-        saveScreen.enabled = true;
-        titleScreen.enabled = false;
-        settingsScreen.enabled = false;
     }
 
     void OnContClick()
