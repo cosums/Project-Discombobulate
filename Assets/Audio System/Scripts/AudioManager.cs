@@ -96,7 +96,12 @@ public class AudioManager : MonoBehaviour
     /// <param name="pitchRandomization">+/- range around pitch 1, e.g. 0.1 gives 0.9 to 1.1</param>
     public void PlayOneShot(AudioClip audioClip, float volume = 1f, Transform spawnTransform = null, float pitchRandomization = 0f)
     {
-        if (audioClip == null) return;
+        PlayOneShotTracked(audioClip, volume, spawnTransform, pitchRandomization);
+    }
+
+    public AudioSource PlayOneShotTracked(AudioClip audioClip, float volume = 1f, Transform spawnTransform = null, float pitchRandomization = 0f)
+    {
+        if (audioClip == null) return null;
 
         AudioSource source = CreateSource(audioClip, volume, spawnTransform);
 
@@ -110,6 +115,7 @@ public class AudioManager : MonoBehaviour
         // Clip plays slower/faster depending on pitch, so account for it
         float lifetime = audioClip.length / Mathf.Max(0.01f, Mathf.Abs(source.pitch));
         Destroy(source.gameObject, lifetime);
+        return source;
     }
 
     // PlayOneShot() w/ 4 parameyer does not show up for OnClick

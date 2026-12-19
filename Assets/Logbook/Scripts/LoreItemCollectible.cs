@@ -24,7 +24,10 @@ public class LoreItemCollectible : MonoBehaviour, IInteractable
         if (LoreItemManager.Instance.Collect(loreItemData))
         {
             OnInteractEnter.Invoke();
-            DialogueSystem.Instance.PlayDialogue(dialogueOnPickup);
+            if (dialogueOnPickup != null)
+            {
+                DialogueSystem.Instance.PlayDialogue(dialogueOnPickup);
+            }
         }
 
         InspectObjectUI.Instance.Show(loreItemData);

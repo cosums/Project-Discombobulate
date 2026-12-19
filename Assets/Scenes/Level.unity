@@ -356,6 +356,10 @@ PrefabInstance:
       propertyPath: m_Name
       value: JournalPage4
       objectReference: {fileID: 0}
+    - target: {fileID: 8393510074898480784, guid: 3503a2a5809836e48987df1a2cef8f0e, type: 3}
+      propertyPath: m_Enabled
+      value: 1
+      objectReference: {fileID: 0}
     m_RemovedComponents: []
     m_RemovedGameObjects: []
     m_AddedGameObjects: []
@@ -1256,6 +1260,10 @@ PrefabInstance:
       propertyPath: m_LocalEulerAnglesHint.z
       value: 75
       objectReference: {fileID: 0}
+    - target: {fileID: 7065808307035413495, guid: bb347b977a58aeb419a8ff392a8a828e, type: 3}
+      propertyPath: m_Enabled
+      value: 1
+      objectReference: {fileID: 0}
     m_RemovedComponents: []
     m_RemovedGameObjects: []
     m_AddedGameObjects: []
@@ -1274,6 +1282,10 @@ PrefabInstance:
     serializedVersion: 3
     m_TransformParent: {fileID: 153959523}
     m_Modifications:
+    - target: {fileID: 1826645782927392968, guid: 85405847ece8c2746b507de4e08fb6d5, type: 3}
+      propertyPath: m_Enabled
+      value: 1
+      objectReference: {fileID: 0}
     - target: {fileID: 3609056796175034818, guid: 85405847ece8c2746b507de4e08fb6d5, type: 3}
       propertyPath: m_Name
       value: PaintingParents
@@ -1885,6 +1897,10 @@ PrefabInstance:
     - target: {fileID: 4656218429425888691, guid: 2d7a798a0e8c75a4c9f834736def3e2f, type: 3}
       propertyPath: m_LocalEulerAnglesHint.z
       value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 9160246992090019438, guid: 2d7a798a0e8c75a4c9f834736def3e2f, type: 3}
+      propertyPath: m_Enabled
+      value: 1
       objectReference: {fileID: 0}
     m_RemovedComponents: []
     m_RemovedGameObjects: []
@@ -2692,6 +2708,10 @@ PrefabInstance:
     serializedVersion: 3
     m_TransformParent: {fileID: 731711971}
     m_Modifications:
+    - target: {fileID: 5879491377016036241, guid: e6a67947c624d7140b39d0ae051601a3, type: 3}
+      propertyPath: m_Enabled
+      value: 1
+      objectReference: {fileID: 0}
     - target: {fileID: 7602238700222031726, guid: e6a67947c624d7140b39d0ae051601a3, type: 3}
       propertyPath: m_Name
       value: LetterOpenerKnife
@@ -3059,6 +3079,10 @@ PrefabInstance:
     serializedVersion: 3
     m_TransformParent: {fileID: 1011844249}
     m_Modifications:
+    - target: {fileID: 6608063436023268319, guid: 40afed5a61fd0a24caa52b31ba137982, type: 3}
+      propertyPath: m_Enabled
+      value: 1
+      objectReference: {fileID: 0}
     - target: {fileID: 7340230730748555368, guid: 40afed5a61fd0a24caa52b31ba137982, type: 3}
       propertyPath: m_Name
       value: LetterWithEnvelope
@@ -3164,6 +3188,10 @@ PrefabInstance:
     - target: {fileID: 5373575675773978587, guid: dad2e8ac54ab82c468c48652965c8200, type: 3}
       propertyPath: m_Name
       value: JournalPage6
+      objectReference: {fileID: 0}
+    - target: {fileID: 8393510074898480784, guid: dad2e8ac54ab82c468c48652965c8200, type: 3}
+      propertyPath: m_Enabled
+      value: 1
       objectReference: {fileID: 0}
     m_RemovedComponents: []
     m_RemovedGameObjects: []
@@ -4062,6 +4090,10 @@ PrefabInstance:
     - target: {fileID: 5939789842764181290, guid: bf7441ec6179c904c8d150f31a28afc0, type: 3}
       propertyPath: m_LocalEulerAnglesHint.z
       value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 8833555910280951071, guid: bf7441ec6179c904c8d150f31a28afc0, type: 3}
+      propertyPath: m_Enabled
+      value: 1
       objectReference: {fileID: 0}
     m_RemovedComponents: []
     m_RemovedGameObjects: []
@@ -5047,6 +5079,10 @@ PrefabInstance:
       propertyPath: m_Name
       value: JournalPage3
       objectReference: {fileID: 0}
+    - target: {fileID: 8393510074898480784, guid: 3303b1b4b776441479064d2bb0208b37, type: 3}
+      propertyPath: m_Enabled
+      value: 1
+      objectReference: {fileID: 0}
     m_RemovedComponents: []
     m_RemovedGameObjects: []
     m_AddedGameObjects: []
@@ -5789,6 +5825,10 @@ PrefabInstance:
     serializedVersion: 3
     m_TransformParent: {fileID: 731711971}
     m_Modifications:
+    - target: {fileID: 3052238055915200006, guid: f60ba5c1a2165a1429cac9588a717b95, type: 3}
+      propertyPath: m_Enabled
+      value: 1
+      objectReference: {fileID: 0}
     - target: {fileID: 5667650807934127967, guid: f60ba5c1a2165a1429cac9588a717b95, type: 3}
       propertyPath: m_Name
       value: Pistol
@@ -7831,6 +7871,10 @@ PrefabInstance:
       propertyPath: m_LocalEulerAnglesHint.z
       value: 0
       objectReference: {fileID: 0}
+    - target: {fileID: 4465156468682928565, guid: 299a832bdd2d18c469057d93663b954c, type: 3}
+      propertyPath: m_Enabled
+      value: 1
+      objectReference: {fileID: 0}
     m_RemovedComponents: []
     m_RemovedGameObjects: []
     m_AddedGameObjects: []
@@ -8878,6 +8922,10 @@ PrefabInstance:
     - target: {fileID: 5373575675773978587, guid: 042be66d2a8e9284991d8e73b00193e6, type: 3}
       propertyPath: m_Name
       value: JournalPage7
+      objectReference: {fileID: 0}
+    - target: {fileID: 8393510074898480784, guid: 042be66d2a8e9284991d8e73b00193e6, type: 3}
+      propertyPath: m_Enabled
+      value: 1
       objectReference: {fileID: 0}
     m_RemovedComponents: []
     m_RemovedGameObjects: []
@@ -9956,6 +10004,10 @@ PrefabInstance:
     - target: {fileID: 4410822783995331662, guid: a011d507c33e2374281e00d90a927f10, type: 3}
       propertyPath: m_LocalEulerAnglesHint.z
       value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 6313296981755311790, guid: a011d507c33e2374281e00d90a927f10, type: 3}
+      propertyPath: m_Enabled
+      value: 1
       objectReference: {fileID: 0}
     - target: {fileID: 6361628529348875627, guid: a011d507c33e2374281e00d90a927f10, type: 3}
       propertyPath: m_Name
@@ -11201,6 +11253,10 @@ PrefabInstance:
       propertyPath: m_LocalEulerAnglesHint.z
       value: 0
       objectReference: {fileID: 0}
+    - target: {fileID: 6313296981755311790, guid: 2d465d081d9400d4c844cfcf21f01817, type: 3}
+      propertyPath: m_Enabled
+      value: 1
+      objectReference: {fileID: 0}
     - target: {fileID: 6361628529348875627, guid: 2d465d081d9400d4c844cfcf21f01817, type: 3}
       propertyPath: m_Name
       value: 1873 Newspaper
@@ -11767,6 +11823,10 @@ PrefabInstance:
     serializedVersion: 3
     m_TransformParent: {fileID: 731711971}
     m_Modifications:
+    - target: {fileID: 51833449654055770, guid: e92fe478439d61043a4c0b4b8573d57e, type: 3}
+      propertyPath: m_Enabled
+      value: 1
+      objectReference: {fileID: 0}
     - target: {fileID: 177990262134225798, guid: e92fe478439d61043a4c0b4b8573d57e, type: 3}
       propertyPath: m_LocalPosition.x
       value: -17.889439
@@ -11843,19 +11903,19 @@ PrefabInstance:
       objectReference: {fileID: 0}
     - target: {fileID: 4222043137706690455, guid: cddc80bbcca6ae749bbada42e33ba7f4, type: 3}
       propertyPath: m_LocalRotation.w
-      value: 1
+      value: 0.0000029504295
       objectReference: {fileID: 0}
     - target: {fileID: 4222043137706690455, guid: cddc80bbcca6ae749bbada42e33ba7f4, type: 3}
       propertyPath: m_LocalRotation.x
-      value: 0
+      value: -0
       objectReference: {fileID: 0}
     - target: {fileID: 4222043137706690455, guid: cddc80bbcca6ae749bbada42e33ba7f4, type: 3}
       propertyPath: m_LocalRotation.y
-      value: 0
+      value: -1
       objectReference: {fileID: 0}
     - target: {fileID: 4222043137706690455, guid: cddc80bbcca6ae749bbada42e33ba7f4, type: 3}
       propertyPath: m_LocalRotation.z
-      value: 0
+      value: -0
       objectReference: {fileID: 0}
     - target: {fileID: 4222043137706690455, guid: cddc80bbcca6ae749bbada42e33ba7f4, type: 3}
       propertyPath: m_LocalEulerAnglesHint.x
@@ -11863,7 +11923,7 @@ PrefabInstance:
       objectReference: {fileID: 0}
     - target: {fileID: 4222043137706690455, guid: cddc80bbcca6ae749bbada42e33ba7f4, type: 3}
       propertyPath: m_LocalEulerAnglesHint.y
-      value: 0
+      value: -180
       objectReference: {fileID: 0}
     - target: {fileID: 4222043137706690455, guid: cddc80bbcca6ae749bbada42e33ba7f4, type: 3}
       propertyPath: m_LocalEulerAnglesHint.z
@@ -11872,6 +11932,10 @@ PrefabInstance:
     - target: {fileID: 5373575675773978587, guid: cddc80bbcca6ae749bbada42e33ba7f4, type: 3}
       propertyPath: m_Name
       value: JournalPage2
+      objectReference: {fileID: 0}
+    - target: {fileID: 8393510074898480784, guid: cddc80bbcca6ae749bbada42e33ba7f4, type: 3}
+      propertyPath: m_Enabled
+      value: 1
       objectReference: {fileID: 0}
     m_RemovedComponents: []
     m_RemovedGameObjects: []
@@ -12215,15 +12279,15 @@ PrefabInstance:
       objectReference: {fileID: 0}
     - target: {fileID: 3939634697478936566, guid: 1e2d22dac4d306049a37b8e390996ad7, type: 3}
       propertyPath: m_LocalPosition.x
-      value: 0
+      value: -0.5
       objectReference: {fileID: 0}
     - target: {fileID: 3939634697478936566, guid: 1e2d22dac4d306049a37b8e390996ad7, type: 3}
       propertyPath: m_LocalPosition.y
-      value: 1
+      value: 7
       objectReference: {fileID: 0}
     - target: {fileID: 3939634697478936566, guid: 1e2d22dac4d306049a37b8e390996ad7, type: 3}
       propertyPath: m_LocalPosition.z
-      value: -4.4
+      value: 8
       objectReference: {fileID: 0}
     - target: {fileID: 3939634697478936566, guid: 1e2d22dac4d306049a37b8e390996ad7, type: 3}
       propertyPath: m_LocalRotation.w
@@ -12296,6 +12360,10 @@ PrefabInstance:
     - target: {fileID: 6441332415269338411, guid: 1e2d22dac4d306049a37b8e390996ad7, type: 3}
       propertyPath: m_PropertySheet.m_Vector3f.m_Array.Array.data[1].m_Value.x
       value: -1.5575007
+      objectReference: {fileID: 0}
+    - target: {fileID: 6441332415269338411, guid: 1e2d22dac4d306049a37b8e390996ad7, type: 3}
+      propertyPath: m_PropertySheet.m_Vector3f.m_Array.Array.data[1].m_Value.y
+      value: 0
       objectReference: {fileID: 0}
     - target: {fileID: 6441332415269338411, guid: 1e2d22dac4d306049a37b8e390996ad7, type: 3}
       propertyPath: m_PropertySheet.m_Vector3f.m_Array.Array.data[2].m_Value.x
@@ -14320,6 +14388,10 @@ PrefabInstance:
       propertyPath: m_Name
       value: LivingRoomKey
       objectReference: {fileID: 0}
+    - target: {fileID: 1042468714897174639, guid: d40aa1d300e6594418ab79879a8ab7a8, type: 3}
+      propertyPath: m_Enabled
+      value: 1
+      objectReference: {fileID: 0}
     - target: {fileID: 8172312164175415116, guid: d40aa1d300e6594418ab79879a8ab7a8, type: 3}
       propertyPath: m_LocalPosition.x
       value: -1.5780697
@@ -14653,6 +14725,10 @@ PrefabInstance:
     - target: {fileID: 5373575675773978587, guid: 53b87a6db6050f34694a1f876599f9c8, type: 3}
       propertyPath: m_Name
       value: JournalPage5
+      objectReference: {fileID: 0}
+    - target: {fileID: 8393510074898480784, guid: 53b87a6db6050f34694a1f876599f9c8, type: 3}
+      propertyPath: m_Enabled
+      value: 1
       objectReference: {fileID: 0}
     m_RemovedComponents: []
     m_RemovedGameObjects: []

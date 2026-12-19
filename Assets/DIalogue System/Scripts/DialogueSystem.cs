@@ -1,4 +1,5 @@
 using System.Collections;
+using System.Collections.Generic;
 using System;
 using UnityEngine;
 using UnityEngine.SceneManagement;
@@ -8,10 +9,11 @@ public class DialogueSystem : MonoBehaviour
     [SerializeField] DialogueUIPanel dialogUI;
 
     Coroutine currentRoutine;
-    AudioSource currentVoice;
+    readonly List<AudioSource> currentVoices = new List<AudioSource>();
+    bool waitingForChoice;
 
     public static DialogueSystem Instance { get; private set; }
-    public bool IsPlaying => currentRoutine != null;
+    public bool IsPlaying => currentRoutine != null || waitingForChoice;
 
     public Action OnDialogueSuccess = () => { };
 
@@ -55,8 +57,14 @@ public class DialogueSystem : MonoBehaviour
 
     public void PlayDialogue(Dialogue dialogue)
     {
+        if (dialogue == null)
+        {
+            Debug.LogWarning("[DialogueSystem] Cannot play a missing dialogue.");
+            return;
+        }
+
+        StopDialogue();
         dialogUI.ShowUI(true);
-        StopDialogue(clearUI: false);
         currentRoutine = StartCoroutine(PlayRoutine(dialogue));
     }
 
@@ -68,21 +76,22 @@ public class DialogueSystem : MonoBehaviour
             currentRoutine = null;
         }
 
-        if (currentVoice != null)
-        {
-            Destroy(currentVoice.gameObject);
-            currentVoice = null;
-        }
+        StopCurrentVoices();
+        waitingForChoice = false;
 
         if (clearUI && dialogUI != null)
         {
             dialogUI.ClearUI();
+            dialogUI.ShowUI(false);
         }
             
     }
 
     IEnumerator PlayRoutine(Dialogue dialogue)
     {
+        // Ensure even an empty dialogue completes after its coroutine has been assigned.
+        yield return null;
+
         foreach (var line in dialogue.GetLines())
         {
             // Debug.Log("[Dialogue]: " + line.dialogLine);
@@ -91,7 +100,7 @@ public class DialogueSystem : MonoBehaviour
 
             if (line.dialogAudio != null)
             {
-                AudioManager.Instance.PlayOneShot(line.dialogAudio, 2);
+                currentVoices.Add(AudioManager.Instance.PlayOneShotTracked(line.dialogAudio, 2));
 
                 yield return new WaitForSeconds(line.clipLength == 0 ? line.dialogAudio.length : line.clipLength);
             }
@@ -100,14 +109,17 @@ public class DialogueSystem : MonoBehaviour
                 yield return new WaitForSeconds(3);
             }
 
+            lineObj.SetActive(false);
             Destroy(lineObj);
         }
 
-        currentVoice = null;
         currentRoutine = null;
 
         if (dialogue.endingChoice != null) {
+           waitingForChoice = true;
            HandleChoiceSetup(dialogue.endingChoice);
+        } else {
+           dialogUI.ShowUI(false);
         }
 
         if (dialogue.result == DialogueResult.Death)
@@ -135,8 +147,18 @@ public class DialogueSystem : MonoBehaviour
 
     private void HandleChoice(Dialogue next)
     {
-        dialogUI.ClearUI();
         PlayDialogue(next);
+    }
+
+    private void StopCurrentVoices()
+    {
+        foreach (AudioSource voice in currentVoices)
+        {
+            if (voice == null) continue;
+            voice.Stop();
+            Destroy(voice.gameObject);
+        }
+        currentVoices.Clear();
     }
 
     private void HandleTestSummon(GameState state) {

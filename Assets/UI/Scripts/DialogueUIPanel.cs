@@ -54,7 +54,9 @@ public class DialogueUIPanel : MonoBehaviour
     {
         for (int i = 0; i < m_DialogueParent.transform.childCount; i++)
         {
-            Destroy(m_DialogueParent.transform.GetChild(i).gameObject);
+            GameObject child = m_DialogueParent.transform.GetChild(i).gameObject;
+            child.SetActive(false);
+            Destroy(child);
         }
     }
 
