@@ -229,7 +229,7 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: df0de695007c2f349bafd0bc75c92752, type: 3}
   m_Name: 
   m_EditorClassIdentifier: '::'
-  m_InteractDistance: 3
+  m_InteractDistance: 4
   m_InteractLayer:
     serializedVersion: 2
     m_Bits: 1

@@ -16,5 +16,5 @@ MonoBehaviour:
   Description: A final journal entry revealing Lord Rosethorne's discovery of Mallory's
     escape plans and his determination to prevent her departure.
   Icon: {fileID: 21300000, guid: 34e7078cc154a0144b4251301bb991c6, type: 3}
-  ModelPrefab: {fileID: 1160299670909165185, guid: 273e4e49b78d73741bd64f66d49ea53c, type: 3}
-  groupIndex: 0
+  ModelPrefab: {fileID: 5373575675773978587, guid: 042be66d2a8e9284991d8e73b00193e6, type: 3}
+  groupIndex: 3
