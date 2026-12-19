@@ -14,6 +14,7 @@ public class LoreItemManager : MonoBehaviour
     public static LoreItemManager Instance;
 
     public static Action OnCollectionChanged; // calls when player unlocks a new lore item
+    public static Action<string> OnCollectionCompleted = (string itemGroupName) => { };
 
     /// <summary>
     /// Each level has a list of lore items that need to be collected
@@ -26,6 +27,17 @@ public class LoreItemManager : MonoBehaviour
         [NonSerialized] public HashSet<LoreItemData> collected = new HashSet<LoreItemData>();
 
         public bool IsComplete => collected.Count >= items.Count;
+    }
+
+    public List<String> GetItemGroupNames()
+    {
+        // how come there aint no map function
+        List<String> names = new List<String>();
+        foreach(ItemGroup g in itemGroups)
+        {
+            names.Add(g.name);
+        }
+        return names;
     }
 
     private void Awake()
@@ -74,6 +86,7 @@ public class LoreItemManager : MonoBehaviour
         Debug.Log($"Collected {loreItem.name} from {itemGroups[loreItem.groupIndex].name}");
 
         OnCollectionChanged?.Invoke();
+        TryIncrementGroupIndex();
 
         return true;
     }
@@ -123,12 +136,22 @@ public class LoreItemManager : MonoBehaviour
         return false;
     }
 
-    private bool TryIncrementGroupIndex()
+    /// <summary>
+    /// Checks if the current group is complete, and moves on to the next group if so.
+    /// </summary>
+    /// <returns>true if successful, false otherwise</returns>
+    public bool TryIncrementGroupIndex()
     {
-        // TODO complete this manager
-        // idk what all needs to be here yet but by this function i can tell it's unfinished
-        // on trello, "once player completes current collection, increment level"
-        // might also want an OnCollectionComplete action just for me :3
-        return itemGroups[currentGroupIndex].IsComplete;
+        if(itemGroups[currentGroupIndex].IsComplete)
+        {
+            OnCollectionCompleted.Invoke(itemGroups[currentGroupIndex].name);
+            currentGroupIndex++;
+            return true;
+        } 
+        else
+        {
+            // Debug.Log("Collection " + itemGroups[currentGroupIndex].name + " not complete. " + itemGroups[currentGroupIndex].collected.Count  + " out of " + itemGroups[currentGroupIndex].items.Count);
+            return false;
+        }
     }
 }

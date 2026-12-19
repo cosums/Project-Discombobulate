@@ -1,46 +1,47 @@
 using UnityEngine;
+using System.Collections.Generic;
+using UnityEngine.InputSystem;
 
 public class TestAnimationScript : MonoBehaviour
 {
     [SerializeField] private Animator animator;
-    private bool playerInRange = false;
-    private bool last = false;
-    private bool playerAttacked = false;
-    private float totalTime = 0f;
+    [SerializeField] private EndingAnimationHandler endingAnimationHandler;
 
     // Start is called once before the first execution of Update after the MonoBehaviour is created
     void Start()
     {
+        if(endingAnimationHandler == null)
+        {
+            endingAnimationHandler = GetComponent< EndingAnimationHandler>();
+        }
     }
 
     // Update is called once per frame
     void Update()
     {
-        /*if(Input.GetKeyDown(KeyCode.E))
+        if (!animator.GetAnimatorTransitionInfo(0).Equals(null))
         {
-            playerInRange = !playerInRange;
-        }
-        if (Input.GetKeyDown(KeyCode.Q))
-        {
-            playerAttacked = !playerAttacked;
-        }*/
-
-        totalTime += Time.deltaTime;
-        if(totalTime > 3f)
-        {
-            playerAttacked = true;
-            totalTime = 0f;
+            Debug.Log("Transitioning ");
+            
         }
 
-        if(playerAttacked)
+        if (Keyboard.current.qKey.wasPressedThisFrame)
         {
-            playerAttacked = false;
-            animator.SetTrigger("PlayerIsAttacked");
+            Debug.Log("pressed q");
+            animator.SetTrigger("ForceRelax");
+            animator.SetBool("ForceRelax", true);
         }
-        if(playerInRange != last)
+        if (Keyboard.current.eKey.wasPressedThisFrame)
         {
-            last = playerInRange;
-            animator.SetBool("PlayerIsCloseEnoughForTense", playerInRange);
+            Debug.Log("pressed e");
+            if(endingAnimationHandler != null)
+            {
+                endingAnimationHandler.TriggerEndingAnimation();
+                return;
+            }
+            animator.SetTrigger("StartEnding");
+            animator.SetBool("StartEnding", true);
         }
+
     }
 }

@@ -3,16 +3,12 @@ using System.Collections.Generic;
 using UnityEngine;
 
 // plan
-/* kind of reference the badger sett sim job action manager
- * but instead of actions it has completion conditions
- * and instead of jobs it has game progress stages
- * 
- * planned ProgressConditions
- * - Lore Items Collected
- * - Therapy Succeeded
- * 
- * TODO plan to hook up to the save manager
+/* 
+ * TODO hook up to the save manager
+ * save a list of strings that are the names of the stages fully completed so far?
+ * might depend on how we receive save data, and on how LoreItemManager receives save data.
  */
+
 
 public class ProgressManager : MonoBehaviour
 {
@@ -20,11 +16,39 @@ public class ProgressManager : MonoBehaviour
     /// List of all stages of the game. 
     /// The last stage should semantically be a "completed game" stage.
     /// </summary>
-    [SerializeField] private List<ProgressStage> stages = new List<ProgressStage>();
+    private List<ProgressStage> stages = new List<ProgressStage>();
     private int currentStageIndex = 0;
+    public Action<string, string> OnStageChanged = (string previous, string next) => { };
 
     public static ProgressManager Instance;
-    public Action<string, string> OnStageChanged = (string previous, string next) => { };
+
+    /// <summary>
+    /// Create ProgressStages based on the lore item groups in the LoreItemManager.
+    /// </summary>
+    /// <returns></returns>
+    public static List<ProgressStage> CreateStages()
+    {
+        List<ProgressStage> stages = new List<ProgressStage>();
+        List<String> names = LoreItemManager.Instance.GetItemGroupNames();
+        foreach(string n in names)
+        {
+            LoreItemsCollectedProgressCondition itemsCond = new LoreItemsCollectedProgressCondition(n);
+            itemsCond.OnComplete += () => {
+                SaltMaster.allowedToPlaceSalt = true;
+            };
+
+            ProgressStage s = new ProgressStage(n, new List<ProgressCondition> {
+                itemsCond,
+                new TherapySuccessfulProgressCondition()
+            });
+            stages.Add(s);
+        }
+
+        ProgressStage completed = new ProgressStage("GameComplete", new List<ProgressCondition> { new UncompletableProgressCondition() });
+        stages.Add(completed);
+
+        return stages;
+    }
 
     private void Awake()
     {
@@ -36,15 +60,20 @@ public class ProgressManager : MonoBehaviour
         }
 
         Instance = this;
+    }
 
-        if(stages.Count <= 0)
+    private void Start()
+    {
+        this.stages = CreateStages();
+        if (stages.Count <= 0)
         {
             Debug.LogWarning("No progress stages found in ProgressManager");
         }
-        foreach(ProgressStage stage in stages)
+        foreach (ProgressStage stage in stages)
         {
             stage.OnComplete += () => { Advance(stage.name); };
         }
+        stages[0].SetActive();
     }
 
     private void Advance(string previous)
@@ -63,11 +92,13 @@ public class ProgressManager : MonoBehaviour
         if(currentStageIndex >= stages.Count )
         {
             Debug.LogWarning($"ProgressManager tried to advance past {previous} but it was the last stage");
+            currentStageIndex--;
             return;
         }
         ProgressStage next = stages[currentStageIndex];
         next.SetActive();
         OnStageChanged(prev.name, next.name);
+        Debug.Log("Exiting progress stage " + prev.name + ", entering progress stage " + next.name);
         // TODO is that all?
     }
 
@@ -75,6 +106,7 @@ public class ProgressManager : MonoBehaviour
     // oh well they stay :D
     public int GetCurrentStageIndex() { return currentStageIndex; }
     public int GetFinalStageIndex() { return stages.Count - 1; }
+    public int GetPenultimateStageIndex() { return stages.Count - 2; }
     public ProgressStage GetCurrentStage() { return stages[currentStageIndex];}
     public ProgressStage GetStageByName(string name) { return stages.Find(x => x.name == name); }
     public ProgressStage GetStage(int index) {
@@ -94,12 +126,18 @@ public class ProgressStage
 {
     /// <summary>
     /// Unique and human-readable name for this stage. Use this for referencing stuff, 
-    /// as it will survive if we add/remove stages, whereas an index.
+    /// as it will survive if we add/remove stages, whereas an index won't.
     /// </summary>
-    [SerializeField] public String name;
+    public String name;
     public Action OnActive = () => { };
     public Action OnComplete = () => { };
-    [SerializeField] private List<ProgressCondition> conditions = new List<ProgressCondition>(); // TODO
+    private List<ProgressCondition> conditions = new List<ProgressCondition>();
+
+    public ProgressStage(string name, List<ProgressCondition> conditions)
+    {
+        this.name = name;
+        this.conditions = conditions;
+    }
 
     /// <summary>
     /// Initializes the stage so it is ready to start checking things.
@@ -108,6 +146,7 @@ public class ProgressStage
     {
         for(int i = 0; i < conditions.Count; i++) {
             conditions[i].OnComplete += CheckStageCompletion;
+            conditions[i].MarkActive();
         }
         OnActive();
     }
@@ -127,7 +166,6 @@ public class ProgressStage
         if(isComplete)
         {
             OnStageCompletion();
-            // TODO anything else here?
         }
     }
 
@@ -139,9 +177,9 @@ public class ProgressStage
         for (int i = 0; i < conditions.Count; i++)
         {
             conditions[i].OnComplete -= CheckStageCompletion;
+            conditions[i].UnsubscribeAll();
         }
         OnComplete();
-        // TODO anything else here?
     }
 }
 

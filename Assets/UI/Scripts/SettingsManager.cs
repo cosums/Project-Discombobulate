@@ -55,6 +55,6 @@ public class SettingsManager : MonoBehaviour
 
     public void Quit()
     {
-        Application.Quit();
+        GameManager.Instance.ReturnToTitle();
     }
 }

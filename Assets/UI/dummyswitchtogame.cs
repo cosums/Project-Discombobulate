@@ -4,7 +4,6 @@ using UnityEngine.SceneManagement;
 
 public class dummyswitchtogame : MonoBehaviour
 {
-    [SerializeField] private string sceneNameToLoad;
     private Button _button;
 
     private void Awake()
@@ -27,13 +26,6 @@ public class dummyswitchtogame : MonoBehaviour
 
     private void HandleButtonClick()
     {
-        if (!string.IsNullOrEmpty(sceneNameToLoad))
-        {
-            SceneManager.LoadScene(sceneNameToLoad);
-        }
-        else
-        {
-            Debug.LogWarning("Scene name is empty on " + gameObject.name);
-        }
+        GameManager.Instance.StartGame();
     }
 }
