@@ -1,0 +1,25 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 18917e037f26feb4aa5b963a1b5578bc, type: 3}
+  m_Name: 0.1 Choice
+  m_EditorClassIdentifier: Assembly-CSharp::DialogueChoice
+  dialogueChoices:
+  - dialogLine: He was trying to preserve your inheritance. Perhaps that was his
+      way of caring for you.
+    dialogAudio: {fileID: 0}
+    clipLength: 8
+    nextDialogue: {fileID: 11400000, guid: 30a48d0d218c94eedaad821ba8605adf, type: 2}
+  - dialogLine: He refused to part with his ships, even when doing so might have
+      eased his debts. Those were his decisions, not yours.
+    dialogAudio: {fileID: 0}
+    clipLength: 10
+    nextDialogue: {fileID: 11400000, guid: 2183b88bcb3464b0aa2cb63d3326e173, type: 2}

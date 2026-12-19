@@ -1,0 +1,25 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 18917e037f26feb4aa5b963a1b5578bc, type: 3}
+  m_Name: 2.1 Choice
+  m_EditorClassIdentifier: Assembly-CSharp::DialogueChoice
+  dialogueChoices:
+  - dialogLine: It seems preserving your family's reputation mattered rather more
+      than your suffering.
+    dialogAudio: {fileID: 0}
+    clipLength: 10
+    nextDialogue: {fileID: 11400000, guid: 3208cdbd4a97e475dbe7c682472448c2, type: 2}
+  - dialogLine: Perhaps it was for the best that such private family matters were
+      kept from the public.
+    dialogAudio: {fileID: 0}
+    clipLength: 10
+    nextDialogue: {fileID: 11400000, guid: b303bdc7e67a8418190f43de3ebad2b0, type: 2}

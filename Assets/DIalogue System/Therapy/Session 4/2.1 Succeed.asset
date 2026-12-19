@@ -1,0 +1,50 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: a07ca10a5917619439953c0c2b0b0c84, type: 3}
+  m_Name: 2.1 Succeed
+  m_EditorClassIdentifier: Assembly-CSharp::Dialogue
+  dialogLines:
+  - dialogLine: How long has it been?
+    dialogAudio: {fileID: 0}
+    clipLength: 6
+    speaker: 1
+  - dialogLine: Seventy-three years.
+    dialogAudio: {fileID: 0}
+    clipLength: 6
+    speaker: 0
+  - dialogLine: "Seventy-three years\u2026I suppose I have missed my train."
+    dialogAudio: {fileID: 0}
+    clipLength: 8
+    speaker: 1
+  - dialogLine: I'm afraid so.
+    dialogAudio: {fileID: 0}
+    clipLength: 6
+    speaker: 0
+  - dialogLine: Do you suppose I may leave now?
+    dialogAudio: {fileID: 0}
+    clipLength: 8
+    speaker: 1
+  - dialogLine: You don't need to ask anyone's permission anymore.
+    dialogAudio: {fileID: 0}
+    clipLength: 8
+    speaker: 0
+  - dialogLine: Thank you, James.
+    dialogAudio: {fileID: 0}
+    clipLength: 8
+    speaker: 1
+  - dialogLine: Safe travels, Mallory.
+    dialogAudio: {fileID: 0}
+    clipLength: 8
+    speaker: 0
+  endingChoice: {fileID: 0}
+  strictPlay: 0
+  result: 2

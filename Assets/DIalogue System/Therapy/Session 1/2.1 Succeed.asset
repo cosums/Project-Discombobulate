@@ -12,7 +12,19 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: a07ca10a5917619439953c0c2b0b0c84, type: 3}
   m_Name: 2.1 Succeed
   m_EditorClassIdentifier: Assembly-CSharp::Dialogue
-  dialogLines: []
+  dialogLines:
+  - dialogLine: You speak as though you knew him.
+    dialogAudio: {fileID: 0}
+    clipLength: 5
+    speaker: 1
+  - dialogLine: No. But I've known a great many people who have suffered loss.
+    dialogAudio: {fileID: 0}
+    clipLength: 7
+    speaker: 0
+  - dialogLine: Then you know what it does to people.
+    dialogAudio: {fileID: 0}
+    clipLength: 5
+    speaker: 1
   endingChoice: {fileID: 0}
   strictPlay: 0
   result: 2

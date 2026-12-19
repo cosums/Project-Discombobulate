@@ -1,0 +1,32 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: a07ca10a5917619439953c0c2b0b0c84, type: 3}
+  m_Name: 2 Dialogue
+  m_EditorClassIdentifier: Assembly-CSharp::Dialogue
+  dialogLines:
+  - dialogLine: I have spent so long wondering what I might have done differently.
+      If I had been a better daughter. If I had been more like Mother. If I had never
+      tried to leave.
+    dialogAudio: {fileID: 0}
+    clipLength: 15
+    speaker: 1
+  - dialogLine: And what would you have wanted, had none of this happened?
+    dialogAudio: {fileID: 0}
+    clipLength: 10
+    speaker: 0
+  - dialogLine: To live, Mr. Thorne. I only ever wanted to live.
+    dialogAudio: {fileID: 0}
+    clipLength: 10
+    speaker: 1
+  endingChoice: {fileID: 11400000, guid: 46592f95ced3f4e27b97bbdbe4d8fef4, type: 2}
+  strictPlay: 0
+  result: 0

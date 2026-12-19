@@ -1,0 +1,36 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: a07ca10a5917619439953c0c2b0b0c84, type: 3}
+  m_Name: 1 Dialogue
+  m_EditorClassIdentifier: Assembly-CSharp::Dialogue
+  dialogLines:
+  - dialogLine: You wrote that you were relieved whenever your father departed for
+      London.
+    dialogAudio: {fileID: 0}
+    clipLength: 8
+    speaker: 0
+  - dialogLine: Is it so dreadful for a daughter to wish her father away?
+    dialogAudio: {fileID: 0}
+    clipLength: 6
+    speaker: 1
+  - dialogLine: Why did you wish him away?
+    dialogAudio: {fileID: 0}
+    clipLength: 5
+    speaker: 0
+  - dialogLine: Because the house was quiet. I could walk about without listening
+      for his footsteps. I could sleep without wondering what tomorrow might bring.
+    dialogAudio: {fileID: 0}
+    clipLength: 12
+    speaker: 1
+  endingChoice: {fileID: 11400000, guid: 953b2f14ac14843a9b747bf0bd95bf4b, type: 2}
+  strictPlay: 0
+  result: 0

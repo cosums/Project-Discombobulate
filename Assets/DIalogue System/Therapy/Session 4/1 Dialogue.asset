@@ -1,0 +1,35 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: a07ca10a5917619439953c0c2b0b0c84, type: 3}
+  m_Name: 1 Dialogue
+  m_EditorClassIdentifier: Assembly-CSharp::Dialogue
+  dialogLines:
+  - dialogLine: It was your father, wasn't it?
+    dialogAudio: {fileID: 0}
+    clipLength: 6
+    speaker: 0
+  - dialogLine: I begged him to let me go. I promised I would never trouble him again.
+    dialogAudio: {fileID: 0}
+    clipLength: 10
+    speaker: 1
+  - dialogLine: Mallory...
+    dialogAudio: {fileID: 0}
+    clipLength: 5
+    speaker: 0
+  - dialogLine: And then he took his own life. I cannot help but wonder whether things
+      might have been different had I never bought that ticket.
+    dialogAudio: {fileID: 0}
+    clipLength: 12
+    speaker: 1
+  endingChoice: {fileID: 11400000, guid: dd5245ecb44ae434a9e569590f704478, type: 2}
+  strictPlay: 0
+  result: 0

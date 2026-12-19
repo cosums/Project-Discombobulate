@@ -1,0 +1,25 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 18917e037f26feb4aa5b963a1b5578bc, type: 3}
+  m_Name: 0.1 Choice
+  m_EditorClassIdentifier: Assembly-CSharp::DialogueChoice
+  dialogueChoices:
+  - dialogLine: After everything he had lost, perhaps the thought of losing his daughter
+      was simply too much for him.
+    dialogAudio: {fileID: 0}
+    clipLength: 12
+    nextDialogue: {fileID: 11400000, guid: 08e85b9625ca344d89acb640001ca1c0, type: 2}
+  - dialogLine: He had lost his fortune and feared losing his hold over you. Neither
+      was your fault.
+    dialogAudio: {fileID: 0}
+    clipLength: 12
+    nextDialogue: {fileID: 11400000, guid: 7b1dda872594444239979fef5d0a5dbd, type: 2}

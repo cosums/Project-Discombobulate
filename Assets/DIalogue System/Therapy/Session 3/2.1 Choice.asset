@@ -1,0 +1,23 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 18917e037f26feb4aa5b963a1b5578bc, type: 3}
+  m_Name: 2.1 Choice
+  m_EditorClassIdentifier: Assembly-CSharp::DialogueChoice
+  dialogueChoices:
+  - dialogLine: One who feared for her life. You had every right to leave, Mallory.
+    dialogAudio: {fileID: 0}
+    clipLength: 8
+    nextDialogue: {fileID: 11400000, guid: 047cab5292da04d418591f5aed8953ae, type: 2}
+  - dialogLine: Perhaps you should have waited until his financial affairs were settled.
+    dialogAudio: {fileID: 0}
+    clipLength: 8
+    nextDialogue: {fileID: 11400000, guid: 9907458ad3c2041e783be7165923184d, type: 2}

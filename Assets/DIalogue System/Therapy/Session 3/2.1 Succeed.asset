@@ -1,0 +1,39 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: a07ca10a5917619439953c0c2b0b0c84, type: 3}
+  m_Name: 2.1 Succeed
+  m_EditorClassIdentifier: Assembly-CSharp::Dialogue
+  dialogLines:
+  - dialogLine: I was going to find work. Perhaps a little room somewhere in London.
+      Nothing grand. Just somewhere that belonged to me.
+    dialogAudio: {fileID: 0}
+    clipLength: 12
+    speaker: 1
+  - dialogLine: It sounds rather lovely.
+    dialogAudio: {fileID: 0}
+    clipLength: 5
+    speaker: 0
+  - dialogLine: I had never been anywhere on my own before.
+    dialogAudio: {fileID: 0}
+    clipLength: 6
+    speaker: 1
+  - dialogLine: What happened, Mallory?
+    dialogAudio: {fileID: 0}
+    clipLength: 5
+    speaker: 0
+  - dialogLine: He found out.
+    dialogAudio: {fileID: 0}
+    clipLength: 5
+    speaker: 1
+  endingChoice: {fileID: 0}
+  strictPlay: 0
+  result: 2

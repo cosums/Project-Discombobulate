@@ -1,0 +1,36 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: a07ca10a5917619439953c0c2b0b0c84, type: 3}
+  m_Name: 2 Dialogue
+  m_EditorClassIdentifier: Assembly-CSharp::Dialogue
+  dialogLines:
+  - dialogLine: And the ticket? London?
+    dialogAudio: {fileID: 0}
+    clipLength: 6
+    speaker: 0
+  - dialogLine: I had everything prepared. A bag, a little money... Edith had purchased
+      the ticket for me.
+    dialogAudio: {fileID: 0}
+    clipLength: 10
+    speaker: 1
+  - dialogLine: You intended to leave for good.
+    dialogAudio: {fileID: 0}
+    clipLength: 6
+    speaker: 0
+  - dialogLine: I was his only daughter. What sort of daughter abandons her father
+      when he has lost nearly everything?
+    dialogAudio: {fileID: 0}
+    clipLength: 12
+    speaker: 1
+  endingChoice: {fileID: 11400000, guid: 3462e4221fcba4b888e0670e34418243, type: 2}
+  strictPlay: 0
+  result: 0
