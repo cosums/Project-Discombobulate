@@ -49090,7 +49090,15 @@ PrefabInstance:
       objectReference: {fileID: 0}
     - target: {fileID: 4752250213109575380, guid: 80969461fedbeff428f83fdc93ac9088, type: 3}
       propertyPath: m_AnchoredPosition.y
-      value: 93.60001
+      value: 374.39972
+      objectReference: {fileID: 0}
+    - target: {fileID: 4857583289243728533, guid: 80969461fedbeff428f83fdc93ac9088, type: 3}
+      propertyPath: m_AnchorMax.y
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 4857583289243728533, guid: 80969461fedbeff428f83fdc93ac9088, type: 3}
+      propertyPath: m_SizeDelta.y
+      value: 0
       objectReference: {fileID: 0}
     - target: {fileID: 5831687150832965006, guid: 80969461fedbeff428f83fdc93ac9088, type: 3}
       propertyPath: m_AnchorMax.y
@@ -49111,6 +49119,30 @@ PrefabInstance:
     - target: {fileID: 6592219365955327934, guid: 80969461fedbeff428f83fdc93ac9088, type: 3}
       propertyPath: m_Name
       value: SaveScreen
+      objectReference: {fileID: 0}
+    - target: {fileID: 7167298298374873704, guid: 80969461fedbeff428f83fdc93ac9088, type: 3}
+      propertyPath: m_AnchorMax.x
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 7167298298374873704, guid: 80969461fedbeff428f83fdc93ac9088, type: 3}
+      propertyPath: m_AnchorMax.y
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 7167298298374873704, guid: 80969461fedbeff428f83fdc93ac9088, type: 3}
+      propertyPath: m_SizeDelta.x
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 7167298298374873704, guid: 80969461fedbeff428f83fdc93ac9088, type: 3}
+      propertyPath: m_SizeDelta.y
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 7179593422876923267, guid: 80969461fedbeff428f83fdc93ac9088, type: 3}
+      propertyPath: m_AnchorMax.x
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 7179593422876923267, guid: 80969461fedbeff428f83fdc93ac9088, type: 3}
+      propertyPath: m_SizeDelta.x
+      value: 0
       objectReference: {fileID: 0}
     - target: {fileID: 9041802878410657596, guid: 80969461fedbeff428f83fdc93ac9088, type: 3}
       propertyPath: m_Pivot.x

@@ -279,16 +279,16 @@ MonoBehaviour:
   m_OnCullStateChanged:
     m_PersistentCalls:
       m_Calls: []
-  m_text: "[Date]\n\nI was told my father was a good man before everything\u2014before
-    me.\r\nHe met my mother during the Social Season in London. Many had tried to
-    win her heart, but none had succeeded. Well, until Henry Rosethorne.\r\nEvery
-    summer, they returned to Mayfair and hosted the most lavish balls. Young ladies
-    would dream of finding a love match like theirs, of finding someone who would
-    hang the moon for them.\r\nThen came the summer my father returned to Mayfair
-    alone, with me at seven months old.\r\nThere were no balls that season, nor any
-    season thereafter.\r\nMy mother had died bringing me into this world, and whatever
-    kindness my father possessed had gone with her.\r\nI wish I had known him before
-    the drinking, before the violence.\r\nI wonder if he would have loved me then."
+  m_text: "I was told my father was a good man before everything\u2014before me.\r\nHe
+    met my mother during the Social Season in London. Many had tried to win her heart,
+    but none had succeeded. Well, until Henry Rosethorne.\r\nEvery summer, they returned
+    to Mayfair and hosted the most lavish balls. Young ladies would dream of finding
+    a love match like theirs, of finding someone who would hang the moon for them.\r\nThen
+    came the summer my father returned to Mayfair alone, with me at seven months
+    old.\r\nThere were no balls that season, nor any season thereafter.\r\nMy mother
+    had died bringing me into this world, and whatever kindness my father possessed
+    had gone with her.\r\nI wish I had known him before the drinking, before the
+    violence.\r\nI wonder if he would have loved me then."
   m_isRightToLeft: 0
   m_fontAsset: {fileID: 11400000, guid: ff59bc3e4bbcd0948baded9e2f25124c, type: 2}
   m_sharedMaterial: {fileID: 2859060336815008800, guid: ff59bc3e4bbcd0948baded9e2f25124c, type: 2}
@@ -315,8 +315,8 @@ MonoBehaviour:
   m_faceColor:
     serializedVersion: 2
     rgba: 4294967295
-  m_fontSize: 12
-  m_fontSizeBase: 12
+  m_fontSize: 13
+  m_fontSizeBase: 13
   m_fontWeight: 400
   m_enableAutoSizing: 0
   m_fontSizeMin: 18
