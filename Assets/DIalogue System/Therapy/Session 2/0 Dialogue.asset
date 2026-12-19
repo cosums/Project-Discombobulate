@@ -14,38 +14,38 @@ MonoBehaviour:
   m_EditorClassIdentifier: Assembly-CSharp::Dialogue
   dialogLines:
   - dialogLine: Have you nothing better to do than disturb the dead, Mr. Thorne?
-    dialogAudio: {fileID: 0}
-    clipLength: 8
+    dialogAudio: {fileID: 8300000, guid: c6d11a939fea8d94cbdcab14a07a3e18, type: 3}
+    clipLength: 5
     speaker: 1
   - dialogLine: Ordinarily, yes. Though I find myself rather invested in your affairs.
-    dialogAudio: {fileID: 0}
-    clipLength: 8
+    dialogAudio: {fileID: 8300000, guid: 49bf9aa914535bc4d81221a41bfef6bf, type: 3}
+    clipLength: 6
     speaker: 0
   - dialogLine: I should have thought our last conversation sufficient.
-    dialogAudio: {fileID: 0}
-    clipLength: 6
+    dialogAudio: {fileID: 8300000, guid: 6efc6807a2bc4c7449e2bc232ae28696, type: 3}
+    clipLength: 4
     speaker: 1
   - dialogLine: I'm afraid it left me with rather more questions than answers.
-    dialogAudio: {fileID: 0}
-    clipLength: 8
+    dialogAudio: {fileID: 8300000, guid: 2be4fb79d24c0cc4f8e7573bba98fd5f, type: 3}
+    clipLength: 4
     speaker: 0
   - dialogLine: Your father's business appears to have suffered considerably in 1873.
-    dialogAudio: {fileID: 0}
-    clipLength: 8
+    dialogAudio: {fileID: 8300000, guid: a730d2af897eee749b38b1ba73d5fe11, type: 3}
+    clipLength: 6
     speaker: 0
   - dialogLine: He was always receiving letters from London. He would shut himself
       away for hours after reading them. I knew better than to disturb him.
-    dialogAudio: {fileID: 0}
-    clipLength: 12
+    dialogAudio: {fileID: 8300000, guid: 42f3ab83b3f7a9049aeba3d9d1a64626, type: 3}
+    clipLength: 7.1
     speaker: 1
   - dialogLine: Were you aware of his debts?
-    dialogAudio: {fileID: 0}
-    clipLength: 6
+    dialogAudio: {fileID: 8300000, guid: 8e7edbb476d3aed46bf7051607a33ab0, type: 3}
+    clipLength: 3
     speaker: 0
   - dialogLine: He never discussed such matters with me. Though I was often made
       to suffer for them.
-    dialogAudio: {fileID: 0}
-    clipLength: 8
+    dialogAudio: {fileID: 8300000, guid: 938c39a4977bd764995b62912f369291, type: 3}
+    clipLength: 7
     speaker: 1
   endingChoice: {fileID: 11400000, guid: 8281bc362a5e34af89ee70645364e8a5, type: 2}
   strictPlay: 0

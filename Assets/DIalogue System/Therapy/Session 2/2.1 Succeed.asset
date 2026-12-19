@@ -15,16 +15,16 @@ MonoBehaviour:
   dialogLines:
   - dialogLine: I used to wish I were but a ghost. That he might never lay another
       hand upon me.
-    dialogAudio: {fileID: 0}
-    clipLength: 8
+    dialogAudio: {fileID: 8300000, guid: 07af385f59888fc4798c9c2ce6f5d3aa, type: 3}
+    clipLength: 6
     speaker: 1
   - dialogLine: I imagine this wasn't quite what you had in mind.
-    dialogAudio: {fileID: 0}
-    clipLength: 6
+    dialogAudio: {fileID: 8300000, guid: 3ceb9f0a549094144a4630e082a944d5, type: 3}
+    clipLength: 4.5
     speaker: 0
   - dialogLine: No, Mr. Thorne. It was not.
-    dialogAudio: {fileID: 0}
-    clipLength: 6
+    dialogAudio: {fileID: 8300000, guid: cadcf7a81dd205c4fa2643d14c1e9abd, type: 3}
+    clipLength: 4
     speaker: 1
   endingChoice: {fileID: 0}
   strictPlay: 0

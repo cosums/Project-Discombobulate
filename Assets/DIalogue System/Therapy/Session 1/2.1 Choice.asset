@@ -14,13 +14,13 @@ MonoBehaviour:
   m_EditorClassIdentifier: Assembly-CSharp::DialogueChoice
   dialogueChoices:
   - dialogLine: '> His grief was his to bear, Mallory. You were only a child.'
-    dialogAudio: {fileID: 0}
-    clipLength: 3
+    dialogAudio: {fileID: 8300000, guid: 4872ba454d8856143af33bda5b69f461, type: 3}
+    clipLength: 4
     nextDialogue: {fileID: 11400000, guid: bc855af915098e64ab28cf81754e50c7, type: 2}
   - dialogLine: '> Losing his wife must have been terribly painful. Perhaps you ought
       to forgive him.
 
 '
-    dialogAudio: {fileID: 0}
-    clipLength: 3
+    dialogAudio: {fileID: 8300000, guid: 6cda176620c56214490af084de276c4e, type: 3}
+    clipLength: 6
     nextDialogue: {fileID: 11400000, guid: 90b8a1d0bfbfc4e44ad11975e5eae858, type: 2}

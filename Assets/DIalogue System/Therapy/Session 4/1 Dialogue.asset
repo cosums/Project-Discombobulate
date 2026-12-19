@@ -14,21 +14,21 @@ MonoBehaviour:
   m_EditorClassIdentifier: Assembly-CSharp::Dialogue
   dialogLines:
   - dialogLine: It was your father, wasn't it?
-    dialogAudio: {fileID: 0}
-    clipLength: 6
+    dialogAudio: {fileID: 8300000, guid: 223861f82880e52449cb27067961aac2, type: 3}
+    clipLength: 3
     speaker: 0
   - dialogLine: I begged him to let me go. I promised I would never trouble him again.
-    dialogAudio: {fileID: 0}
-    clipLength: 10
+    dialogAudio: {fileID: 8300000, guid: fef7c01f801015340a30932558afb373, type: 3}
+    clipLength: 5
     speaker: 1
   - dialogLine: Mallory...
-    dialogAudio: {fileID: 0}
-    clipLength: 5
+    dialogAudio: {fileID: 8300000, guid: cb850939c5aaead4d8d837e4f2e88323, type: 3}
+    clipLength: 1
     speaker: 0
   - dialogLine: And then he took his own life. I cannot help but wonder whether things
       might have been different had I never bought that ticket.
-    dialogAudio: {fileID: 0}
-    clipLength: 12
+    dialogAudio: {fileID: 8300000, guid: d6bd4b029f358504681157ff48f1d1b3, type: 3}
+    clipLength: 7
     speaker: 1
   endingChoice: {fileID: 11400000, guid: dd5245ecb44ae434a9e569590f704478, type: 2}
   strictPlay: 0

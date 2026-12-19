@@ -15,11 +15,11 @@ MonoBehaviour:
   dialogueChoices:
   - dialogLine: Then you owe him nothing more, Mallory. Not your guilt, not your
       forgiveness, and certainly not another moment in this house.
-    dialogAudio: {fileID: 0}
-    clipLength: 15
+    dialogAudio: {fileID: 8300000, guid: 0c155efd4a683db478bf32f813272bf5, type: 3}
+    clipLength: 10
     nextDialogue: {fileID: 11400000, guid: 7ab4d9457307f4db5aa1fe7511361f59, type: 2}
   - dialogLine: Perhaps forgiving your father is what you must do before you can
       finally leave this house.
-    dialogAudio: {fileID: 0}
-    clipLength: 12
+    dialogAudio: {fileID: 8300000, guid: 54ddc104d06a4af4fb95e7920d6566d0, type: 3}
+    clipLength: 5
     nextDialogue: {fileID: 11400000, guid: e8d47a45201684cd0883f2c4c371e774, type: 2}

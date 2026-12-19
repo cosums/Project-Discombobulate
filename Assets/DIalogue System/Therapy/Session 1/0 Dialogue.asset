@@ -14,29 +14,29 @@ MonoBehaviour:
   m_EditorClassIdentifier: Assembly-CSharp::Dialogue
   dialogLines:
   - dialogLine: You insolent fool! What have you done? Why have you brought me here?
-    dialogAudio: {fileID: 0}
-    clipLength: 5
+    dialogAudio: {fileID: 8300000, guid: 438ef55e7ce1ced4f87caab1d0efcc83, type: 3}
+    clipLength: 6
     speaker: 1
   - dialogLine: Miss Rosethorne, I presume. James Thorne. I believe we've not had
       the pleasure of formally meeting.
-    dialogAudio: {fileID: 0}
+    dialogAudio: {fileID: 8300000, guid: 92dffe9e9198d6841a0079272d508dc1, type: 3}
     clipLength: 8
     speaker: 0
   - dialogLine: I did not ask for your company. Leave this house!
-    dialogAudio: {fileID: 0}
-    clipLength: 3
+    dialogAudio: {fileID: 8300000, guid: 6da68963ecc144c4199d724eabb12a5f, type: 3}
+    clipLength: 4
     speaker: 1
   - dialogLine: 'I''m afraid that''s rather difficult, seeing as I''ve just inherited
       it. But perhaps we might come to an understanding.
 
 '
-    dialogAudio: {fileID: 0}
-    clipLength: 8
+    dialogAudio: {fileID: 8300000, guid: 9f5320bb320fa1845a8d2d5a1644f9c4, type: 3}
+    clipLength: 9
     speaker: 0
   - dialogLine: 'An understanding? You know nothing of me. You''re just another stranger
       meddling in matters that do not concern him. '
-    dialogAudio: {fileID: 0}
-    clipLength: 8
+    dialogAudio: {fileID: 8300000, guid: ebbbccd1ceb6c834496cb0d160a8cc06, type: 3}
+    clipLength: 9
     speaker: 1
   endingChoice: {fileID: 11400000, guid: ed437ec7e455b4544a441eb7ce40dc90, type: 2}
   strictPlay: 0

@@ -14,10 +14,10 @@ MonoBehaviour:
   m_EditorClassIdentifier: Assembly-CSharp::DialogueChoice
   dialogueChoices:
   - dialogLine: One who feared for her life. You had every right to leave, Mallory.
-    dialogAudio: {fileID: 0}
-    clipLength: 8
+    dialogAudio: {fileID: 8300000, guid: 891d818ffb918bf479c6bb2b3b880b68, type: 3}
+    clipLength: 5
     nextDialogue: {fileID: 11400000, guid: 047cab5292da04d418591f5aed8953ae, type: 2}
   - dialogLine: Perhaps you should have waited until his financial affairs were settled.
-    dialogAudio: {fileID: 0}
-    clipLength: 8
+    dialogAudio: {fileID: 8300000, guid: ea5ebdb6b4fa5af4085a50bab5a2d320, type: 3}
+    clipLength: 4
     nextDialogue: {fileID: 11400000, guid: 9907458ad3c2041e783be7165923184d, type: 2}

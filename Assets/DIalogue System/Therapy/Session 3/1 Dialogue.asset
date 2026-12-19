@@ -14,31 +14,31 @@ MonoBehaviour:
   m_EditorClassIdentifier: Assembly-CSharp::Dialogue
   dialogLines:
   - dialogLine: Tell me about Edith.
-    dialogAudio: {fileID: 0}
-    clipLength: 6
+    dialogAudio: {fileID: 8300000, guid: 8a936d75725f27548b5d2f55469975e3, type: 3}
+    clipLength: 2
     speaker: 0
   - dialogLine: Edith?
-    dialogAudio: {fileID: 0}
-    clipLength: 5
+    dialogAudio: {fileID: 8300000, guid: 84f9350a8cee7384396a6130f6e21f50, type: 3}
+    clipLength: 1
     speaker: 1
   - dialogLine: She tended to you when she found you injured in the corridor, did
       she not?
-    dialogAudio: {fileID: 0}
-    clipLength: 8
+    dialogAudio: {fileID: 8300000, guid: 64482b9ad13da854e9f1f4c25136eed0, type: 3}
+    clipLength: 4
     speaker: 0
   - dialogLine: She had been with us since I was a little girl. She was the only
       person who ever dared tell me that what Father did was wrong.
-    dialogAudio: {fileID: 0}
-    clipLength: 12
+    dialogAudio: {fileID: 8300000, guid: f995aedb1c6a1b24d87cd1cd3f3847fa, type: 3}
+    clipLength: 7
     speaker: 1
   - dialogLine: And she encouraged you to leave.
-    dialogAudio: {fileID: 0}
-    clipLength: 5
+    dialogAudio: {fileID: 8300000, guid: b8aefb7945440b54ca61eb7d339c6b3b, type: 3}
+    clipLength: 3
     speaker: 0
   - dialogLine: She risked her position for me. Father would have been furious had
       he known.
-    dialogAudio: {fileID: 0}
-    clipLength: 8
+    dialogAudio: {fileID: 8300000, guid: d290f772c042c0846bcce51d9e19a83c, type: 3}
+    clipLength: 6
     speaker: 1
   endingChoice: {fileID: 11400000, guid: 745062311c46347e194283766c129fbd, type: 2}
   strictPlay: 0

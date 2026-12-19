@@ -15,11 +15,11 @@ MonoBehaviour:
   dialogueChoices:
   - dialogLine: Perhaps he was overwhelmed by the impending payments and did not
       know any better.
-    dialogAudio: {fileID: 0}
-    clipLength: 8
+    dialogAudio: {fileID: 8300000, guid: c91f5c88824f8464bbb0323ea3565576, type: 3}
+    clipLength: 5
     nextDialogue: {fileID: 11400000, guid: 062926d9c34ef402995f49adf32e958f, type: 2}
   - dialogLine: His creditors were demanding payment. I suspect he took his frustrations
       out on you.
-    dialogAudio: {fileID: 0}
+    dialogAudio: {fileID: 8300000, guid: 7b2dddb852288bf46b2ee68700c76138, type: 3}
     clipLength: 8
     nextDialogue: {fileID: 11400000, guid: ed096e17369164ebca3d5c14a3e90d70, type: 2}

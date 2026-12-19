@@ -15,11 +15,11 @@ MonoBehaviour:
   dialogueChoices:
   - dialogLine: It seems preserving your family's reputation mattered rather more
       than your suffering.
-    dialogAudio: {fileID: 0}
-    clipLength: 10
+    dialogAudio: {fileID: 8300000, guid: 298b0f874cace324f8c1d3b28c6ad728, type: 3}
+    clipLength: 6
     nextDialogue: {fileID: 11400000, guid: 3208cdbd4a97e475dbe7c682472448c2, type: 2}
   - dialogLine: Perhaps it was for the best that such private family matters were
       kept from the public.
-    dialogAudio: {fileID: 0}
-    clipLength: 10
+    dialogAudio: {fileID: 8300000, guid: b0fc396e5d77362459c524860a542cf8, type: 3}
+    clipLength: 5
     nextDialogue: {fileID: 11400000, guid: b303bdc7e67a8418190f43de3ebad2b0, type: 2}

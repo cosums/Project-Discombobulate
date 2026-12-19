@@ -15,11 +15,11 @@ MonoBehaviour:
   dialogueChoices:
   - dialogLine: After everything he had lost, perhaps the thought of losing his daughter
       was simply too much for him.
-    dialogAudio: {fileID: 0}
-    clipLength: 12
+    dialogAudio: {fileID: 8300000, guid: f617b6c842cc596449c03c43b1472f92, type: 3}
+    clipLength: 6
     nextDialogue: {fileID: 11400000, guid: 08e85b9625ca344d89acb640001ca1c0, type: 2}
   - dialogLine: He had lost his fortune and feared losing his hold over you. Neither
       was your fault.
-    dialogAudio: {fileID: 0}
-    clipLength: 12
+    dialogAudio: {fileID: 8300000, guid: 6f13f70781cf9b940821623cdd3ecec5, type: 3}
+    clipLength: 6
     nextDialogue: {fileID: 11400000, guid: 7b1dda872594444239979fef5d0a5dbd, type: 2}

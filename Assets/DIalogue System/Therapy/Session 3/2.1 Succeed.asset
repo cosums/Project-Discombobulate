@@ -15,24 +15,24 @@ MonoBehaviour:
   dialogLines:
   - dialogLine: I was going to find work. Perhaps a little room somewhere in London.
       Nothing grand. Just somewhere that belonged to me.
-    dialogAudio: {fileID: 0}
-    clipLength: 12
+    dialogAudio: {fileID: 8300000, guid: eb4f72b408fdca34ab0dd039ae240ed1, type: 3}
+    clipLength: 8
     speaker: 1
   - dialogLine: It sounds rather lovely.
-    dialogAudio: {fileID: 0}
-    clipLength: 5
+    dialogAudio: {fileID: 8300000, guid: 89dbe7fabfc600d409ca70b3c3029e12, type: 3}
+    clipLength: 2
     speaker: 0
   - dialogLine: I had never been anywhere on my own before.
-    dialogAudio: {fileID: 0}
-    clipLength: 6
+    dialogAudio: {fileID: 8300000, guid: f51a7c770a9c6e44fb664a029e6dd57d, type: 3}
+    clipLength: 3
     speaker: 1
   - dialogLine: What happened, Mallory?
-    dialogAudio: {fileID: 0}
-    clipLength: 5
+    dialogAudio: {fileID: 8300000, guid: 4cb3d1db7d13a6543ab473df774e150a, type: 3}
+    clipLength: 3
     speaker: 0
   - dialogLine: He found out.
-    dialogAudio: {fileID: 0}
-    clipLength: 5
+    dialogAudio: {fileID: 8300000, guid: b1ed0722c37860c468ddd8fbb16a0eb0, type: 3}
+    clipLength: 2
     speaker: 1
   endingChoice: {fileID: 0}
   strictPlay: 0

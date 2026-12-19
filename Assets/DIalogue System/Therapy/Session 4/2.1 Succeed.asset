@@ -14,36 +14,36 @@ MonoBehaviour:
   m_EditorClassIdentifier: Assembly-CSharp::Dialogue
   dialogLines:
   - dialogLine: How long has it been?
-    dialogAudio: {fileID: 0}
-    clipLength: 6
+    dialogAudio: {fileID: 8300000, guid: 452ab12590a0d9d47938506367aa3a8a, type: 3}
+    clipLength: 2
     speaker: 1
   - dialogLine: Seventy-three years.
-    dialogAudio: {fileID: 0}
-    clipLength: 6
+    dialogAudio: {fileID: 8300000, guid: 160e925bc3aeda14ab432ffd9883f00b, type: 3}
+    clipLength: 2
     speaker: 0
   - dialogLine: "Seventy-three years\u2026I suppose I have missed my train."
-    dialogAudio: {fileID: 0}
-    clipLength: 8
+    dialogAudio: {fileID: 8300000, guid: 4f5db947d6bd06748a325a654c3a5bac, type: 3}
+    clipLength: 5
     speaker: 1
   - dialogLine: I'm afraid so.
-    dialogAudio: {fileID: 0}
-    clipLength: 6
+    dialogAudio: {fileID: 8300000, guid: 428b52286f3f525458d35631ef4938ce, type: 3}
+    clipLength: 1.1
     speaker: 0
   - dialogLine: Do you suppose I may leave now?
-    dialogAudio: {fileID: 0}
-    clipLength: 8
+    dialogAudio: {fileID: 8300000, guid: e147148fde7d04e44ba9fb560186a6a9, type: 3}
+    clipLength: 2
     speaker: 1
   - dialogLine: You don't need to ask anyone's permission anymore.
-    dialogAudio: {fileID: 0}
-    clipLength: 8
+    dialogAudio: {fileID: 8300000, guid: c4942685e69f5454c894f7b6aef3496c, type: 3}
+    clipLength: 3
     speaker: 0
   - dialogLine: Thank you, James.
-    dialogAudio: {fileID: 0}
-    clipLength: 8
+    dialogAudio: {fileID: 8300000, guid: 03539a78adb6a3149a047c95f509bb4e, type: 3}
+    clipLength: 2
     speaker: 1
   - dialogLine: Safe travels, Mallory.
-    dialogAudio: {fileID: 0}
-    clipLength: 8
+    dialogAudio: {fileID: 8300000, guid: 1d74147317891ec49a7e0f70e0a4e267, type: 3}
+    clipLength: 2
     speaker: 0
   endingChoice: {fileID: 0}
   strictPlay: 0
