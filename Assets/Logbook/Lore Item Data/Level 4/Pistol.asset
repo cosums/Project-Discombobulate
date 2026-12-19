@@ -15,6 +15,6 @@ MonoBehaviour:
   ItemName: Pistol
   Description: An old pistol, apparently left untouched since the night of the Rosethorne
     deaths.
-  Icon: {fileID: 0}
+  Icon: {fileID: 21300000, guid: 5f8c4cbd94721d24180bfb7c2b077046, type: 3}
   ModelPrefab: {fileID: 5667650807934127967, guid: f60ba5c1a2165a1429cac9588a717b95, type: 3}
-  groupIndex: -1
+  groupIndex: 3
