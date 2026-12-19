@@ -10,13 +10,14 @@ MonoBehaviour:
   m_Enabled: 1
   m_EditorHideFlags: 0
   m_Script: {fileID: 11500000, guid: a07ca10a5917619439953c0c2b0b0c84, type: 3}
-  m_Name: SimpleKey
+  m_Name: AfterTherapySession1
   m_EditorClassIdentifier: Assembly-CSharp::Dialogue
   dialogLines:
-  - dialogLine: Hm. This ought to fit a lock somewhere on this floor. Only one way
-      to find out.
-    dialogAudio: {fileID: 8300000, guid: d740122bc6de72643801cc184286eda9, type: 3}
-    clipLength: 5
+  - dialogLine: Well, well. Would you look at that. The more Mallory opens up to
+      me, the more this house opens up as well. Remarkable. It seems another conversation
+      is in order.
+    dialogAudio: {fileID: 8300000, guid: 4be8f656baba61f4aa231762ff5484bc, type: 3}
+    clipLength: 0
     speaker: 0
   endingChoice: {fileID: 0}
   strictPlay: 1

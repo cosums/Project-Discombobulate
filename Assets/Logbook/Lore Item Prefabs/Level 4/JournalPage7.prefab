@@ -427,7 +427,7 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::LoreItemCollectible
   loreItemData: {fileID: 11400000, guid: feabef6fb23afb244b9e197f3b9ada53, type: 2}
-  dialogueOnPickup: {fileID: 0}
+  dialogueOnPickup: {fileID: 11400000, guid: f74bcdf4c7ed49818b33f9a180e4a6a8, type: 2}
   OnInteractEnter:
     m_PersistentCalls:
       m_Calls:

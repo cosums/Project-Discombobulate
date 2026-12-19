@@ -1,0 +1,24 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: a07ca10a5917619439953c0c2b0b0c84, type: 3}
+  m_Name: Journal3
+  m_EditorClassIdentifier: Assembly-CSharp::Dialogue
+  dialogLines:
+  - dialogLine: So the family fortune was dwindling, and His Lordship saw fit to
+      take his frustrations out on his daughter. How very noble of him. Poor girl.
+      Not even her own bedroom offered her any refuge.
+    dialogAudio: {fileID: 8300000, guid: 350218c7811ee1648929a0373bde0db6, type: 3}
+    clipLength: 0
+    speaker: 0
+  endingChoice: {fileID: 0}
+  strictPlay: 1
+  result: 0

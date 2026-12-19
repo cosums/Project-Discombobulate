@@ -450,11 +450,11 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::LoreItemCollectible
   loreItemData: {fileID: 11400000, guid: 82b0a23f8789a764990307577d820d06, type: 2}
-  dialogueOnPickup: {fileID: 0}
+  dialogueOnPickup: {fileID: 11400000, guid: f64984bddaad480aa9d2d699644a8bee, type: 2}
   OnInteractEnter:
     m_PersistentCalls:
       m_Calls:
-      - m_Target: {fileID: 6921262017126793004}
+      - m_Target: {fileID: 4894192288991852306}
         m_TargetAssemblyTypeName: UnityEngine.GameObject, UnityEngine
         m_MethodName: SetActive
         m_Mode: 6
@@ -463,7 +463,7 @@ MonoBehaviour:
           m_ObjectArgumentAssemblyTypeName: UnityEngine.Object, UnityEngine
           m_IntArgument: 0
           m_FloatArgument: 0
-          m_StringArgument:
+          m_StringArgument: 
           m_BoolArgument: 0
         m_CallState: 2
   OnHoverEnter:
@@ -602,13 +602,13 @@ PrefabInstance:
     m_AddedGameObjects: []
     m_AddedComponents: []
   m_SourcePrefab: {fileID: 100100000, guid: 897fdd5e0b3140b4489af0b9b33f9b86, type: 3}
+--- !u!1 &4894192288991852306 stripped
+GameObject:
+  m_CorrespondingSourceObject: {fileID: 4752822927806317261, guid: 897fdd5e0b3140b4489af0b9b33f9b86, type: 3}
+  m_PrefabInstance: {fileID: 152773505994913247}
+  m_PrefabAsset: {fileID: 0}
 --- !u!4 &9134574142782821665 stripped
 Transform:
   m_CorrespondingSourceObject: {fileID: 8996578490243555582, guid: 897fdd5e0b3140b4489af0b9b33f9b86, type: 3}
-  m_PrefabInstance: {fileID: 152773505994913247}
-  m_PrefabAsset: {fileID: 0}
---- !u!1 &6921262017126793004 stripped
-GameObject:
-  m_CorrespondingSourceObject: {fileID: 4752822927806317261, guid: 897fdd5e0b3140b4489af0b9b33f9b86, type: 3}
   m_PrefabInstance: {fileID: 152773505994913247}
   m_PrefabAsset: {fileID: 0}

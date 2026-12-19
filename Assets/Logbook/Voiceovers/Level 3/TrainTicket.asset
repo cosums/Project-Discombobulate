@@ -1,0 +1,23 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: a07ca10a5917619439953c0c2b0b0c84, type: 3}
+  m_Name: TrainTicket
+  m_EditorClassIdentifier: Assembly-CSharp::Dialogue
+  dialogLines:
+  - dialogLine: A ticket to London? Hm. Perhaps young Mallory was planning a little
+      holiday. Just before her death... No. I rather doubt this was a holiday.
+    dialogAudio: {fileID: 8300000, guid: ec67281aa2845fb4e81ba53eaead7df0, type: 3}
+    clipLength: 0
+    speaker: 0
+  endingChoice: {fileID: 0}
+  strictPlay: 1
+  result: 0

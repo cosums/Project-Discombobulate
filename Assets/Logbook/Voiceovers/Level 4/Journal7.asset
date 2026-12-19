@@ -1,0 +1,25 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: a07ca10a5917619439953c0c2b0b0c84, type: 3}
+  m_Name: Journal7
+  m_EditorClassIdentifier: Assembly-CSharp::Dialogue
+  dialogLines:
+  - dialogLine: He knew. Good God, he knew she meant to leave. Rather than let his
+      own daughter have a life beyond these walls, he'd keep her here by force. This
+      was no ordinary family quarrel. Something dreadful happened here. I'm certain
+      of it.
+    dialogAudio: {fileID: 8300000, guid: dff4c91a5d0df1d49beeff2b505dd494, type: 3}
+    clipLength: 0
+    speaker: 0
+  endingChoice: {fileID: 0}
+  strictPlay: 1
+  result: 0

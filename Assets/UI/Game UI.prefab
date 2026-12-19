@@ -348,7 +348,11 @@ PrefabInstance:
       objectReference: {fileID: 0}
     - target: {fileID: 408417561210478166, guid: d1c46a01eeeddba4683526843c265ff4, type: 3}
       propertyPath: m_IsActive
-      value: 1
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 2159252396340198542, guid: d1c46a01eeeddba4683526843c265ff4, type: 3}
+      propertyPath: m_Color.a
+      value: 0.16862746
       objectReference: {fileID: 0}
     - target: {fileID: 2194903417990904102, guid: d1c46a01eeeddba4683526843c265ff4, type: 3}
       propertyPath: m_Type
@@ -568,7 +572,7 @@ PrefabInstance:
       objectReference: {fileID: 0}
     - target: {fileID: 2202969318348211380, guid: 5f2a5ee9543e33c4e8180049255e558c, type: 3}
       propertyPath: m_IsActive
-      value: 1
+      value: 0
       objectReference: {fileID: 0}
     - target: {fileID: 7658928901698386138, guid: 5f2a5ee9543e33c4e8180049255e558c, type: 3}
       propertyPath: playerLight
@@ -760,6 +764,10 @@ PrefabInstance:
       propertyPath: m_Name
       value: GhostWarning
       objectReference: {fileID: 0}
+    - target: {fileID: 6035092291658481317, guid: aa2543514c6a09b40a3c0dc22dba1c4f, type: 3}
+      propertyPath: m_IsActive
+      value: 0
+      objectReference: {fileID: 0}
     - target: {fileID: 9206439592687948440, guid: aa2543514c6a09b40a3c0dc22dba1c4f, type: 3}
       propertyPath: warnDistance
       value: 10
@@ -876,7 +884,7 @@ PrefabInstance:
       objectReference: {fileID: 0}
     - target: {fileID: 492245549946622748, guid: f77eb3e35c752674f880fa17315e5b89, type: 3}
       propertyPath: m_AnchoredPosition.y
-      value: -110.168335
+      value: -109.927246
       objectReference: {fileID: 0}
     - target: {fileID: 5432557909749507307, guid: f77eb3e35c752674f880fa17315e5b89, type: 3}
       propertyPath: m_Spacing
@@ -904,7 +912,7 @@ PrefabInstance:
       objectReference: {fileID: 0}
     - target: {fileID: 6360472098696774384, guid: f77eb3e35c752674f880fa17315e5b89, type: 3}
       propertyPath: m_AnchoredPosition.y
-      value: -540.16833
+      value: -539.92725
       objectReference: {fileID: 0}
     - target: {fileID: 6823159879477925070, guid: f77eb3e35c752674f880fa17315e5b89, type: 3}
       propertyPath: m_IsActive

@@ -70,7 +70,7 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::LoreItemCollectible
   loreItemData: {fileID: 11400000, guid: 76db7930e0038df4e978839eca3807e1, type: 2}
-  dialogueOnPickup: {fileID: 0}
+  dialogueOnPickup: {fileID: 11400000, guid: 7472f7927b3c4533adf937a5aa4fe448, type: 2}
   OnInteractEnter:
     m_PersistentCalls:
       m_Calls:

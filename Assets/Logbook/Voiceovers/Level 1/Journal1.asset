@@ -1,4 +1,4 @@
-%YAML 1.1
+﻿%YAML 1.1
 %TAG !u! tag:unity3d.com,2011:
 --- !u!114 &11400000
 MonoBehaviour:
@@ -10,17 +10,12 @@ MonoBehaviour:
   m_Enabled: 1
   m_EditorHideFlags: 0
   m_Script: {fileID: 11500000, guid: a07ca10a5917619439953c0c2b0b0c84, type: 3}
-  m_Name: FamilyPainting
+  m_Name: Journal1
   m_EditorClassIdentifier: Assembly-CSharp::Dialogue
   dialogLines:
-  - dialogLine: Lord Rosethorne and his daughter Mallory, I should think.
-    dialogAudio: {fileID: 8300000, guid: d740122bc6de72643801cc184286eda9, type: 3}
-    clipLength: 3
-    speaker: 0
-  - dialogLine: Rather stiff, aren't they? Even our regimental photographs had a
-      bit more life in them.
-    dialogAudio: {fileID: 8300000, guid: d740122bc6de72643801cc184286eda9, type: 3}
-    clipLength: 5
+  - dialogLine: "To love someone so dearly, only to lose them... I know something of that. Far too many good men never came home."
+    dialogAudio: {fileID: 8300000, guid: 213cf4a1a51d45343845d3856c736303, type: 3}
+    clipLength: 0
     speaker: 0
   endingChoice: {fileID: 0}
   strictPlay: 1

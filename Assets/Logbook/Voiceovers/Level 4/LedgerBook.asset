@@ -1,0 +1,24 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: a07ca10a5917619439953c0c2b0b0c84, type: 3}
+  m_Name: LedgerBook
+  m_EditorClassIdentifier: Assembly-CSharp::Dialogue
+  dialogLines:
+  - dialogLine: Good heavens. The man was practically bankrupt. The Panic of 1873
+      must have dealt the final blow to his shipping business. No wonder the creditors
+      were circling. There was scarcely anything left to collect.
+    dialogAudio: {fileID: 8300000, guid: 36d651a7a6f24ca47afce5501cc1e2ec, type: 3}
+    clipLength: 0
+    speaker: 0
+  endingChoice: {fileID: 0}
+  strictPlay: 1
+  result: 0
