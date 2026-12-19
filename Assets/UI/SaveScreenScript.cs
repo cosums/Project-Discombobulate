@@ -1,24 +1,31 @@
 using UnityEngine;
 using UnityEngine.UI;
-using TMPro;
 
 public class SaveScreenScript : MonoBehaviour
 {
+    [SerializeField] private Canvas saveScreen;
+    [SerializeField] private Canvas titleScreen;
 
-    public Canvas saveScreen;
-    public Canvas titleScreen;
+    [SerializeField] private Button backButton;
+    [SerializeField] private FileItemUI fileItem;
 
-    public Button backButton;
-
-    // Start is called once before the first execution of Update after the MonoBehaviour is created
     void Start()
     {
         backButton.onClick.AddListener(OnBackClick);
+        RefreshUI();
+    }
+
+    public void RefreshUI()
+    {
+        if (SaveManager.Instance != null && SaveManager.Instance.CurrentSave != null)
+        {
+            fileItem.gameObject.SetActive(true);
+            fileItem.Setup(SaveManager.Instance.CurrentSave, slotIndex: 0);
+        }
     }
 
     void OnBackClick()
     {
-        Debug.Log("Button clicked!");
         titleScreen.enabled = true;
         saveScreen.enabled = false;
     }

@@ -18,9 +18,8 @@ public class TitleScreenScript : MonoBehaviour
     [SerializeField]
     private Button settingsButton;
 
-    public Button QuitButton;
-
-    public GameObject ContentWarning;
+    [SerializeField]
+    private Button QuitButton;
 
 
     // Start is called once before the first execution of Update after the MonoBehaviour is created
@@ -32,13 +31,10 @@ public class TitleScreenScript : MonoBehaviour
         settingsButton.onClick.AddListener(OnSettingsClick);
         QuitButton.onClick.AddListener(OnQuit);
 
-        ContentWarning.SetActive(!GameManager.Instance.RanFirstLoad);
-        GameManager.Instance.RanFirstLoad = true;
     }
 
     void OnDestroy()
     {
-        newGameButton.onClick.RemoveListener(OnNewClick);
         contGameButton.onClick.RemoveListener(OnContClick);
         loadGameButton.onClick.RemoveListener(OnLoadClick);
         settingsButton.onClick.RemoveListener(OnSettingsClick);
@@ -47,10 +43,11 @@ public class TitleScreenScript : MonoBehaviour
 
     void OnContClick()
     {
-        Debug.Log("Button clicked!");
-        saveScreen.enabled = true;
-        titleScreen.enabled = false;
-        settingsScreen.enabled = false;
+        GameManager.Instance.StartGame();
+        // Debug.Log("Button clicked!");
+        // saveScreen.enabled = true;
+        // titleScreen.enabled = false;
+        // settingsScreen.enabled = false;
     }
     
     void OnLoadClick()
