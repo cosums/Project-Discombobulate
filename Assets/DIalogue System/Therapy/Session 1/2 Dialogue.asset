@@ -15,27 +15,27 @@ MonoBehaviour:
   dialogLines:
   - dialogLine: I came across your journal earlier. You wrote about your parents
       and how happy they were before your mother passed.
-    dialogAudio: {fileID: 0}
-    clipLength: 9
+    dialogAudio: {fileID: 8300000, guid: 53f594a4bb6abc547b16d00b165705ba, type: 3}
+    clipLength: 7
     speaker: 0
   - dialogLine: 'That is what everyone tells me. That he was kind, that he was happy.
       Before I was born.
 
 '
-    dialogAudio: {fileID: 0}
-    clipLength: 6
+    dialogAudio: {fileID: 8300000, guid: b44ae5404c4299741b7381f1bc219fc4, type: 3}
+    clipLength: 8
     speaker: 1
   - dialogLine: 'And what do you remember of him?
 
 '
-    dialogAudio: {fileID: 0}
-    clipLength: 4
+    dialogAudio: {fileID: 8300000, guid: 792d3766c6565c94c9f6c0c04b66c0b1, type: 3}
+    clipLength: 3
     speaker: 0
   - dialogLine: 'I remember being told how much he loved my mother. And how much
       he lost when she died.
 
 '
-    dialogAudio: {fileID: 0}
+    dialogAudio: {fileID: 8300000, guid: 2c4f1c85b0154544dac6dd56ba111035, type: 3}
     clipLength: 6
     speaker: 1
   endingChoice: {fileID: 11400000, guid: 6dabf1597f8c8034892ff077f2b94f31, type: 2}

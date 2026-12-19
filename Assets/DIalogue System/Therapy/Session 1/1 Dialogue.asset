@@ -14,18 +14,18 @@ MonoBehaviour:
   m_EditorClassIdentifier: Assembly-CSharp::Dialogue
   dialogLines:
   - dialogLine: Where did you find that paper?
-    dialogAudio: {fileID: 0}
-    clipLength: 5
+    dialogAudio: {fileID: 8300000, guid: 9e3dcf3c561060842abcbc7e902b3832, type: 3}
+    clipLength: 2
     speaker: 1
   - dialogLine: In the drawing room. Lady Rosethorne's death notice, I believe. Your
       mother.
-    dialogAudio: {fileID: 0}
-    clipLength: 7
+    dialogAudio: {fileID: 8300000, guid: 92cecbfa76dddb549a0823d5c005d6e3, type: 3}
+    clipLength: 6
     speaker: 0
   - dialogLine: Yes. She died the day I was born. I never knew her, not even the
       sound of her voice.
-    dialogAudio: {fileID: 0}
-    clipLength: 5
+    dialogAudio: {fileID: 8300000, guid: 92280cf73b94c38469c97691cf46cd81, type: 3}
+    clipLength: 9
     speaker: 1
   endingChoice: {fileID: 11400000, guid: 25c503eeb70de584b9ca069c7c206362, type: 2}
   strictPlay: 0

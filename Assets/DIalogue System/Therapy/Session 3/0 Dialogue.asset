@@ -14,39 +14,39 @@ MonoBehaviour:
   m_EditorClassIdentifier: Assembly-CSharp::Dialogue
   dialogLines:
   - dialogLine: Again, Mr. Thorne?
-    dialogAudio: {fileID: 0}
-    clipLength: 5
+    dialogAudio: {fileID: 8300000, guid: 97f66beb01cf82143ad8af3c856463b1, type: 3}
+    clipLength: 2
     speaker: 1
   - dialogLine: I'm afraid so. Though I daresay we're becoming rather well acquainted.
-    dialogAudio: {fileID: 0}
-    clipLength: 8
+    dialogAudio: {fileID: 8300000, guid: f5ec17eb571d51f4281be361cc45f43f, type: 3}
+    clipLength: 4
     speaker: 0
   - dialogLine: You are a remarkably persistent man.
-    dialogAudio: {fileID: 0}
-    clipLength: 6
+    dialogAudio: {fileID: 8300000, guid: 9e120fff6d9abe24a81e6c5a388e387f, type: 3}
+    clipLength: 3
     speaker: 1
   - dialogLine: So I've been told.
-    dialogAudio: {fileID: 0}
-    clipLength: 5
+    dialogAudio: {fileID: 8300000, guid: facc226761148424db1fad2a15b7ae8c, type: 3}
+    clipLength: 2
     speaker: 0
   - dialogLine: Your father wrote a great deal about his ships. He seemed determined
       to keep them, regardless of the cost.
-    dialogAudio: {fileID: 0}
-    clipLength: 10
+    dialogAudio: {fileID: 8300000, guid: 739778b8a4062254892f0d3d43bc2acc, type: 3}
+    clipLength: 6
     speaker: 0
   - dialogLine: He would speak of the business as though it were another child of
       his. Sometimes I thought he loved those ships more than he could ever love
       me.
-    dialogAudio: {fileID: 0}
-    clipLength: 12
+    dialogAudio: {fileID: 8300000, guid: ca3d44ce64133bc4d947b457dfd162bd, type: 3}
+    clipLength: 8
     speaker: 1
   - dialogLine: Even when the business began to fail?
-    dialogAudio: {fileID: 0}
-    clipLength: 6
+    dialogAudio: {fileID: 8300000, guid: e9cde5d0cd693db4aa7a856b59c45867, type: 3}
+    clipLength: 3
     speaker: 0
   - dialogLine: Especially then.
-    dialogAudio: {fileID: 0}
-    clipLength: 5
+    dialogAudio: {fileID: 8300000, guid: 2d08d4db28a75ff4190ef8aa14f55262, type: 3}
+    clipLength: 2
     speaker: 1
   endingChoice: {fileID: 11400000, guid: 5c4f35f5c33394170b48e948c743edbe, type: 2}
   strictPlay: 0

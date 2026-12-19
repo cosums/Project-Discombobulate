@@ -14,11 +14,11 @@ MonoBehaviour:
   m_EditorClassIdentifier: Assembly-CSharp::DialogueChoice
   dialogueChoices:
   - dialogLine: It was rather improper of her to interfere in her master's affairs.
-    dialogAudio: {fileID: 0}
-    clipLength: 8
+    dialogAudio: {fileID: 8300000, guid: 46c8fdd4a1c191c4585248a4e9306015, type: 3}
+    clipLength: 5
     nextDialogue: {fileID: 11400000, guid: 3fef6e85ea95947f998d72e884032e75, type: 2}
   - dialogLine: She must have cared for you a great deal to risk so much for your
       safety.
-    dialogAudio: {fileID: 0}
-    clipLength: 8
+    dialogAudio: {fileID: 8300000, guid: cc809043c0ea6894fb7cd97a80a61f5f, type: 3}
+    clipLength: 5
     nextDialogue: {fileID: 11400000, guid: 6a3806379a26147f4b03230d1b8c09ac, type: 2}

@@ -14,20 +14,20 @@ MonoBehaviour:
   m_EditorClassIdentifier: Assembly-CSharp::Dialogue
   dialogLines:
   - dialogLine: I also found a newspaper concerning your deaths. Yours and your father's.
-    dialogAudio: {fileID: 0}
-    clipLength: 8
+    dialogAudio: {fileID: 8300000, guid: 5298bcd5bc0704a4faa8fc2e80e1bdb8, type: 3}
+    clipLength: 6
     speaker: 0
   - dialogLine: What did it say?
-    dialogAudio: {fileID: 0}
-    clipLength: 5
+    dialogAudio: {fileID: 8300000, guid: f4e03d4c09463ca4d8b7318b32984c25, type: 3}
+    clipLength: 1.1
     speaker: 1
   - dialogLine: Very little, I'm afraid. The circumstances were never disclosed.
-    dialogAudio: {fileID: 0}
+    dialogAudio: {fileID: 8300000, guid: 3e891f611da737a43bb9bac3aad53f74, type: 3}
     clipLength: 6
     speaker: 0
   - dialogLine: Of course. The Rosethorne name was far too precious to be disgraced.
-    dialogAudio: {fileID: 0}
-    clipLength: 8
+    dialogAudio: {fileID: 8300000, guid: 26c3b4fe82b465849919bba226c76f30, type: 3}
+    clipLength: 6
     speaker: 1
   endingChoice: {fileID: 11400000, guid: d23a99fe291f34abca06579b0f945bb9, type: 2}
   strictPlay: 0

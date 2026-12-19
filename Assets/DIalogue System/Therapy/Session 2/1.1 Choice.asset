@@ -15,11 +15,11 @@ MonoBehaviour:
   dialogueChoices:
   - dialogLine: You weren't wishing him harm. You simply wished to feel safe in your
       own home.
-    dialogAudio: {fileID: 0}
-    clipLength: 8
+    dialogAudio: {fileID: 8300000, guid: 3619526f67d1ff640a90cc6462d96dd3, type: 3}
+    clipLength: 5
     nextDialogue: {fileID: 11400000, guid: 57ba854e3da62496284b86a1af1ef318, type: 2}
   - dialogLine: Perhaps you ought to have spent more time with him whilst he was
       home.
-    dialogAudio: {fileID: 0}
-    clipLength: 8
+    dialogAudio: {fileID: 8300000, guid: 0fc09b9b392e4a54892a8deb5f23de99, type: 3}
+    clipLength: 3.1
     nextDialogue: {fileID: 11400000, guid: 0cb81e2eb96a644f3b94585c1fce925f, type: 2}

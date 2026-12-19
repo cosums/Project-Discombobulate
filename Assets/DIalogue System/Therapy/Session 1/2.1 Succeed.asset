@@ -14,16 +14,16 @@ MonoBehaviour:
   m_EditorClassIdentifier: Assembly-CSharp::Dialogue
   dialogLines:
   - dialogLine: You speak as though you knew him.
-    dialogAudio: {fileID: 0}
-    clipLength: 5
+    dialogAudio: {fileID: 8300000, guid: 150b9640091a83c4da10df4e1f1e2e71, type: 3}
+    clipLength: 3
     speaker: 1
   - dialogLine: No. But I've known a great many people who have suffered loss.
-    dialogAudio: {fileID: 0}
-    clipLength: 7
+    dialogAudio: {fileID: 8300000, guid: 03c934e0c519a274998485a783799d16, type: 3}
+    clipLength: 5.1
     speaker: 0
   - dialogLine: Then you know what it does to people.
-    dialogAudio: {fileID: 0}
-    clipLength: 5
+    dialogAudio: {fileID: 8300000, guid: 53480675af1b9eb4299e2261dcb94214, type: 3}
+    clipLength: 2
     speaker: 1
   endingChoice: {fileID: 0}
   strictPlay: 0

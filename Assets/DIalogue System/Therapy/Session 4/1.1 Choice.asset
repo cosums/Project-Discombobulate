@@ -15,11 +15,11 @@ MonoBehaviour:
   dialogueChoices:
   - dialogLine: Perhaps if he had not discovered your plans, neither of you would
       have died.
-    dialogAudio: {fileID: 0}
-    clipLength: 10
+    dialogAudio: {fileID: 8300000, guid: bef70547ee681864b848495e22854ce9, type: 3}
+    clipLength: 5
     nextDialogue: {fileID: 11400000, guid: 57cb0be78ab4e48688e52646ed8d14e1, type: 2}
   - dialogLine: You chose to leave. He chose to hurt you. Those are two very different
       things.
-    dialogAudio: {fileID: 0}
-    clipLength: 11
+    dialogAudio: {fileID: 8300000, guid: 32b929e034b5e02488cec68fe2726ca8, type: 3}
+    clipLength: 6
     nextDialogue: {fileID: 11400000, guid: 8f60befb11e8d42829bd90c33dbab653, type: 2}

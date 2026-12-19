@@ -16,16 +16,16 @@ MonoBehaviour:
   - dialogLine: I have spent so long wondering what I might have done differently.
       If I had been a better daughter. If I had been more like Mother. If I had never
       tried to leave.
-    dialogAudio: {fileID: 0}
-    clipLength: 15
+    dialogAudio: {fileID: 8300000, guid: 91b83e6972e6c4746a3aeef80b001b08, type: 3}
+    clipLength: 13
     speaker: 1
   - dialogLine: And what would you have wanted, had none of this happened?
-    dialogAudio: {fileID: 0}
-    clipLength: 10
+    dialogAudio: {fileID: 8300000, guid: 4a30c6705bee4084a9c39e26c7abeaf6, type: 3}
+    clipLength: 3
     speaker: 0
   - dialogLine: To live, Mr. Thorne. I only ever wanted to live.
-    dialogAudio: {fileID: 0}
-    clipLength: 10
+    dialogAudio: {fileID: 8300000, guid: 9f2903b395ba39d4da7703388efe6323, type: 3}
+    clipLength: 5
     speaker: 1
   endingChoice: {fileID: 11400000, guid: 46592f95ced3f4e27b97bbdbe4d8fef4, type: 2}
   strictPlay: 0
