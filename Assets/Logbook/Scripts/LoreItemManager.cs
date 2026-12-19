@@ -147,7 +147,8 @@ public class LoreItemManager : MonoBehaviour
             OnCollectionCompleted.Invoke(itemGroups[currentGroupIndex].name);
             currentGroupIndex++;
             return true;
-        } else
+        } 
+        else
         {
             // Debug.Log("Collection " + itemGroups[currentGroupIndex].name + " not complete. " + itemGroups[currentGroupIndex].collected.Count  + " out of " + itemGroups[currentGroupIndex].items.Count);
             return false;

@@ -281,26 +281,28 @@ MonoBehaviour:
       m_Calls: []
   m_text: 'London has yielded nothing. Nothing.
 
+
     They speak to me as though
     I were some common debtor. Thirty years our ships have carried their goods, and
     now they tell me the old routes are dying. Steam. Suez. Always Suez.
+
 
     They
     want payment. Ashbourne says we must sell two ships. I will NOT dismantle my
     father''s work to satisfy frightened little men in London.
 
-    There must be
-    another way. There is always another way.
 
-    The house is still ours. The
-    ships are still mine.
+    There must be
+    another way. There is always another way. The house is still ours. The ships
+    are still mine.
+
 
     I will not be the man who loses Rosethorne.
 
 '
   m_isRightToLeft: 0
-  m_fontAsset: {fileID: 11400000, guid: a6337f52aa7bb8148b7d66ac12e2be10, type: 2}
-  m_sharedMaterial: {fileID: -3919769893924339571, guid: a6337f52aa7bb8148b7d66ac12e2be10, type: 2}
+  m_fontAsset: {fileID: 11400000, guid: 30df2241e8b339349ac460e1592d38ec, type: 2}
+  m_sharedMaterial: {fileID: 3760897426965329690, guid: 30df2241e8b339349ac460e1592d38ec, type: 2}
   m_fontSharedMaterials: []
   m_fontMaterial: {fileID: 0}
   m_fontMaterials: []

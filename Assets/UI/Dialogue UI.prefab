@@ -89,7 +89,6 @@ MonoBehaviour:
   m_Group: {fileID: 393831136549360819}
   SubtitlePrefab: {fileID: 5660494485520105427, guid: f46e975f1e21e7841b3a49a37d106030, type: 3}
   DialogueOptionPrefab: {fileID: 4615978558534247826, guid: ad96b9bb8d18fb1409929a2f8f4db2ad, type: 3}
-  TestDialogue: {fileID: 11400000, guid: 5f58c66038340b44fa61f49bcd232a28, type: 2}
 --- !u!225 &393831136549360819
 CanvasGroup:
   m_ObjectHideFlags: 0
@@ -194,7 +193,7 @@ MonoBehaviour:
   m_PrefabInstance: {fileID: 0}
   m_PrefabAsset: {fileID: 0}
   m_GameObject: {fileID: 8407618499421098715}
-  m_Enabled: 1
+  m_Enabled: 0
   m_EditorHideFlags: 0
   m_Script: {fileID: 11500000, guid: dc42784cf147c0c48a680349fa168899, type: 3}
   m_Name: 

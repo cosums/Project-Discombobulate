@@ -9,7 +9,6 @@ public class GhostlyDoorController : MonoBehaviour
     private bool hasOpenedOnce = false;
     private static bool hasTriedOpeningOnce = false;
 
-    // Start is called once before the first execution of Update after the MonoBehaviour is created
     void Start()
     {
         doorController = GetComponent<DoorController>();
