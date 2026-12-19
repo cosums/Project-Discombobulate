@@ -18,7 +18,7 @@ public class SaltMaster : MonoBehaviour
 
     void Update()
     {
-        if (!allowedToPlaceSalt) return;
+        if (!allowedToPlaceSalt || GameManager.Instance.CurrentState != GameState.Playing) return;
         if(!lastAllowedToPlaceSalt)
         {
             lastAllowedToPlaceSalt = true;
@@ -52,6 +52,7 @@ public class SaltMaster : MonoBehaviour
         {
             OnSaltPlaced?.Invoke(m_SaltPlaceIndicator.transform.position);
             allowedToPlaceSalt = false;
+            lastAllowedToPlaceSalt = false;
             m_SaltIndicatorRenderer.enabled = false;
         }
     }

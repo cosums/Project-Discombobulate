@@ -5,41 +5,46 @@ public class SummonManager : MonoBehaviour
 {
     public static event Action OnSummonStart;
     
-    [SerializeField] private Transform m_PlayerTransform;
-    [SerializeField] private float m_SafeSummonDistance;
-    private bool _playerTooClose;
+    private const float SummonDelay = 2f;
     private bool _trySummon;
-
-    private Vector3 _initialPos;
-
-    public void Start()
-    {
-        _initialPos = transform.position;
-    }
+    private float _summonTime;
 
     public void OnEnable()
     {
         SaltMaster.OnSaltPlaced += HandleSaltPlace;
+        GameManager.OnStateEntered += HandleStateEntered;
     }
 
     public void OnDisable()
     {
         SaltMaster.OnSaltPlaced -= HandleSaltPlace;
+        GameManager.OnStateEntered -= HandleStateEntered;
+        _trySummon = false;
     }
 
     public void Update()
     {
-        _playerTooClose = Vector3.Distance(m_PlayerTransform.position, transform.position) <= m_SafeSummonDistance;
-
-        if (_trySummon && !_playerTooClose)
+        if (_trySummon && GameManager.Instance.CurrentState == GameState.Playing && Time.time >= _summonTime)
         {
-            OnSummonStart?.Invoke();
             _trySummon = false;
+            OnSummonStart?.Invoke();
         }
     }
+
     private void HandleSaltPlace(Vector3 p)
     {
+        if (GameManager.Instance.CurrentState != GameState.Playing) return;
+
         transform.position = p;
+        _summonTime = Time.time + SummonDelay;
         _trySummon = true;
+    }
+
+    private void HandleStateEntered(GameState state)
+    {
+        if (state != GameState.Playing && state != GameState.Paused)
+        {
+            _trySummon = false;
+        }
     }
 }

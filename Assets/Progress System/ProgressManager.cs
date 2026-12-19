@@ -88,6 +88,8 @@ public class ProgressManager : MonoBehaviour
             throw new Exception($"Completed stage {previous} did not match current stage {prev.name}! Something has gone horribly wrong");
         }
 
+        LoreItemManager.Instance.AdvanceToNextGroup();
+        SaltMaster.allowedToPlaceSalt = false;
         currentStageIndex++;
         if(currentStageIndex >= stages.Count )
         {

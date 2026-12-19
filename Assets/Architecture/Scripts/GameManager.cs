@@ -73,6 +73,7 @@ public class GameManager : MonoBehaviour
 
     public void RestoreSave()
     {
+        SaltMaster.allowedToPlaceSalt = LoreItemManager.Instance.IsCurrentGroupComplete;
         m_SceneFader.FadeToScene(m_LevelScene);
         ChangeState(GameState.Playing);
     }

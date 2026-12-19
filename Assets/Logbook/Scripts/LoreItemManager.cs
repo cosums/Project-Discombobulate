@@ -86,7 +86,10 @@ public class LoreItemManager : MonoBehaviour
         Debug.Log($"Collected {loreItem.name} from {itemGroups[loreItem.groupIndex].name}");
 
         OnCollectionChanged?.Invoke();
-        TryIncrementGroupIndex();
+        if (IsCurrentGroupComplete)
+        {
+            OnCollectionCompleted.Invoke(itemGroups[currentGroupIndex].name);
+        }
 
         return true;
     }
@@ -137,21 +140,21 @@ public class LoreItemManager : MonoBehaviour
     }
 
     /// <summary>
-    /// Checks if the current group is complete, and moves on to the next group if so.
+    /// Whether all items for the current stage have been collected.
     /// </summary>
-    /// <returns>true if successful, false otherwise</returns>
-    public bool TryIncrementGroupIndex()
+    public bool IsCurrentGroupComplete =>
+        currentGroupIndex < itemGroups.Count && itemGroups[currentGroupIndex].IsComplete;
+
+    /// <summary>
+    /// Moves to the next item group after the current progress stage is complete.
+    /// </summary>
+    public void AdvanceToNextGroup()
     {
-        if(itemGroups[currentGroupIndex].IsComplete)
+        if (!IsCurrentGroupComplete)
         {
-            OnCollectionCompleted.Invoke(itemGroups[currentGroupIndex].name);
-            currentGroupIndex++;
-            return true;
-        } 
-        else
-        {
-            // Debug.Log("Collection " + itemGroups[currentGroupIndex].name + " not complete. " + itemGroups[currentGroupIndex].collected.Count  + " out of " + itemGroups[currentGroupIndex].items.Count);
-            return false;
+            throw new InvalidOperationException("Cannot advance an incomplete lore item group.");
         }
+
+        currentGroupIndex++;
     }
 }

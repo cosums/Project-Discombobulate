@@ -136,7 +136,7 @@ public class AttackHandler : MonoBehaviour
     // Attack Trigger
     private void OnTriggerEnter(Collider other)
     {
-        if (other.gameObject.CompareTag("Player"))
+        if (GameManager.Instance.CurrentState == GameState.Playing && other.gameObject.CompareTag("Player"))
         {
             StartAttack();
         }
