@@ -35,6 +35,7 @@ public class PlayerController : MonoBehaviour
     float x, y;
     float camX, camY;
     float verticalVelocity;
+    private int _lookResumeFrame = -1;
     
     bool isCrouching;
     bool isSprinting;
@@ -82,6 +83,7 @@ public class PlayerController : MonoBehaviour
     private void UpdateCanMove(bool cursorEnabled)
     {
         CanMove = !cursorEnabled;
+        if (!cursorEnabled) _lookResumeFrame = Time.frameCount;
     }
 
     private void MyInput()
@@ -94,9 +96,6 @@ public class PlayerController : MonoBehaviour
         if (Keyboard.current.dKey.isPressed) x += 1f;
         if (Keyboard.current.aKey.isPressed) x -= 1f;
 
-        camY += Mouse.current.delta.x.ReadValue() * MouseSensitivity;
-        camX -= Mouse.current.delta.y.ReadValue() * MouseSensitivity;
-
         // reorder if we want, but i imagine crouching is prioritized
         isCrouching = Keyboard.current.ctrlKey.isPressed;
         isSprinting = Keyboard.current.shiftKey.isPressed;
@@ -108,7 +107,11 @@ public class PlayerController : MonoBehaviour
 
     private void Look()
     {
-        if (!CanMove) return; 
+        // Ignore mouse movement from the frame the cursor was recaptured.
+        if (!CanMove || Time.frameCount == _lookResumeFrame) return;
+
+        camY += Mouse.current.delta.x.ReadValue() * MouseSensitivity;
+        camX -= Mouse.current.delta.y.ReadValue() * MouseSensitivity;
         
         camX = Mathf.Clamp(camX, -90f, 90f);
         

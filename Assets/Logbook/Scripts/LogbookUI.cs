@@ -16,14 +16,9 @@ public class LogbookUI : MonoBehaviour
 
     private void Update()
     {
-        // TODO: move input logic to a centralized script
         if (Keyboard.current.tabKey.wasPressedThisFrame)
         {
-            if (GameManager.Instance.CurrentState != GameState.Playing) return;
-            
-            showUI = !showUI;
-            SetActive(showUI);
-            PlayerController.CanMove = !showUI;
+            CloseLogbook();
         }
     }
 
@@ -64,4 +59,16 @@ public class LogbookUI : MonoBehaviour
     {
         parent.SetActive(enabled);
     }
+
+    public void CloseLogbook() 
+    {
+        if (GameManager.Instance.CurrentState != GameState.Playing) return;
+
+        showUI = !showUI;
+        SetActive(showUI);
+
+        if (showUI) UIManager.EnableCursor();
+        else UIManager.DisableCursor();
+    }
+
 }

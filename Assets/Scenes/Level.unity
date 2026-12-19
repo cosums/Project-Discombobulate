@@ -12738,22 +12738,6 @@ PrefabInstance:
       propertyPath: m_LocalEulerAnglesHint.z
       value: 0
       objectReference: {fileID: 0}
-    - target: {fileID: 793398067051254314, guid: ac7f1c8c7c2fbd34cbdee579c71db2af, type: 3}
-      propertyPath: m_AnchorMax.y
-      value: 1
-      objectReference: {fileID: 0}
-    - target: {fileID: 793398067051254314, guid: ac7f1c8c7c2fbd34cbdee579c71db2af, type: 3}
-      propertyPath: m_AnchorMin.y
-      value: 1
-      objectReference: {fileID: 0}
-    - target: {fileID: 793398067051254314, guid: ac7f1c8c7c2fbd34cbdee579c71db2af, type: 3}
-      propertyPath: m_AnchoredPosition.x
-      value: 960
-      objectReference: {fileID: 0}
-    - target: {fileID: 793398067051254314, guid: ac7f1c8c7c2fbd34cbdee579c71db2af, type: 3}
-      propertyPath: m_AnchoredPosition.y
-      value: -969.92725
-      objectReference: {fileID: 0}
     - target: {fileID: 1538317663092115569, guid: ac7f1c8c7c2fbd34cbdee579c71db2af, type: 3}
       propertyPath: playerLight
       value: 
@@ -12766,26 +12750,6 @@ PrefabInstance:
       propertyPath: previewCamera
       value: 
       objectReference: {fileID: 1913986000}
-    - target: {fileID: 2425775498153972988, guid: ac7f1c8c7c2fbd34cbdee579c71db2af, type: 3}
-      propertyPath: m_AnchorMax.y
-      value: 1
-      objectReference: {fileID: 0}
-    - target: {fileID: 2425775498153972988, guid: ac7f1c8c7c2fbd34cbdee579c71db2af, type: 3}
-      propertyPath: m_AnchorMin.y
-      value: 1
-      objectReference: {fileID: 0}
-    - target: {fileID: 2425775498153972988, guid: ac7f1c8c7c2fbd34cbdee579c71db2af, type: 3}
-      propertyPath: m_AnchoredPosition.x
-      value: 960
-      objectReference: {fileID: 0}
-    - target: {fileID: 2425775498153972988, guid: ac7f1c8c7c2fbd34cbdee579c71db2af, type: 3}
-      propertyPath: m_AnchoredPosition.y
-      value: -539.92725
-      objectReference: {fileID: 0}
-    - target: {fileID: 2836776937642263234, guid: ac7f1c8c7c2fbd34cbdee579c71db2af, type: 3}
-      propertyPath: m_IsActive
-      value: 0
-      objectReference: {fileID: 0}
     - target: {fileID: 4922954904595536162, guid: ac7f1c8c7c2fbd34cbdee579c71db2af, type: 3}
       propertyPath: playerController
       value: 
@@ -12802,22 +12766,6 @@ PrefabInstance:
       propertyPath: previewCamera
       value: 
       objectReference: {fileID: 1913986000}
-    - target: {fileID: 9167698136936695056, guid: ac7f1c8c7c2fbd34cbdee579c71db2af, type: 3}
-      propertyPath: m_AnchorMax.y
-      value: 1
-      objectReference: {fileID: 0}
-    - target: {fileID: 9167698136936695056, guid: ac7f1c8c7c2fbd34cbdee579c71db2af, type: 3}
-      propertyPath: m_AnchorMin.y
-      value: 1
-      objectReference: {fileID: 0}
-    - target: {fileID: 9167698136936695056, guid: ac7f1c8c7c2fbd34cbdee579c71db2af, type: 3}
-      propertyPath: m_AnchoredPosition.x
-      value: 960
-      objectReference: {fileID: 0}
-    - target: {fileID: 9167698136936695056, guid: ac7f1c8c7c2fbd34cbdee579c71db2af, type: 3}
-      propertyPath: m_AnchoredPosition.y
-      value: -109.927246
-      objectReference: {fileID: 0}
     m_RemovedComponents: []
     m_RemovedGameObjects: []
     m_AddedGameObjects: []
@@ -13877,6 +13825,10 @@ PrefabInstance:
     serializedVersion: 3
     m_TransformParent: {fileID: 0}
     m_Modifications:
+    - target: {fileID: 2909021353802400893, guid: b8207ca11ea38384d941ed3f6d5acc98, type: 3}
+      propertyPath: m_Enabled
+      value: 1
+      objectReference: {fileID: 0}
     - target: {fileID: 6550322378172262882, guid: b8207ca11ea38384d941ed3f6d5acc98, type: 3}
       propertyPath: m_Name
       value: Core Systems
