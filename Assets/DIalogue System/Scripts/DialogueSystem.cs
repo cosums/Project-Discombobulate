@@ -19,6 +19,7 @@ public class DialogueSystem : MonoBehaviour
 
     
     public Dialogue TestDialogue;
+    [SerializeField] private Dialogue[] therapySessionDialogues = new Dialogue[4];
 
     void Awake()
     {
@@ -164,8 +165,26 @@ public class DialogueSystem : MonoBehaviour
     private void HandleTestSummon(GameState state) {
         if (state != GameState.Therapy) return;
 
-        dialogUI.ShowUI(true);
-        
-        Instance.PlayDialogue(TestDialogue);
+        Dialogue dialogueToPlay = TestDialogue;
+        if (ProgressManager.Instance != null)
+        {
+            int sessionIndex = ProgressManager.Instance.GetCurrentStageIndex();
+            if (therapySessionDialogues == null ||
+                sessionIndex < 0 ||
+                sessionIndex >= therapySessionDialogues.Length)
+            {
+                Debug.LogError($"[DialogueSystem] No therapy dialogue configured for progress stage {sessionIndex}.");
+                return;
+            }
+
+            dialogueToPlay = therapySessionDialogues[sessionIndex];
+            if (dialogueToPlay == null)
+            {
+                Debug.LogError($"[DialogueSystem] Therapy dialogue for progress stage {sessionIndex} is missing.");
+                return;
+            }
+        }
+
+        PlayDialogue(dialogueToPlay);
     }
 }
