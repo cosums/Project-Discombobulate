@@ -24,6 +24,7 @@ public class SettingsManager : MonoBehaviour
                 GameManager.Instance.ChangeState(GameState.Paused);
                 SetPause(true);
                 _paused = true;
+                SettingsUIConfigPanel.SetActive(false);
             }
             else if (_paused && GameManager.Instance.CurrentState == GameState.Paused)
             {
@@ -56,5 +57,18 @@ public class SettingsManager : MonoBehaviour
     public void Quit()
     {
         GameManager.Instance.ReturnToTitle();
+    }
+
+    public void Settings()
+    {
+        SettingsPanel.SetActive(false);
+        SettingsUIConfigPanel.SetActive(true);
+    }
+    
+
+    public void SettingsBack()
+    {
+        SettingsPanel.SetActive(true);
+        SettingsUIConfigPanel.SetActive(false);
     }
 }
